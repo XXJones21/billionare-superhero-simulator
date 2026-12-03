@@ -1,0 +1,3 @@
+# Keep script execution read-only with respect to dependency installation.
+# pnpm 11 otherwise attempts to rewrite pnpm 10's installed layout on each run.
+verifyDepsBeforeRun: false

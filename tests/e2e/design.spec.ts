@@ -1,0 +1,33 @@
+import { expect, test } from '@playwright/test';
+
+test('living design has working navigation, milestone filters, and local screenshots', async ({ page }) => {
+  const errors: string[] = [];
+  page.on('pageerror', e => errors.push(e.message));
+  await page.goto('/docs/billionaire-superhero.html', { waitUntil: 'domcontentloaded' });
+  await expect(page.getByRole('heading', { name: /Build the company/ })).toBeVisible();
+  const missing = await page.locator('.sidebar nav a').evaluateAll(links => links.filter(a => !document.querySelector((a as HTMLAnchorElement).hash)).length);
+  expect(missing).toBe(0);
+  await page.locator('img').evaluateAll(images => images.forEach(image => { (image as HTMLImageElement).loading = 'eager'; }));
+  await expect.poll(() => page.locator('img').evaluateAll(images => images.every(image => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0))).toBe(true);
+  await page.screenshot({ path: 'artifacts/living-design-desktop.png' });
+  await page.getByRole('button', { name: 'Planned', exact: true }).click();
+  await expect(page.locator('.milestone:visible')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Built', exact: true }).click();
+  await expect(page.locator('#milestone-08')).toBeVisible();
+  await page.locator('#milestone-08 a[href="#step-08-1"]').click();
+  await expect(page.locator('#step-08-1')).toBeInViewport();
+  await expect(page.locator('#step-08-1')).toContainText('Day/night cycle and clock');
+  await expect(page.locator('#life-week article[id^="step-08-"]')).toHaveCount(9);
+  const missingSteps = await page.locator('#milestone-08 a[href^="#"]').evaluateAll(links => links.filter(a => !document.querySelector((a as HTMLAnchorElement).hash)).length);
+  expect(missingSteps).toBe(0);
+  await page.getByRole('button', { name: 'All steps', exact: true }).click();
+  await expect(page.locator('.milestone:visible')).toHaveCount(8);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.evaluate(() => window.scrollTo(0, 0));
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.screenshot({ path: 'artifacts/living-design-mobile.png' });
+  await page.locator('#life-week').scrollIntoViewIfNeeded();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.screenshot({ path: 'artifacts/life-week-mobile.png' });
+  expect(errors).toEqual([]);
+});

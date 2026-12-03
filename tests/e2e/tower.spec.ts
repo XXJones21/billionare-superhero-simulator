@@ -1,0 +1,40 @@
+import { expect,test } from '@playwright/test';
+
+test('CEO abilities, station progress, pause, cancellation, removal and restart stay consistent',async({page})=>{
+ test.setTimeout(60000);
+ const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));
+ await page.goto('/?world=tower&diagnostics=1');
+ await page.getByRole('button',{name:'Enter penthouse'}).click();
+ const telemetry=page.locator('#telemetry');await expect(telemetry).toHaveAttribute('data-paused','false');
+ await expect(telemetry).toHaveAttribute('data-equipment','CEO');
+ const initialY=Number(await telemetry.getAttribute('data-y'));
+ await page.keyboard.press('f');await page.keyboard.down('q');await page.waitForTimeout(250);await page.keyboard.up('q');
+ await expect(page.locator('#mode')).toHaveText('GROUNDED');await expect(telemetry).toHaveAttribute('data-roll','0.00');
+ await expect(page.locator('#instruments')).not.toBeVisible();
+ await page.keyboard.press('Space');await expect(page.locator('#mode')).toHaveText('FALLING');
+ await expect(page.locator('#mode')).toHaveText('GROUNDED');
+ expect(Number(await telemetry.getAttribute('data-y'))).toBeCloseTo(initialY,1);
+ // An ordinary walk along the authored office → bay route.
+ await page.keyboard.down('w');await page.waitForTimeout(4000);await page.keyboard.up('w');
+ await expect(page.locator('#station-prompt')).toHaveText('V · Suit up');
+ await page.keyboard.press('v');await expect(telemetry).toHaveAttribute('data-equipment','EQUIPPING');
+ await page.keyboard.press('v');await page.keyboard.press('f');await page.waitForTimeout(500);
+ await expect(page.locator('#mode')).toHaveText('GROUNDED');
+ await page.keyboard.press('Escape');await expect(telemetry).toHaveAttribute('data-paused','true');
+ const progress=await telemetry.getAttribute('data-progress');await page.waitForTimeout(500);await expect(telemetry).toHaveAttribute('data-progress',progress!);
+ await page.getByText('Comfort & display').click();await page.locator('#sound').uncheck();await page.locator('#assembly-motion').check();
+ await page.getByRole('button',{name:'Resume flight'}).click();await expect(telemetry).toHaveAttribute('data-paused','false');
+ await expect(telemetry).toHaveAttribute('data-equipment','HERO');await expect(page.locator('#instruments')).toBeVisible();
+ await page.keyboard.press('v');await page.waitForTimeout(200);await page.keyboard.press('b');await expect(telemetry).toHaveAttribute('data-equipment','HERO');
+ await page.keyboard.press('v');await page.keyboard.down('w');
+ await page.waitForFunction(()=>{const s=window.__flightDiagnostics!.state();return Math.hypot(s.position[0]-s.facility!.station[0],s.position[2]-s.facility!.station[2])>3;});await page.keyboard.up('w');
+ await expect(telemetry).toHaveAttribute('data-equipment','HERO');
+ await page.keyboard.press('v');await page.waitForTimeout(250);await expect(telemetry).toHaveAttribute('data-equipment','HERO');
+ await page.keyboard.down('s');await page.waitForFunction(()=>{const s=window.__flightDiagnostics!.state();return Math.hypot(s.position[0]-s.facility!.station[0],s.position[2]-s.facility!.station[2])<.8;});await page.keyboard.up('s');
+ await expect(page.locator('#station-prompt')).toHaveText('V · Remove suit');await page.keyboard.press('v');
+ await expect(telemetry).toHaveAttribute('data-equipment','CEO');await expect(page.locator('#instruments')).not.toBeVisible();
+ await page.keyboard.press('v');await page.waitForTimeout(250);await page.keyboard.press('Escape');
+ await page.getByRole('button',{name:/Restart in office/}).click();await expect(telemetry).toHaveAttribute('data-equipment','CEO');await expect(telemetry).toHaveAttribute('data-progress','0.000');
+ await page.reload();await expect(page.locator('#sound')).not.toBeChecked();await expect(page.locator('#assembly-motion')).toBeChecked();
+ expect(errors).toEqual([]);
+});

@@ -1,0 +1,3980 @@
+{
+  "recordedUtc": "2026-10-01T15:59:37.007Z",
+  "base": "http://127.0.0.1:5180",
+  "browser": "154.0.4258.37",
+  "pass": false,
+  "error": "Error: Flight timeout Oakland descent {\"position\":[11554.805908203125,86.21495819091797,-1458.2098388671875],\"velocity\":[-0.73974609375,0,0.1080322265625],\"mode\":\"GROUNDED\",\"surface\":\"downtown-oakland\",\"agl\":0.019956982135772683,\"landing\":\"hard\",\"recoveries\":0,\"equipment\":\"HERO\",\"progress\":0,\"completedCycles\":0,\"streaming\":{\"resident\":21,\"pending\":0,\"decoded\":0,\"loads\":77,\"evictions\":56,\"rebases\":5,\"origin\":[10000,0,-1000],\"holding\":false,\"status\":\"\",\"errors\":[],\"peakResidents\":23,\"maxCommitMs\":128.10000000149012,\"holdFrames\":0},\"destinations\":[{\"id\":\"foundry\",\"name\":\"Foundry Tower\",\"position\":[670.784579432574,170.638,-136.7291010339595]},{\"authored\":true,\"buildingId\":\"sf:201006.0006530:0\",\"id\":\"north-beach\",\"name\":\"North Beach survey roof\",\"position\":[-623.884,38.107,-978.938]},{\"authored\":true,\"buildingId\":\"sf:201006.0006568:0\",\"id\":\"chinatown\",\"name\":\"Chinatown survey roof\",\"position\":[-498.355,55.625,-209.981]},{\"authored\":true,\"buildingId\":\"cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0\",\"id\":\"soma\",\"name\":\"SoMa survey roof\",\"position\":[-308.502,11.41,1530.842]},{\"authored\":true,\"buildingId\":\"fab77d5a-3984-4bd5-bc6d-6123b70618f8:0\",\"id\":\"mission\",\"name\":\"Mission survey roof\",\"position\":[-1371.774,28.218,3636.204]},{\"authored\":true,\"buildingId\":\"e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0\",\"id\":\"west-oakland\",\"name\":\"West Oakland survey roof\",\"position\":[9397.479,12.558,-1494.797]},{\"authored\":true,\"buildingId\":\"e66e173b-5f38-4d71-8cc6-229a3abb8315:0\",\"id\":\"downtown-oakland\",\"name\":\"Downtown Oakland survey roof\",\"position\":[11554.807,86.035,-1458.21]},{\"authored\":true,\"buildingId\":\"e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0\",\"id\":\"jack-london-square\",\"name\":\"Jack London Square survey roof\",\"position\":[10815.531,13.361,-443.981]}],\"facility\":{\"office\":[645.7069158949217,170.638,-161.1444812581605],\"station\":[658.604,170.638,-148.588],\"terrace\":[670.784579432574,170.638,-136.7291010339595],\"yaw\":-0.7720176206420798,\"floorY\":169.708}}",
+  "checkpoints": [
+    {
+      "label": "station",
+      "state": {
+        "position": [
+          658.5035400390625,
+          170.62808227539062,
+          -148.69561767578125
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.020089721679687478,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 22,
+          "evictions": 0,
+          "rebases": 0,
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 22,
+          "maxCommitMs": 128.10000000149012,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          }
+        ],
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "terrace",
+      "state": {
+        "position": [
+          670.6083984375,
+          170.62808227539062,
+          -136.90147399902344
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.020089781284332253,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 22,
+          "evictions": 0,
+          "rebases": 0,
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 22,
+          "maxCommitMs": 128.10000000149012,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          }
+        ],
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "launch",
+      "state": {
+        "position": [
+          670.78076171875,
+          500.755615234375,
+          -136.7273406982422
+        ],
+        "velocity": [
+          -0.02415717779941329,
+          -1.4960986999360222,
+          0.01078167219384381
+        ],
+        "mode": "AIRBORNE",
+        "surface": "foundry-floor",
+        "agl": 330.147607421875,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 22,
+          "evictions": 0,
+          "rebases": 0,
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 22,
+          "maxCommitMs": 128.10000000149012,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          }
+        ],
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "cross bay",
+      "state": {
+        "position": [
+          11554.114501953125,
+          499.9993896484375,
+          -1458.1252136230469
+        ],
+        "velocity": [
+          1.1049098179952388,
+          0.0007194638324238159,
+          -0.1359418342771722
+        ],
+        "mode": "AIRBORNE",
+        "surface": "downtown-oakland",
+        "agl": 413.80437622070315,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 77,
+          "evictions": 56,
+          "rebases": 5,
+          "origin": [
+            10000,
+            0,
+            -1000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 128.10000000149012,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          }
+        ],
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    }
+  ],
+  "profile": {
+    "label": "SF to Oakland regional round trip",
+    "loading": {
+      "worldLoadAndGeometryMs": 134.19999999552965,
+      "physicsMs": 77.40000000596046,
+      "readyMs": 637.2000000029802
+    },
+    "wallSeconds": 315.9305,
+    "frameIntervals": {
+      "count": 45235,
+      "medianMs": 6.900000000023283,
+      "p95Ms": 7.100000000005821,
+      "p99Ms": 7.5,
+      "maxMs": 1027.9000000000087,
+      "over33ms": 15,
+      "over50ms": 4
+    },
+    "appCpu": {
+      "count": 45235,
+      "medianMs": 0.7000000029802322,
+      "p95Ms": 1.1999999955296516,
+      "p99Ms": 1.3999999985098839,
+      "maxMs": 67.40000000596046,
+      "over33ms": 13,
+      "over50ms": 5
+    },
+    "capped": false,
+    "distanceMeters": 12068.499408204969,
+    "droppedSimulationSeconds": 0.9608000000000064,
+    "recoveries": 0,
+    "resources": {
+      "maxDrawCalls": 181,
+      "maxTriangles": 713183,
+      "maxGeometries": 347,
+      "maxTextures": 5,
+      "colliders": 234,
+      "residentRegions": 21
+    },
+    "heap": {
+      "firstBytes": 132269365,
+      "lastBytes": 141427604,
+      "peakBytes": 208076161,
+      "timeline": [
+        {
+          "seconds": 0.0008999999985098839,
+          "bytes": 132269365
+        },
+        {
+          "seconds": 0.43730000000447034,
+          "bytes": 123590081
+        },
+        {
+          "seconds": 0.8538999999985099,
+          "bytes": 131229345
+        },
+        {
+          "seconds": 1.2705,
+          "bytes": 138826773
+        },
+        {
+          "seconds": 1.68689999999851,
+          "bytes": 118458329
+        },
+        {
+          "seconds": 2.10360000000149,
+          "bytes": 125923736
+        },
+        {
+          "seconds": 2.5207000000029804,
+          "bytes": 132941476
+        },
+        {
+          "seconds": 2.9375,
+          "bytes": 139860488
+        },
+        {
+          "seconds": 3.3538000000044703,
+          "bytes": 119838408
+        },
+        {
+          "seconds": 3.7702000000029803,
+          "bytes": 126741908
+        },
+        {
+          "seconds": 4.18689999999851,
+          "bytes": 133277760
+        },
+        {
+          "seconds": 4.68010000000149,
+          "bytes": 141776288
+        },
+        {
+          "seconds": 5.09730000000447,
+          "bytes": 123905940
+        },
+        {
+          "seconds": 5.5133999999985095,
+          "bytes": 121800894
+        },
+        {
+          "seconds": 5.93,
+          "bytes": 130561414
+        },
+        {
+          "seconds": 6.34680000000447,
+          "bytes": 139309818
+        },
+        {
+          "seconds": 6.76410000000149,
+          "bytes": 121814318
+        },
+        {
+          "seconds": 7.18020000000298,
+          "bytes": 130815102
+        },
+        {
+          "seconds": 7.5971000000014905,
+          "bytes": 139589350
+        },
+        {
+          "seconds": 8.013800000004471,
+          "bytes": 121985910
+        },
+        {
+          "seconds": 8.43060000000149,
+          "bytes": 130656005
+        },
+        {
+          "seconds": 8.847,
+          "bytes": 137150589
+        },
+        {
+          "seconds": 9.26410000000149,
+          "bytes": 143531821
+        },
+        {
+          "seconds": 9.68010000000149,
+          "bytes": 122037818
+        },
+        {
+          "seconds": 10.096700000002981,
+          "bytes": 128497066
+        },
+        {
+          "seconds": 10.51330000000447,
+          "bytes": 135570511
+        },
+        {
+          "seconds": 10.93,
+          "bytes": 143183815
+        },
+        {
+          "seconds": 11.346800000004471,
+          "bytes": 124163291
+        },
+        {
+          "seconds": 11.7635,
+          "bytes": 131744719
+        },
+        {
+          "seconds": 12.18039999999851,
+          "bytes": 139350267
+        },
+        {
+          "seconds": 12.596700000002981,
+          "bytes": 120542827
+        },
+        {
+          "seconds": 13.01330000000447,
+          "bytes": 122709023
+        },
+        {
+          "seconds": 13.43010000000149,
+          "bytes": 130642651
+        },
+        {
+          "seconds": 13.846800000004471,
+          "bytes": 138498247
+        },
+        {
+          "seconds": 14.26339999999851,
+          "bytes": 119126443
+        },
+        {
+          "seconds": 14.68,
+          "bytes": 127900330
+        },
+        {
+          "seconds": 15.096700000002981,
+          "bytes": 133783898
+        },
+        {
+          "seconds": 15.51310000000149,
+          "bytes": 138126594
+        },
+        {
+          "seconds": 15.92989999999851,
+          "bytes": 96767122
+        },
+        {
+          "seconds": 16.34670000000298,
+          "bytes": 107096718
+        },
+        {
+          "seconds": 16.76380000000447,
+          "bytes": 111823306
+        },
+        {
+          "seconds": 17.17989999999851,
+          "bytes": 86933550
+        },
+        {
+          "seconds": 17.59689999999851,
+          "bytes": 91619422
+        },
+        {
+          "seconds": 18.01330000000447,
+          "bytes": 96274854
+        },
+        {
+          "seconds": 18.4305,
+          "bytes": 102292488
+        },
+        {
+          "seconds": 18.84660000000149,
+          "bytes": 87749590
+        },
+        {
+          "seconds": 19.26439999999851,
+          "bytes": 92477446
+        },
+        {
+          "seconds": 19.68039999999851,
+          "bytes": 97136938
+        },
+        {
+          "seconds": 20.09660000000149,
+          "bytes": 101749242
+        },
+        {
+          "seconds": 20.51330000000447,
+          "bytes": 106304950
+        },
+        {
+          "seconds": 20.930300000004472,
+          "bytes": 111058514
+        },
+        {
+          "seconds": 21.34720000000298,
+          "bytes": 88845731
+        },
+        {
+          "seconds": 21.76330000000447,
+          "bytes": 87835335
+        },
+        {
+          "seconds": 22.17989999999851,
+          "bytes": 92292179
+        },
+        {
+          "seconds": 22.59739999999851,
+          "bytes": 96733143
+        },
+        {
+          "seconds": 23.0135,
+          "bytes": 78887568
+        },
+        {
+          "seconds": 23.430300000004472,
+          "bytes": 86242124
+        },
+        {
+          "seconds": 23.84680000000447,
+          "bytes": 90813700
+        },
+        {
+          "seconds": 24.26339999999851,
+          "bytes": 49873044
+        },
+        {
+          "seconds": 24.68010000000149,
+          "bytes": 54432424
+        },
+        {
+          "seconds": 25.09720000000298,
+          "bytes": 58970048
+        },
+        {
+          "seconds": 25.513200000002982,
+          "bytes": 63541148
+        },
+        {
+          "seconds": 25.93010000000149,
+          "bytes": 68095172
+        },
+        {
+          "seconds": 26.3465,
+          "bytes": 72616664
+        },
+        {
+          "seconds": 26.7635,
+          "bytes": 49390836
+        },
+        {
+          "seconds": 27.18020000000298,
+          "bytes": 53752832
+        },
+        {
+          "seconds": 27.59739999999851,
+          "bytes": 58060684
+        },
+        {
+          "seconds": 28.01370000000298,
+          "bytes": 63916716
+        },
+        {
+          "seconds": 28.42989999999851,
+          "bytes": 68319636
+        },
+        {
+          "seconds": 28.84670000000298,
+          "bytes": 46875574
+        },
+        {
+          "seconds": 29.26339999999851,
+          "bytes": 51127414
+        },
+        {
+          "seconds": 29.67980000000447,
+          "bytes": 55247974
+        },
+        {
+          "seconds": 30.0965,
+          "bytes": 55520620
+        },
+        {
+          "seconds": 30.513200000002982,
+          "bytes": 59631216
+        },
+        {
+          "seconds": 30.93570000000298,
+          "bytes": 39882640
+        },
+        {
+          "seconds": 31.34670000000298,
+          "bytes": 44027316
+        },
+        {
+          "seconds": 31.76310000000149,
+          "bytes": 48621258
+        },
+        {
+          "seconds": 32.17989999999851,
+          "bytes": 54000878
+        },
+        {
+          "seconds": 32.59680000000447,
+          "bytes": 67346190
+        },
+        {
+          "seconds": 33.0135,
+          "bytes": 39723195
+        },
+        {
+          "seconds": 33.43020000000298,
+          "bytes": 44004359
+        },
+        {
+          "seconds": 33.84689999999851,
+          "bytes": 48185343
+        },
+        {
+          "seconds": 34.26330000000447,
+          "bytes": 52343639
+        },
+        {
+          "seconds": 34.68,
+          "bytes": 56523095
+        },
+        {
+          "seconds": 35.09689999999851,
+          "bytes": 32593347
+        },
+        {
+          "seconds": 35.51320000000298,
+          "bytes": 36770419
+        },
+        {
+          "seconds": 35.92980000000447,
+          "bytes": 40889135
+        },
+        {
+          "seconds": 36.34670000000298,
+          "bytes": 44979359
+        },
+        {
+          "seconds": 36.76330000000447,
+          "bytes": 49036731
+        },
+        {
+          "seconds": 37.18,
+          "bytes": 31790363
+        },
+        {
+          "seconds": 37.59670000000298,
+          "bytes": 39126312
+        },
+        {
+          "seconds": 38.01330000000447,
+          "bytes": 43344220
+        },
+        {
+          "seconds": 38.42980000000447,
+          "bytes": 47498640
+        },
+        {
+          "seconds": 38.8465,
+          "bytes": 51643264
+        },
+        {
+          "seconds": 39.26330000000447,
+          "bytes": 34195106
+        },
+        {
+          "seconds": 39.68,
+          "bytes": 38371038
+        },
+        {
+          "seconds": 40.09660000000149,
+          "bytes": 48819914
+        },
+        {
+          "seconds": 40.51330000000447,
+          "bytes": 35513662
+        },
+        {
+          "seconds": 40.93030000000447,
+          "bytes": 34855777
+        },
+        {
+          "seconds": 41.347,
+          "bytes": 39398349
+        },
+        {
+          "seconds": 41.76370000000298,
+          "bytes": 43916525
+        },
+        {
+          "seconds": 42.17989999999851,
+          "bytes": 48376701
+        },
+        {
+          "seconds": 42.59660000000149,
+          "bytes": 52848921
+        },
+        {
+          "seconds": 43.0135,
+          "bytes": 33514707
+        },
+        {
+          "seconds": 43.43010000000149,
+          "bytes": 37981623
+        },
+        {
+          "seconds": 43.8465,
+          "bytes": 42354139
+        },
+        {
+          "seconds": 44.26320000000298,
+          "bytes": 46684711
+        },
+        {
+          "seconds": 44.68,
+          "bytes": 50995899
+        },
+        {
+          "seconds": 45.09639999999851,
+          "bytes": 34926826
+        },
+        {
+          "seconds": 45.513100000001494,
+          "bytes": 39354926
+        },
+        {
+          "seconds": 45.93030000000447,
+          "bytes": 43764262
+        },
+        {
+          "seconds": 46.3465,
+          "bytes": 48172574
+        },
+        {
+          "seconds": 46.76320000000298,
+          "bytes": 30760223
+        },
+        {
+          "seconds": 47.18039999999851,
+          "bytes": 35208143
+        },
+        {
+          "seconds": 47.5965,
+          "bytes": 42192456
+        },
+        {
+          "seconds": 48.01339999999851,
+          "bytes": 46644728
+        },
+        {
+          "seconds": 48.43020000000298,
+          "bytes": 51090848
+        },
+        {
+          "seconds": 48.85380000000447,
+          "bytes": 61283622
+        },
+        {
+          "seconds": 49.27039999999851,
+          "bytes": 66083526
+        },
+        {
+          "seconds": 49.68689999999851,
+          "bytes": 40825466
+        },
+        {
+          "seconds": 50.10370000000298,
+          "bytes": 45789358
+        },
+        {
+          "seconds": 50.52020000000298,
+          "bytes": 34254811
+        },
+        {
+          "seconds": 50.93689999999851,
+          "bytes": 39232223
+        },
+        {
+          "seconds": 51.35420000000298,
+          "bytes": 44097459
+        },
+        {
+          "seconds": 51.77039999999851,
+          "bytes": 48876183
+        },
+        {
+          "seconds": 52.18710000000149,
+          "bytes": 53569107
+        },
+        {
+          "seconds": 52.60370000000298,
+          "bytes": 37139506
+        },
+        {
+          "seconds": 53.02020000000298,
+          "bytes": 42104222
+        },
+        {
+          "seconds": 53.43730000000447,
+          "bytes": 46881150
+        },
+        {
+          "seconds": 53.85360000000149,
+          "bytes": 51648154
+        },
+        {
+          "seconds": 54.27039999999851,
+          "bytes": 56439278
+        },
+        {
+          "seconds": 54.68689999999851,
+          "bytes": 37341675
+        },
+        {
+          "seconds": 55.10389999999851,
+          "bytes": 42090431
+        },
+        {
+          "seconds": 55.52060000000149,
+          "bytes": 46796551
+        },
+        {
+          "seconds": 55.93739999999851,
+          "bytes": 51560019
+        },
+        {
+          "seconds": 56.354,
+          "bytes": 56196239
+        },
+        {
+          "seconds": 56.77060000000149,
+          "bytes": 36803127
+        },
+        {
+          "seconds": 57.19380000000447,
+          "bytes": 52019652
+        },
+        {
+          "seconds": 57.61070000000298,
+          "bytes": 57394680
+        },
+        {
+          "seconds": 58.02720000000298,
+          "bytes": 65564642
+        },
+        {
+          "seconds": 58.45110000000149,
+          "bytes": 42989433
+        },
+        {
+          "seconds": 58.86760000000149,
+          "bytes": 48572053
+        },
+        {
+          "seconds": 59.28410000000149,
+          "bytes": 54020141
+        },
+        {
+          "seconds": 59.70139999999851,
+          "bytes": 59464761
+        },
+        {
+          "seconds": 60.12480000000447,
+          "bytes": 58382132
+        },
+        {
+          "seconds": 60.54110000000149,
+          "bytes": 45759421
+        },
+        {
+          "seconds": 60.95780000000447,
+          "bytes": 51321873
+        },
+        {
+          "seconds": 61.37460000000149,
+          "bytes": 56806989
+        },
+        {
+          "seconds": 61.79130000000447,
+          "bytes": 62207117
+        },
+        {
+          "seconds": 62.20810000000149,
+          "bytes": 67666673
+        },
+        {
+          "seconds": 62.62489999999851,
+          "bytes": 44955223
+        },
+        {
+          "seconds": 63.041,
+          "bytes": 50267687
+        },
+        {
+          "seconds": 63.458,
+          "bytes": 55605723
+        },
+        {
+          "seconds": 63.87520000000298,
+          "bytes": 60844211
+        },
+        {
+          "seconds": 64.292,
+          "bytes": 66087031
+        },
+        {
+          "seconds": 64.7078999999985,
+          "bytes": 43825643
+        },
+        {
+          "seconds": 65.1246000000015,
+          "bytes": 48963987
+        },
+        {
+          "seconds": 65.58280000000447,
+          "bytes": 78606628
+        },
+        {
+          "seconds": 65.9996000000015,
+          "bytes": 83799315
+        },
+        {
+          "seconds": 66.41620000000297,
+          "bytes": 51361798
+        },
+        {
+          "seconds": 66.8328999999985,
+          "bytes": 56489082
+        },
+        {
+          "seconds": 67.275,
+          "bytes": 70687365
+        },
+        {
+          "seconds": 67.6871000000015,
+          "bytes": 75942045
+        },
+        {
+          "seconds": 68.13130000000447,
+          "bytes": 70929024
+        },
+        {
+          "seconds": 68.548,
+          "bytes": 64963882
+        },
+        {
+          "seconds": 68.96489999999851,
+          "bytes": 70350386
+        },
+        {
+          "seconds": 69.38139999999851,
+          "bytes": 75633338
+        },
+        {
+          "seconds": 69.79839999999851,
+          "bytes": 81171482
+        },
+        {
+          "seconds": 70.22230000000447,
+          "bytes": 86500050
+        },
+        {
+          "seconds": 70.63860000000149,
+          "bytes": 61050147
+        },
+        {
+          "seconds": 71.05520000000298,
+          "bytes": 66309427
+        },
+        {
+          "seconds": 71.472,
+          "bytes": 71464659
+        },
+        {
+          "seconds": 71.88870000000298,
+          "bytes": 76579742
+        },
+        {
+          "seconds": 72.30520000000298,
+          "bytes": 66406352
+        },
+        {
+          "seconds": 72.72210000000149,
+          "bytes": 90265164
+        },
+        {
+          "seconds": 73.13870000000298,
+          "bytes": 65521110
+        },
+        {
+          "seconds": 73.55520000000298,
+          "bytes": 70554602
+        },
+        {
+          "seconds": 74.01320000000298,
+          "bytes": 96709925
+        },
+        {
+          "seconds": 74.43030000000446,
+          "bytes": 101947429
+        },
+        {
+          "seconds": 74.84680000000446,
+          "bytes": 75670933
+        },
+        {
+          "seconds": 75.2635,
+          "bytes": 72507901
+        },
+        {
+          "seconds": 75.68130000000447,
+          "bytes": 77746029
+        },
+        {
+          "seconds": 76.14520000000299,
+          "bytes": 97489478
+        },
+        {
+          "seconds": 76.58989999999851,
+          "bytes": 87814553
+        },
+        {
+          "seconds": 77.00670000000298,
+          "bytes": 93408457
+        },
+        {
+          "seconds": 77.42310000000148,
+          "bytes": 99021361
+        },
+        {
+          "seconds": 77.84670000000298,
+          "bytes": 96991819
+        },
+        {
+          "seconds": 78.26330000000448,
+          "bytes": 102784011
+        },
+        {
+          "seconds": 78.68030000000446,
+          "bytes": 108483927
+        },
+        {
+          "seconds": 79.09680000000446,
+          "bytes": 90153459
+        },
+        {
+          "seconds": 79.51320000000298,
+          "bytes": 95743415
+        },
+        {
+          "seconds": 79.93010000000149,
+          "bytes": 101269027
+        },
+        {
+          "seconds": 80.34639999999851,
+          "bytes": 106787871
+        },
+        {
+          "seconds": 80.76310000000149,
+          "bytes": 112201615
+        },
+        {
+          "seconds": 81.18030000000446,
+          "bytes": 90491683
+        },
+        {
+          "seconds": 81.59939999999851,
+          "bytes": 85178883
+        },
+        {
+          "seconds": 82.01370000000298,
+          "bytes": 90281079
+        },
+        {
+          "seconds": 82.47870000000297,
+          "bytes": 133313306
+        },
+        {
+          "seconds": 82.89530000000447,
+          "bytes": 104196894
+        },
+        {
+          "seconds": 83.31180000000447,
+          "bytes": 109478761
+        },
+        {
+          "seconds": 83.7685,
+          "bytes": 100378223
+        },
+        {
+          "seconds": 84.22220000000299,
+          "bytes": 113091761
+        },
+        {
+          "seconds": 84.63880000000447,
+          "bytes": 118792129
+        },
+        {
+          "seconds": 85.05510000000149,
+          "bytes": 124419173
+        },
+        {
+          "seconds": 85.472,
+          "bytes": 130083185
+        },
+        {
+          "seconds": 85.89530000000447,
+          "bytes": 131141359
+        },
+        {
+          "seconds": 86.31230000000447,
+          "bytes": 137011547
+        },
+        {
+          "seconds": 86.72860000000149,
+          "bytes": 113189182
+        },
+        {
+          "seconds": 87.1455,
+          "bytes": 118995870
+        },
+        {
+          "seconds": 87.5621000000015,
+          "bytes": 124579810
+        },
+        {
+          "seconds": 87.9785,
+          "bytes": 130238298
+        },
+        {
+          "seconds": 88.39520000000299,
+          "bytes": 108254987
+        },
+        {
+          "seconds": 88.8125,
+          "bytes": 113808427
+        },
+        {
+          "seconds": 89.22880000000447,
+          "bytes": 119249219
+        },
+        {
+          "seconds": 89.6453999999985,
+          "bytes": 108616271
+        },
+        {
+          "seconds": 90.06180000000447,
+          "bytes": 113987687
+        },
+        {
+          "seconds": 90.47839999999852,
+          "bytes": 119379375
+        },
+        {
+          "seconds": 90.96480000000447,
+          "bytes": 140933233
+        },
+        {
+          "seconds": 91.38180000000447,
+          "bytes": 146434485
+        },
+        {
+          "seconds": 91.83280000000447,
+          "bytes": 128373917
+        },
+        {
+          "seconds": 92.24970000000297,
+          "bytes": 134059933
+        },
+        {
+          "seconds": 92.66610000000149,
+          "bytes": 139722829
+        },
+        {
+          "seconds": 93.08280000000447,
+          "bytes": 145428077
+        },
+        {
+          "seconds": 93.49939999999852,
+          "bytes": 151074509
+        },
+        {
+          "seconds": 93.91610000000149,
+          "bytes": 123553388
+        },
+        {
+          "seconds": 94.33270000000299,
+          "bytes": 129193824
+        },
+        {
+          "seconds": 94.74930000000447,
+          "bytes": 134868460
+        },
+        {
+          "seconds": 95.1666000000015,
+          "bytes": 125060017
+        },
+        {
+          "seconds": 95.58260000000149,
+          "bytes": 130845705
+        },
+        {
+          "seconds": 95.9996000000015,
+          "bytes": 136576369
+        },
+        {
+          "seconds": 96.41610000000149,
+          "bytes": 142155033
+        },
+        {
+          "seconds": 96.8331000000015,
+          "bytes": 147570717
+        },
+        {
+          "seconds": 97.2495,
+          "bytes": 123651403
+        },
+        {
+          "seconds": 97.66610000000149,
+          "bytes": 129043247
+        },
+        {
+          "seconds": 98.11770000000298,
+          "bytes": 138110676
+        },
+        {
+          "seconds": 98.53430000000446,
+          "bytes": 131684009
+        },
+        {
+          "seconds": 98.951,
+          "bytes": 137168541
+        },
+        {
+          "seconds": 99.47860000000149,
+          "bytes": 174619722
+        },
+        {
+          "seconds": 99.93720000000297,
+          "bytes": 182303680
+        },
+        {
+          "seconds": 100.35420000000298,
+          "bytes": 188351984
+        },
+        {
+          "seconds": 100.77010000000149,
+          "bytes": 165217964
+        },
+        {
+          "seconds": 101.18720000000297,
+          "bytes": 153756249
+        },
+        {
+          "seconds": 101.60360000000149,
+          "bytes": 159736005
+        },
+        {
+          "seconds": 102.02030000000447,
+          "bytes": 165679658
+        },
+        {
+          "seconds": 102.43689999999852,
+          "bytes": 171670142
+        },
+        {
+          "seconds": 102.85370000000297,
+          "bytes": 177560134
+        },
+        {
+          "seconds": 103.2703999999985,
+          "bytes": 148527716
+        },
+        {
+          "seconds": 103.68680000000447,
+          "bytes": 154413308
+        },
+        {
+          "seconds": 104.1041000000015,
+          "bytes": 160366592
+        },
+        {
+          "seconds": 104.5205,
+          "bytes": 166300800
+        },
+        {
+          "seconds": 104.937,
+          "bytes": 145911543
+        },
+        {
+          "seconds": 105.35380000000447,
+          "bytes": 152181439
+        },
+        {
+          "seconds": 105.7706000000015,
+          "bytes": 158068535
+        },
+        {
+          "seconds": 106.187,
+          "bytes": 164006787
+        },
+        {
+          "seconds": 106.6035,
+          "bytes": 139361555
+        },
+        {
+          "seconds": 107.0203999999985,
+          "bytes": 145301499
+        },
+        {
+          "seconds": 107.437,
+          "bytes": 151193735
+        },
+        {
+          "seconds": 107.854,
+          "bytes": 157145319
+        },
+        {
+          "seconds": 108.2705,
+          "bytes": 163043175
+        },
+        {
+          "seconds": 108.68720000000297,
+          "bytes": 141261315
+        },
+        {
+          "seconds": 109.10360000000149,
+          "bytes": 147107511
+        },
+        {
+          "seconds": 109.52020000000299,
+          "bytes": 152760535
+        },
+        {
+          "seconds": 109.93689999999852,
+          "bytes": 158543907
+        },
+        {
+          "seconds": 110.35370000000297,
+          "bytes": 164330807
+        },
+        {
+          "seconds": 110.7703999999985,
+          "bytes": 143364939
+        },
+        {
+          "seconds": 111.18689999999852,
+          "bytes": 149148311
+        },
+        {
+          "seconds": 111.60380000000447,
+          "bytes": 154958919
+        },
+        {
+          "seconds": 112.0205,
+          "bytes": 160807855
+        },
+        {
+          "seconds": 112.4371000000015,
+          "bytes": 138788055
+        },
+        {
+          "seconds": 112.85420000000298,
+          "bytes": 144602519
+        },
+        {
+          "seconds": 113.27020000000299,
+          "bytes": 150553899
+        },
+        {
+          "seconds": 113.6871000000015,
+          "bytes": 156329163
+        },
+        {
+          "seconds": 114.10380000000447,
+          "bytes": 162019103
+        },
+        {
+          "seconds": 114.5215,
+          "bytes": 140870947
+        },
+        {
+          "seconds": 114.93720000000297,
+          "bytes": 146520859
+        },
+        {
+          "seconds": 116.3746000000015,
+          "bytes": 184049286
+        },
+        {
+          "seconds": 116.79110000000149,
+          "bytes": 189341610
+        },
+        {
+          "seconds": 117.2081000000015,
+          "bytes": 194633258
+        },
+        {
+          "seconds": 117.62470000000297,
+          "bytes": 199777658
+        },
+        {
+          "seconds": 118.04130000000447,
+          "bytes": 204800582
+        },
+        {
+          "seconds": 118.45770000000299,
+          "bytes": 183109506
+        },
+        {
+          "seconds": 118.8751000000015,
+          "bytes": 188077575
+        },
+        {
+          "seconds": 119.29110000000149,
+          "bytes": 192995159
+        },
+        {
+          "seconds": 119.70780000000447,
+          "bytes": 197871887
+        },
+        {
+          "seconds": 120.1245,
+          "bytes": 202674055
+        },
+        {
+          "seconds": 120.54089999999852,
+          "bytes": 207134839
+        },
+        {
+          "seconds": 120.95760000000149,
+          "bytes": 184467957
+        },
+        {
+          "seconds": 121.3746000000015,
+          "bytes": 188555412
+        },
+        {
+          "seconds": 121.79120000000297,
+          "bytes": 192493193
+        },
+        {
+          "seconds": 122.20780000000447,
+          "bytes": 196028145
+        },
+        {
+          "seconds": 122.6245,
+          "bytes": 199560973
+        },
+        {
+          "seconds": 123.041,
+          "bytes": 203071565
+        },
+        {
+          "seconds": 123.45760000000149,
+          "bytes": 206582509
+        },
+        {
+          "seconds": 123.8745,
+          "bytes": 183418289
+        },
+        {
+          "seconds": 124.2915,
+          "bytes": 186934433
+        },
+        {
+          "seconds": 124.70760000000149,
+          "bytes": 190486029
+        },
+        {
+          "seconds": 125.1246000000015,
+          "bytes": 193996049
+        },
+        {
+          "seconds": 125.54089999999852,
+          "bytes": 197528249
+        },
+        {
+          "seconds": 125.958,
+          "bytes": 201045313
+        },
+        {
+          "seconds": 126.37560000000148,
+          "bytes": 204571049
+        },
+        {
+          "seconds": 126.79110000000149,
+          "bytes": 208076161
+        },
+        {
+          "seconds": 127.20780000000447,
+          "bytes": 184923361
+        },
+        {
+          "seconds": 127.62430000000447,
+          "bytes": 188428033
+        },
+        {
+          "seconds": 128.04089999999852,
+          "bytes": 181175017
+        },
+        {
+          "seconds": 128.4576000000015,
+          "bytes": 184679845
+        },
+        {
+          "seconds": 128.87489999999852,
+          "bytes": 188189749
+        },
+        {
+          "seconds": 129.291,
+          "bytes": 191696029
+        },
+        {
+          "seconds": 129.70810000000148,
+          "bytes": 195220929
+        },
+        {
+          "seconds": 130.12470000000297,
+          "bytes": 198737629
+        },
+        {
+          "seconds": 130.541,
+          "bytes": 202260313
+        },
+        {
+          "seconds": 130.95770000000297,
+          "bytes": 205769601
+        },
+        {
+          "seconds": 131.3746000000015,
+          "bytes": 182469529
+        },
+        {
+          "seconds": 131.79089999999852,
+          "bytes": 185969581
+        },
+        {
+          "seconds": 132.2076000000015,
+          "bytes": 189478577
+        },
+        {
+          "seconds": 132.62430000000447,
+          "bytes": 193020021
+        },
+        {
+          "seconds": 133.04110000000148,
+          "bytes": 196517821
+        },
+        {
+          "seconds": 133.458,
+          "bytes": 200032769
+        },
+        {
+          "seconds": 133.8743999999985,
+          "bytes": 203540141
+        },
+        {
+          "seconds": 134.29089999999852,
+          "bytes": 207046053
+        },
+        {
+          "seconds": 134.70810000000148,
+          "bytes": 183798017
+        },
+        {
+          "seconds": 135.12480000000448,
+          "bytes": 187337485
+        },
+        {
+          "seconds": 135.54080000000448,
+          "bytes": 190845689
+        },
+        {
+          "seconds": 135.95780000000448,
+          "bytes": 194365669
+        },
+        {
+          "seconds": 136.3743999999985,
+          "bytes": 197861729
+        },
+        {
+          "seconds": 136.79110000000148,
+          "bytes": 201361725
+        },
+        {
+          "seconds": 137.20780000000448,
+          "bytes": 204869793
+        },
+        {
+          "seconds": 137.6243999999985,
+          "bytes": 181662321
+        },
+        {
+          "seconds": 138.0413999999985,
+          "bytes": 185158145
+        },
+        {
+          "seconds": 138.45780000000448,
+          "bytes": 188673229
+        },
+        {
+          "seconds": 138.87430000000447,
+          "bytes": 192181441
+        },
+        {
+          "seconds": 139.29130000000447,
+          "bytes": 195685213
+        },
+        {
+          "seconds": 139.7085,
+          "bytes": 199183317
+        },
+        {
+          "seconds": 140.1243999999985,
+          "bytes": 202696001
+        },
+        {
+          "seconds": 140.54089999999852,
+          "bytes": 206228853
+        },
+        {
+          "seconds": 140.95789999999852,
+          "bytes": 183045221
+        },
+        {
+          "seconds": 141.3743999999985,
+          "bytes": 186546349
+        },
+        {
+          "seconds": 141.791,
+          "bytes": 190035237
+        },
+        {
+          "seconds": 142.20780000000448,
+          "bytes": 193533969
+        },
+        {
+          "seconds": 142.62430000000447,
+          "bytes": 197028977
+        },
+        {
+          "seconds": 143.04130000000447,
+          "bytes": 200553793
+        },
+        {
+          "seconds": 143.45810000000148,
+          "bytes": 204043741
+        },
+        {
+          "seconds": 143.87430000000447,
+          "bytes": 207557017
+        },
+        {
+          "seconds": 144.29089999999852,
+          "bytes": 184283605
+        },
+        {
+          "seconds": 144.7075,
+          "bytes": 187770561
+        },
+        {
+          "seconds": 145.12430000000447,
+          "bytes": 191259637
+        },
+        {
+          "seconds": 145.541,
+          "bytes": 182108071
+        },
+        {
+          "seconds": 145.958200000003,
+          "bytes": 185609047
+        },
+        {
+          "seconds": 146.374200000003,
+          "bytes": 189111531
+        },
+        {
+          "seconds": 146.791200000003,
+          "bytes": 192614503
+        },
+        {
+          "seconds": 147.208,
+          "bytes": 196112711
+        },
+        {
+          "seconds": 147.62430000000447,
+          "bytes": 199606875
+        },
+        {
+          "seconds": 148.041200000003,
+          "bytes": 203097383
+        },
+        {
+          "seconds": 148.4576000000015,
+          "bytes": 206619487
+        },
+        {
+          "seconds": 148.8753999999985,
+          "bytes": 183336055
+        },
+        {
+          "seconds": 149.291,
+          "bytes": 186844739
+        },
+        {
+          "seconds": 149.708,
+          "bytes": 190330207
+        },
+        {
+          "seconds": 150.124200000003,
+          "bytes": 193822671
+        },
+        {
+          "seconds": 150.5415,
+          "bytes": 197318667
+        },
+        {
+          "seconds": 150.95770000000297,
+          "bytes": 200847487
+        },
+        {
+          "seconds": 151.3743999999985,
+          "bytes": 204339935
+        },
+        {
+          "seconds": 151.7915,
+          "bytes": 207845139
+        },
+        {
+          "seconds": 152.20770000000297,
+          "bytes": 184614155
+        },
+        {
+          "seconds": 152.624200000003,
+          "bytes": 188105979
+        },
+        {
+          "seconds": 153.0413999999985,
+          "bytes": 191592771
+        },
+        {
+          "seconds": 153.45770000000297,
+          "bytes": 195117227
+        },
+        {
+          "seconds": 153.87430000000447,
+          "bytes": 198613219
+        },
+        {
+          "seconds": 154.2913999999985,
+          "bytes": 202120359
+        },
+        {
+          "seconds": 154.70780000000448,
+          "bytes": 205605723
+        },
+        {
+          "seconds": 155.12470000000297,
+          "bytes": 182301315
+        },
+        {
+          "seconds": 155.5416000000015,
+          "bytes": 185796383
+        },
+        {
+          "seconds": 155.95780000000448,
+          "bytes": 189292707
+        },
+        {
+          "seconds": 156.37470000000297,
+          "bytes": 192812299
+        },
+        {
+          "seconds": 156.79080000000448,
+          "bytes": 196300027
+        },
+        {
+          "seconds": 157.20789999999852,
+          "bytes": 199810167
+        },
+        {
+          "seconds": 157.62410000000148,
+          "bytes": 203302967
+        },
+        {
+          "seconds": 158.04080000000448,
+          "bytes": 206789075
+        },
+        {
+          "seconds": 158.45780000000448,
+          "bytes": 183555127
+        },
+        {
+          "seconds": 158.87430000000447,
+          "bytes": 187629751
+        },
+        {
+          "seconds": 159.29080000000448,
+          "bytes": 191123611
+        },
+        {
+          "seconds": 159.708,
+          "bytes": 194626075
+        },
+        {
+          "seconds": 160.12480000000448,
+          "bytes": 198117323
+        },
+        {
+          "seconds": 160.5413999999985,
+          "bytes": 201611691
+        },
+        {
+          "seconds": 160.95789999999852,
+          "bytes": 205104051
+        },
+        {
+          "seconds": 161.37430000000447,
+          "bytes": 182376535
+        },
+        {
+          "seconds": 161.791,
+          "bytes": 185869979
+        },
+        {
+          "seconds": 162.20789999999852,
+          "bytes": 189383423
+        },
+        {
+          "seconds": 162.62410000000148,
+          "bytes": 192876367
+        },
+        {
+          "seconds": 163.041,
+          "bytes": 196362311
+        },
+        {
+          "seconds": 163.4575,
+          "bytes": 199855015
+        },
+        {
+          "seconds": 163.87410000000148,
+          "bytes": 203373371
+        },
+        {
+          "seconds": 164.2906000000015,
+          "bytes": 206880579
+        },
+        {
+          "seconds": 164.7073999999985,
+          "bytes": 183572535
+        },
+        {
+          "seconds": 165.1238999999985,
+          "bytes": 187075855
+        },
+        {
+          "seconds": 165.54110000000148,
+          "bytes": 190572503
+        },
+        {
+          "seconds": 165.958,
+          "bytes": 194066215
+        },
+        {
+          "seconds": 166.3745,
+          "bytes": 197552087
+        },
+        {
+          "seconds": 166.7906000000015,
+          "bytes": 201077043
+        },
+        {
+          "seconds": 167.2073999999985,
+          "bytes": 204577171
+        },
+        {
+          "seconds": 167.624,
+          "bytes": 181381135
+        },
+        {
+          "seconds": 168.0413999999985,
+          "bytes": 184871727
+        },
+        {
+          "seconds": 168.4575,
+          "bytes": 188359911
+        },
+        {
+          "seconds": 168.8743999999985,
+          "bytes": 191856067
+        },
+        {
+          "seconds": 169.29089999999852,
+          "bytes": 195385403
+        },
+        {
+          "seconds": 169.708,
+          "bytes": 198869911
+        },
+        {
+          "seconds": 170.12430000000447,
+          "bytes": 202372015
+        },
+        {
+          "seconds": 170.54110000000148,
+          "bytes": 205867659
+        },
+        {
+          "seconds": 170.9576000000015,
+          "bytes": 182634015
+        },
+        {
+          "seconds": 171.374200000003,
+          "bytes": 186117747
+        },
+        {
+          "seconds": 171.79070000000297,
+          "bytes": 189631631
+        },
+        {
+          "seconds": 172.20730000000447,
+          "bytes": 193137663
+        },
+        {
+          "seconds": 172.62430000000447,
+          "bytes": 196629663
+        },
+        {
+          "seconds": 173.0416000000015,
+          "bytes": 200133047
+        },
+        {
+          "seconds": 173.45789999999852,
+          "bytes": 203622263
+        },
+        {
+          "seconds": 173.8745,
+          "bytes": 207117451
+        },
+        {
+          "seconds": 174.29080000000448,
+          "bytes": 183876019
+        },
+        {
+          "seconds": 174.7075,
+          "bytes": 187396163
+        },
+        {
+          "seconds": 175.124,
+          "bytes": 190884027
+        },
+        {
+          "seconds": 175.54070000000297,
+          "bytes": 194395031
+        },
+        {
+          "seconds": 175.9575,
+          "bytes": 197888135
+        },
+        {
+          "seconds": 176.374200000003,
+          "bytes": 201373147
+        },
+        {
+          "seconds": 176.791200000003,
+          "bytes": 204861587
+        },
+        {
+          "seconds": 177.20770000000297,
+          "bytes": 182615391
+        },
+        {
+          "seconds": 177.624,
+          "bytes": 186114987
+        },
+        {
+          "seconds": 178.041200000003,
+          "bytes": 189620515
+        },
+        {
+          "seconds": 178.45780000000448,
+          "bytes": 193110659
+        },
+        {
+          "seconds": 178.87410000000148,
+          "bytes": 196606167
+        },
+        {
+          "seconds": 179.29130000000447,
+          "bytes": 200100719
+        },
+        {
+          "seconds": 179.7075,
+          "bytes": 203621479
+        },
+        {
+          "seconds": 180.12430000000447,
+          "bytes": 207110887
+        },
+        {
+          "seconds": 180.54110000000148,
+          "bytes": 183774135
+        },
+        {
+          "seconds": 180.9573999999985,
+          "bytes": 187282751
+        },
+        {
+          "seconds": 181.3746000000015,
+          "bytes": 190767519
+        },
+        {
+          "seconds": 181.79110000000148,
+          "bytes": 194255907
+        },
+        {
+          "seconds": 182.208,
+          "bytes": 197753139
+        },
+        {
+          "seconds": 182.62480000000448,
+          "bytes": 201283235
+        },
+        {
+          "seconds": 183.04080000000448,
+          "bytes": 204769527
+        },
+        {
+          "seconds": 183.4575,
+          "bytes": 181562099
+        },
+        {
+          "seconds": 183.87430000000447,
+          "bytes": 185063783
+        },
+        {
+          "seconds": 184.29080000000448,
+          "bytes": 188557859
+        },
+        {
+          "seconds": 184.7073999999985,
+          "bytes": 192043471
+        },
+        {
+          "seconds": 185.12410000000148,
+          "bytes": 195568355
+        },
+        {
+          "seconds": 185.541,
+          "bytes": 199064855
+        },
+        {
+          "seconds": 185.95780000000448,
+          "bytes": 202573183
+        },
+        {
+          "seconds": 186.37430000000447,
+          "bytes": 206059083
+        },
+        {
+          "seconds": 186.79130000000447,
+          "bytes": 182790211
+        },
+        {
+          "seconds": 187.209200000003,
+          "bytes": 186283995
+        },
+        {
+          "seconds": 187.6246000000015,
+          "bytes": 189816891
+        },
+        {
+          "seconds": 188.04070000000297,
+          "bytes": 193303047
+        },
+        {
+          "seconds": 188.4575,
+          "bytes": 196790479
+        },
+        {
+          "seconds": 188.87430000000447,
+          "bytes": 200300923
+        },
+        {
+          "seconds": 189.29089999999852,
+          "bytes": 203795127
+        },
+        {
+          "seconds": 189.70770000000297,
+          "bytes": 207280971
+        },
+        {
+          "seconds": 190.124,
+          "bytes": 184023419
+        },
+        {
+          "seconds": 190.54110000000148,
+          "bytes": 187556799
+        },
+        {
+          "seconds": 190.95770000000297,
+          "bytes": 191049171
+        },
+        {
+          "seconds": 191.3738999999985,
+          "bytes": 194551515
+        },
+        {
+          "seconds": 191.791,
+          "bytes": 198038159
+        },
+        {
+          "seconds": 192.2073999999985,
+          "bytes": 201533039
+        },
+        {
+          "seconds": 192.62410000000148,
+          "bytes": 205023451
+        },
+        {
+          "seconds": 193.0475,
+          "bytes": 182886347
+        },
+        {
+          "seconds": 193.46430000000447,
+          "bytes": 186379759
+        },
+        {
+          "seconds": 193.88089999999852,
+          "bytes": 189890059
+        },
+        {
+          "seconds": 194.29780000000446,
+          "bytes": 193379107
+        },
+        {
+          "seconds": 194.7143999999985,
+          "bytes": 196861803
+        },
+        {
+          "seconds": 195.13130000000447,
+          "bytes": 200352135
+        },
+        {
+          "seconds": 195.5476000000015,
+          "bytes": 203879919
+        },
+        {
+          "seconds": 195.96410000000148,
+          "bytes": 207370959
+        },
+        {
+          "seconds": 196.38080000000448,
+          "bytes": 184108107
+        },
+        {
+          "seconds": 196.7975,
+          "bytes": 187612479
+        },
+        {
+          "seconds": 197.2145,
+          "bytes": 191106999
+        },
+        {
+          "seconds": 197.63080000000448,
+          "bytes": 194595911
+        },
+        {
+          "seconds": 198.04770000000298,
+          "bytes": 198078779
+        },
+        {
+          "seconds": 198.4643999999985,
+          "bytes": 201603719
+        },
+        {
+          "seconds": 198.881,
+          "bytes": 205097715
+        },
+        {
+          "seconds": 199.2976000000015,
+          "bytes": 181884715
+        },
+        {
+          "seconds": 199.714200000003,
+          "bytes": 185372187
+        },
+        {
+          "seconds": 200.131,
+          "bytes": 188862231
+        },
+        {
+          "seconds": 200.5475,
+          "bytes": 192357339
+        },
+        {
+          "seconds": 200.964,
+          "bytes": 195883527
+        },
+        {
+          "seconds": 201.381200000003,
+          "bytes": 199365375
+        },
+        {
+          "seconds": 201.7976000000015,
+          "bytes": 202868511
+        },
+        {
+          "seconds": 202.21430000000447,
+          "bytes": 206362343
+        },
+        {
+          "seconds": 202.6306000000015,
+          "bytes": 183136203
+        },
+        {
+          "seconds": 203.04770000000298,
+          "bytes": 186619691
+        },
+        {
+          "seconds": 203.464,
+          "bytes": 190145119
+        },
+        {
+          "seconds": 203.88070000000297,
+          "bytes": 193639415
+        },
+        {
+          "seconds": 204.29730000000447,
+          "bytes": 197128235
+        },
+        {
+          "seconds": 204.71410000000148,
+          "bytes": 200624875
+        },
+        {
+          "seconds": 205.131,
+          "bytes": 204113999
+        },
+        {
+          "seconds": 205.5476000000015,
+          "bytes": 207606675
+        },
+        {
+          "seconds": 205.96389999999852,
+          "bytes": 184403323
+        },
+        {
+          "seconds": 206.38089999999852,
+          "bytes": 187896787
+        },
+        {
+          "seconds": 206.79780000000446,
+          "bytes": 191385431
+        },
+        {
+          "seconds": 207.21430000000447,
+          "bytes": 194890967
+        },
+        {
+          "seconds": 207.63130000000447,
+          "bytes": 198382979
+        },
+        {
+          "seconds": 208.0476000000015,
+          "bytes": 201864583
+        },
+        {
+          "seconds": 208.46410000000148,
+          "bytes": 205353751
+        },
+        {
+          "seconds": 208.88089999999852,
+          "bytes": 178615189
+        },
+        {
+          "seconds": 209.29780000000446,
+          "bytes": 182109749
+        },
+        {
+          "seconds": 209.71410000000148,
+          "bytes": 185608641
+        },
+        {
+          "seconds": 210.131200000003,
+          "bytes": 189098581
+        },
+        {
+          "seconds": 210.5476000000015,
+          "bytes": 192593473
+        },
+        {
+          "seconds": 210.964,
+          "bytes": 196082569
+        },
+        {
+          "seconds": 211.38070000000297,
+          "bytes": 199600105
+        },
+        {
+          "seconds": 211.7975,
+          "bytes": 203089925
+        },
+        {
+          "seconds": 212.21430000000447,
+          "bytes": 179760601
+        },
+        {
+          "seconds": 212.6305,
+          "bytes": 183264377
+        },
+        {
+          "seconds": 213.0473999999985,
+          "bytes": 186747061
+        },
+        {
+          "seconds": 213.4646000000015,
+          "bytes": 190237145
+        },
+        {
+          "seconds": 213.88089999999852,
+          "bytes": 193760385
+        },
+        {
+          "seconds": 214.2973999999985,
+          "bytes": 197254837
+        },
+        {
+          "seconds": 214.714200000003,
+          "bytes": 200740641
+        },
+        {
+          "seconds": 215.13080000000448,
+          "bytes": 177534573
+        },
+        {
+          "seconds": 215.5473999999985,
+          "bytes": 181029717
+        },
+        {
+          "seconds": 215.96430000000447,
+          "bytes": 184519981
+        },
+        {
+          "seconds": 216.38080000000448,
+          "bytes": 188004905
+        },
+        {
+          "seconds": 216.7975,
+          "bytes": 191529089
+        },
+        {
+          "seconds": 217.21430000000447,
+          "bytes": 195022629
+        },
+        {
+          "seconds": 217.63070000000297,
+          "bytes": 198525477
+        },
+        {
+          "seconds": 218.0475,
+          "bytes": 202007945
+        },
+        {
+          "seconds": 218.464,
+          "bytes": 178772693
+        },
+        {
+          "seconds": 218.88080000000448,
+          "bytes": 182265413
+        },
+        {
+          "seconds": 219.298200000003,
+          "bytes": 185790165
+        },
+        {
+          "seconds": 219.7146000000015,
+          "bytes": 189276241
+        },
+        {
+          "seconds": 220.13070000000297,
+          "bytes": 192765361
+        },
+        {
+          "seconds": 220.5473999999985,
+          "bytes": 196272829
+        },
+        {
+          "seconds": 220.96389999999852,
+          "bytes": 199761537
+        },
+        {
+          "seconds": 221.38080000000448,
+          "bytes": 203242453
+        },
+        {
+          "seconds": 221.7976000000015,
+          "bytes": 180033345
+        },
+        {
+          "seconds": 222.21389999999852,
+          "bytes": 183526577
+        },
+        {
+          "seconds": 222.6306000000015,
+          "bytes": 187013853
+        },
+        {
+          "seconds": 223.04770000000298,
+          "bytes": 190510305
+        },
+        {
+          "seconds": 223.46410000000148,
+          "bytes": 193999241
+        },
+        {
+          "seconds": 223.88070000000297,
+          "bytes": 178427637
+        },
+        {
+          "seconds": 224.29780000000446,
+          "bytes": 181921165
+        },
+        {
+          "seconds": 224.714200000003,
+          "bytes": 185441413
+        },
+        {
+          "seconds": 225.13110000000148,
+          "bytes": 188932325
+        },
+        {
+          "seconds": 225.5473999999985,
+          "bytes": 192446189
+        },
+        {
+          "seconds": 225.964,
+          "bytes": 195935101
+        },
+        {
+          "seconds": 226.3805,
+          "bytes": 199417657
+        },
+        {
+          "seconds": 226.79730000000447,
+          "bytes": 202907257
+        },
+        {
+          "seconds": 227.2143999999985,
+          "bytes": 179649017
+        },
+        {
+          "seconds": 227.631,
+          "bytes": 183135517
+        },
+        {
+          "seconds": 228.047200000003,
+          "bytes": 186622457
+        },
+        {
+          "seconds": 228.464,
+          "bytes": 190125769
+        },
+        {
+          "seconds": 228.88070000000297,
+          "bytes": 193619493
+        },
+        {
+          "seconds": 229.2973999999985,
+          "bytes": 197109629
+        },
+        {
+          "seconds": 229.71389999999852,
+          "bytes": 200627921
+        },
+        {
+          "seconds": 230.13089999999852,
+          "bytes": 177472097
+        },
+        {
+          "seconds": 230.5473999999985,
+          "bytes": 180970609
+        },
+        {
+          "seconds": 230.96389999999852,
+          "bytes": 184473581
+        },
+        {
+          "seconds": 231.38130000000447,
+          "bytes": 187956561
+        },
+        {
+          "seconds": 231.79770000000298,
+          "bytes": 191446513
+        },
+        {
+          "seconds": 232.21389999999852,
+          "bytes": 194942957
+        },
+        {
+          "seconds": 232.63070000000297,
+          "bytes": 198466525
+        },
+        {
+          "seconds": 233.047200000003,
+          "bytes": 201955205
+        },
+        {
+          "seconds": 233.4645,
+          "bytes": 178741849
+        },
+        {
+          "seconds": 233.881,
+          "bytes": 182235237
+        },
+        {
+          "seconds": 234.2975,
+          "bytes": 185723321
+        },
+        {
+          "seconds": 234.71380000000448,
+          "bytes": 189205841
+        },
+        {
+          "seconds": 235.13080000000448,
+          "bytes": 192731097
+        },
+        {
+          "seconds": 235.54730000000447,
+          "bytes": 196224037
+        },
+        {
+          "seconds": 235.96430000000447,
+          "bytes": 199711313
+        },
+        {
+          "seconds": 236.38080000000448,
+          "bytes": 203212857
+        },
+        {
+          "seconds": 236.79780000000446,
+          "bytes": 179972617
+        },
+        {
+          "seconds": 237.214200000003,
+          "bytes": 184277753
+        },
+        {
+          "seconds": 237.6306000000015,
+          "bytes": 187801569
+        },
+        {
+          "seconds": 238.0473999999985,
+          "bytes": 191284413
+        },
+        {
+          "seconds": 238.4643999999985,
+          "bytes": 194774165
+        },
+        {
+          "seconds": 238.8806000000015,
+          "bytes": 178720149
+        },
+        {
+          "seconds": 239.2973999999985,
+          "bytes": 182212305
+        },
+        {
+          "seconds": 239.714,
+          "bytes": 185696913
+        },
+        {
+          "seconds": 240.13080000000448,
+          "bytes": 189206737
+        },
+        {
+          "seconds": 240.5476000000015,
+          "bytes": 192717085
+        },
+        {
+          "seconds": 240.9643999999985,
+          "bytes": 196207645
+        },
+        {
+          "seconds": 241.381200000003,
+          "bytes": 199708509
+        },
+        {
+          "seconds": 241.7975,
+          "bytes": 203195393
+        },
+        {
+          "seconds": 242.21430000000447,
+          "bytes": 179907481
+        },
+        {
+          "seconds": 242.63070000000297,
+          "bytes": 183395901
+        },
+        {
+          "seconds": 243.04789999999852,
+          "bytes": 186914045
+        },
+        {
+          "seconds": 243.464,
+          "bytes": 190402813
+        },
+        {
+          "seconds": 243.881200000003,
+          "bytes": 193896585
+        },
+        {
+          "seconds": 244.2975,
+          "bytes": 197400529
+        },
+        {
+          "seconds": 244.71410000000148,
+          "bytes": 200883265
+        },
+        {
+          "seconds": 245.13080000000448,
+          "bytes": 177621197
+        },
+        {
+          "seconds": 245.5475,
+          "bytes": 181153441
+        },
+        {
+          "seconds": 245.96480000000446,
+          "bytes": 184646505
+        },
+        {
+          "seconds": 246.3805,
+          "bytes": 188129353
+        },
+        {
+          "seconds": 246.79730000000447,
+          "bytes": 191632449
+        },
+        {
+          "seconds": 247.21410000000148,
+          "bytes": 195125441
+        },
+        {
+          "seconds": 247.6306000000015,
+          "bytes": 198614325
+        },
+        {
+          "seconds": 248.047200000003,
+          "bytes": 202121445
+        },
+        {
+          "seconds": 248.464200000003,
+          "bytes": 178836537
+        },
+        {
+          "seconds": 248.88070000000297,
+          "bytes": 182329977
+        },
+        {
+          "seconds": 249.2973999999985,
+          "bytes": 185833101
+        },
+        {
+          "seconds": 249.71410000000148,
+          "bytes": 189313985
+        },
+        {
+          "seconds": 250.13080000000448,
+          "bytes": 192802029
+        },
+        {
+          "seconds": 250.5473999999985,
+          "bytes": 196295501
+        },
+        {
+          "seconds": 250.96389999999852,
+          "bytes": 199818425
+        },
+        {
+          "seconds": 251.3806000000015,
+          "bytes": 203299777
+        },
+        {
+          "seconds": 251.7975,
+          "bytes": 180071525
+        },
+        {
+          "seconds": 252.214200000003,
+          "bytes": 183579089
+        },
+        {
+          "seconds": 252.6305,
+          "bytes": 187068201
+        },
+        {
+          "seconds": 253.04770000000298,
+          "bytes": 190550513
+        },
+        {
+          "seconds": 253.464200000003,
+          "bytes": 179823293
+        },
+        {
+          "seconds": 253.88080000000448,
+          "bytes": 183320725
+        },
+        {
+          "seconds": 254.29730000000447,
+          "bytes": 186810545
+        },
+        {
+          "seconds": 254.7145,
+          "bytes": 190309389
+        },
+        {
+          "seconds": 255.1306000000015,
+          "bytes": 193799581
+        },
+        {
+          "seconds": 255.54730000000447,
+          "bytes": 197294309
+        },
+        {
+          "seconds": 255.96389999999852,
+          "bytes": 200813577
+        },
+        {
+          "seconds": 256.380700000003,
+          "bytes": 177507021
+        },
+        {
+          "seconds": 256.797700000003,
+          "bytes": 180996521
+        },
+        {
+          "seconds": 257.2141000000015,
+          "bytes": 184506929
+        },
+        {
+          "seconds": 257.63039999999853,
+          "bytes": 187995793
+        },
+        {
+          "seconds": 258.0473999999985,
+          "bytes": 191479973
+        },
+        {
+          "seconds": 258.46439999999853,
+          "bytes": 194973409
+        },
+        {
+          "seconds": 258.8808999999985,
+          "bytes": 198500293
+        },
+        {
+          "seconds": 259.297700000003,
+          "bytes": 201988889
+        },
+        {
+          "seconds": 259.7138999999985,
+          "bytes": 178796217
+        },
+        {
+          "seconds": 260.1305,
+          "bytes": 182306389
+        },
+        {
+          "seconds": 260.547200000003,
+          "bytes": 185799061
+        },
+        {
+          "seconds": 260.9638000000045,
+          "bytes": 189286401
+        },
+        {
+          "seconds": 261.380700000003,
+          "bytes": 192804901
+        },
+        {
+          "seconds": 261.797200000003,
+          "bytes": 196293773
+        },
+        {
+          "seconds": 262.2141000000015,
+          "bytes": 199787681
+        },
+        {
+          "seconds": 262.6306000000015,
+          "bytes": 203289537
+        },
+        {
+          "seconds": 263.047,
+          "bytes": 180015425
+        },
+        {
+          "seconds": 263.4638999999985,
+          "bytes": 183502849
+        },
+        {
+          "seconds": 263.8805,
+          "bytes": 187032769
+        },
+        {
+          "seconds": 264.2973999999985,
+          "bytes": 190525201
+        },
+        {
+          "seconds": 264.7138000000045,
+          "bytes": 194017789
+        },
+        {
+          "seconds": 265.1306000000015,
+          "bytes": 197519077
+        },
+        {
+          "seconds": 265.5478000000045,
+          "bytes": 201012621
+        },
+        {
+          "seconds": 265.9638000000045,
+          "bytes": 204511245
+        },
+        {
+          "seconds": 266.38080000000446,
+          "bytes": 181223089
+        },
+        {
+          "seconds": 266.7973999999985,
+          "bytes": 184744241
+        },
+        {
+          "seconds": 267.21420000000296,
+          "bytes": 188232093
+        },
+        {
+          "seconds": 267.6305,
+          "bytes": 191715365
+        },
+        {
+          "seconds": 268.04760000000147,
+          "bytes": 195207753
+        },
+        {
+          "seconds": 268.4646000000015,
+          "bytes": 179123177
+        },
+        {
+          "seconds": 268.8806000000015,
+          "bytes": 182614221
+        },
+        {
+          "seconds": 269.2973000000045,
+          "bytes": 186135429
+        },
+        {
+          "seconds": 269.7138000000045,
+          "bytes": 189614461
+        },
+        {
+          "seconds": 270.1311000000015,
+          "bytes": 193100881
+        },
+        {
+          "seconds": 270.5475,
+          "bytes": 196609525
+        },
+        {
+          "seconds": 270.9638000000045,
+          "bytes": 200093405
+        },
+        {
+          "seconds": 271.38080000000446,
+          "bytes": 176750317
+        },
+        {
+          "seconds": 271.7973000000045,
+          "bytes": 180269913
+        },
+        {
+          "seconds": 272.21420000000296,
+          "bytes": 183758621
+        },
+        {
+          "seconds": 272.6311000000015,
+          "bytes": 187248937
+        },
+        {
+          "seconds": 273.04760000000147,
+          "bytes": 190739609
+        },
+        {
+          "seconds": 273.464,
+          "bytes": 194226453
+        },
+        {
+          "seconds": 273.8806000000015,
+          "bytes": 197715885
+        },
+        {
+          "seconds": 274.297700000003,
+          "bytes": 201199137
+        },
+        {
+          "seconds": 274.7138999999985,
+          "bytes": 178007625
+        },
+        {
+          "seconds": 275.13080000000446,
+          "bytes": 181495945
+        },
+        {
+          "seconds": 275.5475,
+          "bytes": 184983765
+        },
+        {
+          "seconds": 275.9638000000045,
+          "bytes": 188481117
+        },
+        {
+          "seconds": 276.380700000003,
+          "bytes": 191957721
+        },
+        {
+          "seconds": 276.79820000000296,
+          "bytes": 195441705
+        },
+        {
+          "seconds": 277.21420000000296,
+          "bytes": 198967481
+        },
+        {
+          "seconds": 277.6306000000015,
+          "bytes": 202454181
+        },
+        {
+          "seconds": 278.047700000003,
+          "bytes": 179212609
+        },
+        {
+          "seconds": 278.46420000000296,
+          "bytes": 182710385
+        },
+        {
+          "seconds": 278.8805,
+          "bytes": 186198625
+        },
+        {
+          "seconds": 279.2973999999985,
+          "bytes": 189682677
+        },
+        {
+          "seconds": 279.7138999999985,
+          "bytes": 193195377
+        },
+        {
+          "seconds": 280.1306000000015,
+          "bytes": 196679009
+        },
+        {
+          "seconds": 280.5473000000045,
+          "bytes": 200168489
+        },
+        {
+          "seconds": 280.9638999999985,
+          "bytes": 203666725
+        },
+        {
+          "seconds": 281.381,
+          "bytes": 180453245
+        },
+        {
+          "seconds": 281.797700000003,
+          "bytes": 183937349
+        },
+        {
+          "seconds": 282.214700000003,
+          "bytes": 187448821
+        },
+        {
+          "seconds": 282.6308999999985,
+          "bytes": 190947713
+        },
+        {
+          "seconds": 283.047200000003,
+          "bytes": 194424469
+        },
+        {
+          "seconds": 283.46420000000296,
+          "bytes": 178533553
+        },
+        {
+          "seconds": 283.8806000000015,
+          "bytes": 182039613
+        },
+        {
+          "seconds": 284.2975,
+          "bytes": 185525033
+        },
+        {
+          "seconds": 284.7141000000015,
+          "bytes": 189003433
+        },
+        {
+          "seconds": 285.130700000003,
+          "bytes": 192523521
+        },
+        {
+          "seconds": 285.547200000003,
+          "bytes": 196013153
+        },
+        {
+          "seconds": 285.963700000003,
+          "bytes": 199496557
+        },
+        {
+          "seconds": 286.3806000000015,
+          "bytes": 202992021
+        },
+        {
+          "seconds": 286.79839999999854,
+          "bytes": 179725889
+        },
+        {
+          "seconds": 287.2138000000045,
+          "bytes": 183216113
+        },
+        {
+          "seconds": 287.6305,
+          "bytes": 186736137
+        },
+        {
+          "seconds": 288.0475,
+          "bytes": 190215729
+        },
+        {
+          "seconds": 288.464,
+          "bytes": 193699405
+        },
+        {
+          "seconds": 288.8806000000015,
+          "bytes": 197203037
+        },
+        {
+          "seconds": 289.2975,
+          "bytes": 200687381
+        },
+        {
+          "seconds": 289.7138999999985,
+          "bytes": 177410373
+        },
+        {
+          "seconds": 290.13130000000444,
+          "bytes": 180925729
+        },
+        {
+          "seconds": 290.5475,
+          "bytes": 184423485
+        },
+        {
+          "seconds": 290.9638000000045,
+          "bytes": 187905233
+        },
+        {
+          "seconds": 291.38080000000446,
+          "bytes": 191382569
+        },
+        {
+          "seconds": 291.79760000000147,
+          "bytes": 194881549
+        },
+        {
+          "seconds": 292.21430000000447,
+          "bytes": 198370153
+        },
+        {
+          "seconds": 292.6305,
+          "bytes": 201852989
+        },
+        {
+          "seconds": 293.0473999999985,
+          "bytes": 178629289
+        },
+        {
+          "seconds": 293.4645,
+          "bytes": 182113505
+        },
+        {
+          "seconds": 293.8806000000015,
+          "bytes": 185600441
+        },
+        {
+          "seconds": 294.2973000000045,
+          "bytes": 189097809
+        },
+        {
+          "seconds": 294.7138000000045,
+          "bytes": 192573477
+        },
+        {
+          "seconds": 295.1305,
+          "bytes": 179662049
+        },
+        {
+          "seconds": 295.547700000003,
+          "bytes": 183187917
+        },
+        {
+          "seconds": 295.9638999999985,
+          "bytes": 186672073
+        },
+        {
+          "seconds": 296.3805,
+          "bytes": 190150533
+        },
+        {
+          "seconds": 296.7973999999985,
+          "bytes": 193647749
+        },
+        {
+          "seconds": 297.2138999999985,
+          "bytes": 197139777
+        },
+        {
+          "seconds": 297.63080000000446,
+          "bytes": 200627501
+        },
+        {
+          "seconds": 298.0473999999985,
+          "bytes": 177388121
+        },
+        {
+          "seconds": 298.4638999999985,
+          "bytes": 180872381
+        },
+        {
+          "seconds": 298.88039999999853,
+          "bytes": 184364529
+        },
+        {
+          "seconds": 299.2973000000045,
+          "bytes": 187848265
+        },
+        {
+          "seconds": 299.7138000000045,
+          "bytes": 191340061
+        },
+        {
+          "seconds": 300.130700000003,
+          "bytes": 194824893
+        },
+        {
+          "seconds": 300.547200000003,
+          "bytes": 198313349
+        },
+        {
+          "seconds": 300.9638000000045,
+          "bytes": 201831897
+        },
+        {
+          "seconds": 301.38030000000447,
+          "bytes": 178609081
+        },
+        {
+          "seconds": 301.797200000003,
+          "bytes": 182098005
+        },
+        {
+          "seconds": 302.2138000000045,
+          "bytes": 185600793
+        },
+        {
+          "seconds": 302.63130000000444,
+          "bytes": 189083985
+        },
+        {
+          "seconds": 303.047200000003,
+          "bytes": 192561433
+        },
+        {
+          "seconds": 303.4638000000045,
+          "bytes": 196082257
+        },
+        {
+          "seconds": 303.880700000003,
+          "bytes": 199570609
+        },
+        {
+          "seconds": 304.2973999999985,
+          "bytes": 203054341
+        },
+        {
+          "seconds": 304.7138000000045,
+          "bytes": 179800153
+        },
+        {
+          "seconds": 305.1306000000015,
+          "bytes": 183283197
+        },
+        {
+          "seconds": 305.5471000000015,
+          "bytes": 186770493
+        },
+        {
+          "seconds": 305.96360000000146,
+          "bytes": 190288161
+        },
+        {
+          "seconds": 306.38080000000446,
+          "bytes": 193765317
+        },
+        {
+          "seconds": 306.797200000003,
+          "bytes": 197249049
+        },
+        {
+          "seconds": 307.2138999999985,
+          "bytes": 148810520
+        },
+        {
+          "seconds": 307.631,
+          "bytes": 152310304
+        },
+        {
+          "seconds": 308.047,
+          "bytes": 155789548
+        },
+        {
+          "seconds": 308.463700000003,
+          "bytes": 159271840
+        },
+        {
+          "seconds": 308.8806000000015,
+          "bytes": 162797920
+        },
+        {
+          "seconds": 309.2973000000045,
+          "bytes": 166281572
+        },
+        {
+          "seconds": 309.7138000000045,
+          "bytes": 169759432
+        },
+        {
+          "seconds": 310.1306000000015,
+          "bytes": 173290368
+        },
+        {
+          "seconds": 310.5475,
+          "bytes": 150045152
+        },
+        {
+          "seconds": 310.9638000000045,
+          "bytes": 153534320
+        },
+        {
+          "seconds": 311.38039999999853,
+          "bytes": 157055272
+        },
+        {
+          "seconds": 311.79760000000147,
+          "bytes": 160544964
+        },
+        {
+          "seconds": 312.214,
+          "bytes": 164040168
+        },
+        {
+          "seconds": 312.631,
+          "bytes": 167546324
+        },
+        {
+          "seconds": 313.0473000000045,
+          "bytes": 171031436
+        },
+        {
+          "seconds": 313.4638000000045,
+          "bytes": 147772916
+        },
+        {
+          "seconds": 313.8806000000015,
+          "bytes": 151308084
+        },
+        {
+          "seconds": 314.2973000000045,
+          "bytes": 154796464
+        },
+        {
+          "seconds": 314.71360000000146,
+          "bytes": 158280284
+        },
+        {
+          "seconds": 315.1306000000015,
+          "bytes": 134705460
+        },
+        {
+          "seconds": 315.5473000000045,
+          "bytes": 138218032
+        },
+        {
+          "seconds": 315.9303999999985,
+          "bytes": 141427604
+        }
+      ]
+    },
+    "environment": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0",
+      "hardwareConcurrency": 24,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "drawingBuffer": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 (0x00002704) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "finalState": {
+      "position": [
+        11554.805908203125,
+        86.21495819091797,
+        -1458.2098388671875
+      ],
+      "velocity": [
+        -0.73974609375,
+        0,
+        0.1080322265625
+      ],
+      "mode": "GROUNDED",
+      "surface": "downtown-oakland",
+      "agl": 0.019956982135772683,
+      "landing": "hard",
+      "recoveries": 0,
+      "equipment": "HERO",
+      "progress": 0,
+      "completedCycles": 0,
+      "streaming": {
+        "resident": 21,
+        "pending": 0,
+        "decoded": 0,
+        "loads": 77,
+        "evictions": 56,
+        "rebases": 5,
+        "origin": [
+          10000,
+          0,
+          -1000
+        ],
+        "holding": false,
+        "status": "",
+        "errors": [],
+        "peakResidents": 23,
+        "maxCommitMs": 128.10000000149012,
+        "holdFrames": 0
+      },
+      "destinations": [
+        {
+          "id": "foundry",
+          "name": "Foundry Tower",
+          "position": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "sf:201006.0006530:0",
+          "id": "north-beach",
+          "name": "North Beach survey roof",
+          "position": [
+            -623.884,
+            38.107,
+            -978.938
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "sf:201006.0006568:0",
+          "id": "chinatown",
+          "name": "Chinatown survey roof",
+          "position": [
+            -498.355,
+            55.625,
+            -209.981
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+          "id": "soma",
+          "name": "SoMa survey roof",
+          "position": [
+            -308.502,
+            11.41,
+            1530.842
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+          "id": "mission",
+          "name": "Mission survey roof",
+          "position": [
+            -1371.774,
+            28.218,
+            3636.204
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+          "id": "west-oakland",
+          "name": "West Oakland survey roof",
+          "position": [
+            9397.479,
+            12.558,
+            -1494.797
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+          "id": "downtown-oakland",
+          "name": "Downtown Oakland survey roof",
+          "position": [
+            11554.807,
+            86.035,
+            -1458.21
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+          "id": "jack-london-square",
+          "name": "Jack London Square survey roof",
+          "position": [
+            10815.531,
+            13.361,
+            -443.981
+          ]
+        }
+      ],
+      "facility": {
+        "office": [
+          645.7069158949217,
+          170.638,
+          -161.1444812581605
+        ],
+        "station": [
+          658.604,
+          170.638,
+          -148.588
+        ],
+        "terrace": [
+          670.784579432574,
+          170.638,
+          -136.7291010339595
+        ],
+        "yaw": -0.7720176206420798,
+        "floorY": 169.708
+      }
+    },
+    "notes": "Frame intervals include scheduling and GPU backpressure. CPU is JS simulation/HUD/render submission, not GPU duration. JS heap excludes full WASM/GPU/browser memory. Regional residency and shifts are reported in finalState.streaming when enabled."
+  },
+  "final": {
+    "position": [
+      11554.805908203125,
+      86.21495819091797,
+      -1458.2098388671875
+    ],
+    "velocity": [
+      -0.73974609375,
+      0,
+      0.1080322265625
+    ],
+    "mode": "GROUNDED",
+    "surface": "downtown-oakland",
+    "agl": 0.019956982135772683,
+    "landing": "hard",
+    "recoveries": 0,
+    "equipment": "HERO",
+    "progress": 0,
+    "completedCycles": 0,
+    "streaming": {
+      "resident": 21,
+      "pending": 0,
+      "decoded": 0,
+      "loads": 77,
+      "evictions": 56,
+      "rebases": 5,
+      "origin": [
+        10000,
+        0,
+        -1000
+      ],
+      "holding": false,
+      "status": "",
+      "errors": [],
+      "peakResidents": 23,
+      "maxCommitMs": 128.10000000149012,
+      "holdFrames": 0
+    },
+    "destinations": [
+      {
+        "id": "foundry",
+        "name": "Foundry Tower",
+        "position": [
+          670.784579432574,
+          170.638,
+          -136.7291010339595
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006530:0",
+        "id": "north-beach",
+        "name": "North Beach survey roof",
+        "position": [
+          -623.884,
+          38.107,
+          -978.938
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006568:0",
+        "id": "chinatown",
+        "name": "Chinatown survey roof",
+        "position": [
+          -498.355,
+          55.625,
+          -209.981
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+        "id": "soma",
+        "name": "SoMa survey roof",
+        "position": [
+          -308.502,
+          11.41,
+          1530.842
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+        "id": "mission",
+        "name": "Mission survey roof",
+        "position": [
+          -1371.774,
+          28.218,
+          3636.204
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+        "id": "west-oakland",
+        "name": "West Oakland survey roof",
+        "position": [
+          9397.479,
+          12.558,
+          -1494.797
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+        "id": "downtown-oakland",
+        "name": "Downtown Oakland survey roof",
+        "position": [
+          11554.807,
+          86.035,
+          -1458.21
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+        "id": "jack-london-square",
+        "name": "Jack London Square survey roof",
+        "position": [
+          10815.531,
+          13.361,
+          -443.981
+        ]
+      }
+    ],
+    "facility": {
+      "office": [
+        645.7069158949217,
+        170.638,
+        -161.1444812581605
+      ],
+      "station": [
+        658.604,
+        170.638,
+        -148.588
+      ],
+      "terrace": [
+        670.784579432574,
+        170.638,
+        -136.7291010339595
+      ],
+      "yaw": -0.7720176206420798,
+      "floorY": 169.708
+    }
+  },
+  "pageErrors": [],
+  "failedRequests": []
+}

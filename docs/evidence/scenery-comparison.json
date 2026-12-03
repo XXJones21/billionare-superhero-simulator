@@ -1,0 +1,163 @@
+{
+  "recordedUtc": "2026-10-02T02:32:16.371Z",
+  "pass": true,
+  "runs": [
+    {
+      "enabled": false,
+      "seconds": 234.05959999999402,
+      "distanceMeters": 40799.357140955326,
+      "maxSpeedKmh": 700,
+      "medianMs": [
+        6.900000000008731,
+        6.900000000008731,
+        6.900000000023283,
+        6.900000000023283
+      ],
+      "p95Ms": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "worstFrameMs": 76.39999999999418,
+      "over50ms": 4,
+      "peakDrawCalls": 191,
+      "peakTriangles": 777224,
+      "peakGeometries": 355,
+      "peakTextures": 6,
+      "endpointResources": [
+        {
+          "drawCalls": 102,
+          "triangles": 412925,
+          "geometries": 328,
+          "textures": 5
+        },
+        {
+          "drawCalls": 107,
+          "triangles": 700127,
+          "geometries": 260,
+          "textures": 6
+        },
+        {
+          "drawCalls": 102,
+          "triangles": 412925,
+          "geometries": 333,
+          "textures": 6
+        },
+        {
+          "drawCalls": 107,
+          "triangles": 700127,
+          "geometries": 254,
+          "textures": 6
+        }
+      ],
+      "heapPeakBytes": 140341814,
+      "heapEndBytes": [
+        115133868,
+        104308225,
+        116128397,
+        103568561
+      ],
+      "peakResidents": 24,
+      "holdFrames": 0,
+      "rebases": 17,
+      "recoveries": 0,
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0",
+        "hardwareConcurrency": 24,
+        "viewport": [
+          1440,
+          900
+        ],
+        "drawingBuffer": [
+          1440,
+          900
+        ],
+        "pixelRatio": 1,
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 (0x00002704) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    },
+    {
+      "enabled": true,
+      "seconds": 233.90200000000002,
+      "distanceMeters": 40770.18966048717,
+      "maxSpeedKmh": 700,
+      "medianMs": [
+        6.900000000008731,
+        6.900000000008731,
+        6.900000000023283,
+        6.900000000023283
+      ],
+      "p95Ms": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "worstFrameMs": 62.60000000000582,
+      "over50ms": 4,
+      "peakDrawCalls": 226,
+      "peakTriangles": 1222140,
+      "peakGeometries": 417,
+      "peakTextures": 13,
+      "endpointResources": [
+        {
+          "drawCalls": 105,
+          "triangles": 857841,
+          "geometries": 377,
+          "textures": 12
+        },
+        {
+          "drawCalls": 109,
+          "triangles": 1144915,
+          "geometries": 336,
+          "textures": 13
+        },
+        {
+          "drawCalls": 105,
+          "triangles": 857841,
+          "geometries": 387,
+          "textures": 13
+        },
+        {
+          "drawCalls": 109,
+          "triangles": 1144915,
+          "geometries": 336,
+          "textures": 13
+        }
+      ],
+      "heapPeakBytes": 159218467,
+      "heapEndBytes": [
+        136192924,
+        120485590,
+        150287114,
+        141448723
+      ],
+      "peakResidents": 24,
+      "holdFrames": 0,
+      "rebases": 17,
+      "recoveries": 0,
+      "environment": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0",
+        "hardwareConcurrency": 24,
+        "viewport": [
+          1440,
+          900
+        ],
+        "drawingBuffer": [
+          1440,
+          900
+        ],
+        "pixelRatio": 1,
+        "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 (0x00002704) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      }
+    }
+  ],
+  "nightLanding": {
+    "pass": true,
+    "mode": "GROUNDED",
+    "landing": "safe"
+  },
+  "sameViewpointDayNight": true,
+  "notes": "Sequential production runs, two cross-bay round trips each. Calendar frozen through explicit debug UI; real controller input, no warps. Per-leg percentiles, not pooled percentiles. Geometry/texture counts are renderer resources; JS heap excludes GPU/WASM/browser memory. Other desktop workloads are uncontrolled. The off path retains the same sky and nearby loading/retention rules."
+}

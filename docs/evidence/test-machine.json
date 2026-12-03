@@ -1,0 +1,20 @@
+{
+  "cpu": [
+    {
+      "Name": "13th Gen Intel(R) Core(TM) i7-13700KF",
+      "NumberOfCores": 16,
+      "NumberOfLogicalProcessors": 24
+    }
+  ],
+  "graphics": [
+    {
+      "Name": "Virtual Display Driver",
+      "DriverVersion": "11.30.4.434"
+    },
+    {
+      "Name": "NVIDIA GeForce RTX 4080",
+      "DriverVersion": "32.0.16.1088"
+    }
+  ],
+  "ramBytes": 34064695296
+}

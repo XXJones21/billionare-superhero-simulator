@@ -1,0 +1,3751 @@
+{
+  "recordedUtc": "2026-10-02T01:13:17.121Z",
+  "base": "http://127.0.0.1:5182",
+  "pass": true,
+  "realSeconds": 689.354,
+  "method": "Ordinary keyboard/mouse flight and UI activities; no warps, state injection or debug time. Automated piloting is not human pacing approval.",
+  "pageErrors": [],
+  "checkpoints": [
+    {
+      "label": "Early Foundry arrival",
+      "realSeconds": 205.331,
+      "state": {
+        "view": {
+          "yaw": -50.31279632679461,
+          "pitch": 1.5
+        },
+        "life": {
+          "clock": {
+            "seconds": 27646.200000000168
+          },
+          "needs": {
+            "fatigue": 13.342888888888684,
+            "hunger": 25.436000000016143
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 250000000,
+            "budget": 2000000,
+            "stake": 7900000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": []
+          },
+          "reputation": {
+            "ego": 65,
+            "ceo": 50,
+            "hero": 50,
+            "board": 60,
+            "history": []
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "monday-brief"
+          ],
+          "generatedWeek": 0,
+          "anchor": "home",
+          "upgraded": false,
+          "debugUsed": false,
+          "rate": 12,
+          "label": "Week 1 · Monday 07:40"
+        },
+        "position": [
+          670.7856140136719,
+          170.6750030517578,
+          -136.7421875
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.06701049804687498,
+        "landing": "safe",
+        "recoveries": 0,
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 150,
+          "evictions": 128,
+          "rebases": 13,
+          "origin": [
+            1000,
+            0,
+            1000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 44.29999999701977,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "RETURN_HOME",
+          "seconds": 184.83333333337256,
+          "distance": 25519.074870312055,
+          "completed": 0,
+          "message": "Company reached · return to the hillside estate"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            2970,
+            58.150999999999996,
+            24502.5
+          ],
+          "bed": [
+            2963,
+            58.150999999999996,
+            24485
+          ],
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "Strategy and project",
+      "realSeconds": 216.597,
+      "state": {
+        "view": {
+          "yaw": -49.46479632679461,
+          "pitch": 0
+        },
+        "life": {
+          "clock": {
+            "seconds": 36000
+          },
+          "needs": {
+            "fatigue": 22.624888888888897,
+            "hunger": 44.00000000001657
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 249650000,
+            "budget": 1650000,
+            "stake": 7900000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": [
+              {
+                "id": "w1-capacitor",
+                "time": 36000,
+                "reason": "Capacitor II",
+                "personal": 0,
+                "company": -350000
+              }
+            ]
+          },
+          "reputation": {
+            "ego": 65,
+            "ceo": 50,
+            "hero": 50,
+            "board": 63,
+            "history": [
+              {
+                "id": "w0-meeting-0",
+                "time": 36000,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Strategy and weekly budget completed"
+              }
+            ]
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "completed",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [
+            {
+              "id": "w1-capacitor",
+              "title": "Capacitor II",
+              "lead": "engineering",
+              "remaining": 21600,
+              "done": false,
+              "cost": 350000
+            }
+          ],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "monday-brief",
+            "w0-meeting-0-complete",
+            "w1-capacitor",
+            "monday-project-decision",
+            "monday-survey-accepted"
+          ],
+          "generatedWeek": 0,
+          "anchor": "company",
+          "upgraded": false,
+          "debugUsed": false,
+          "rate": 12,
+          "label": "Week 1 · Monday 10:00"
+        },
+        "position": [
+          645.8156433105469,
+          170.6279754638672,
+          -161.040283203125
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.019982910156249978,
+        "landing": "safe",
+        "recoveries": 0,
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 1,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 150,
+          "evictions": 128,
+          "rebases": 13,
+          "origin": [
+            1000,
+            0,
+            1000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 44.29999999701977,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "RETURN_HOME",
+          "seconds": 195.95000000004808,
+          "distance": 25553.95816602607,
+          "completed": 0,
+          "message": "Company reached · return to the hillside estate"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            2970,
+            58.150999999999996,
+            24502.5
+          ],
+          "bed": [
+            2963,
+            58.150999999999996,
+            24485
+          ],
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "Oakland scan completed",
+      "realSeconds": 335.992,
+      "state": {
+        "view": {
+          "yaw": 381.67520367320543,
+          "pitch": 1.5
+        },
+        "life": {
+          "clock": {
+            "seconds": 37729.99999997919
+          },
+          "needs": {
+            "fatigue": 24.825555555537942,
+            "hunger": 47.844444444431026
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 249650000,
+            "budget": 1650000,
+            "stake": 7900000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": [
+              {
+                "id": "w1-capacitor",
+                "time": 36000,
+                "reason": "Capacitor II",
+                "personal": 0,
+                "company": -350000
+              }
+            ]
+          },
+          "reputation": {
+            "ego": 65,
+            "ceo": 50,
+            "hero": 50,
+            "board": 63,
+            "history": [
+              {
+                "id": "w0-meeting-0",
+                "time": 36000,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Strategy and weekly budget completed"
+              }
+            ]
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "completed",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [
+            {
+              "id": "w1-capacitor",
+              "title": "Capacitor II",
+              "lead": "engineering",
+              "remaining": 19870.00000002081,
+              "done": false,
+              "cost": 350000
+            }
+          ],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "monday-brief",
+            "w0-meeting-0-complete",
+            "w1-capacitor",
+            "monday-project-decision",
+            "monday-survey-accepted",
+            "monday-survey-complete"
+          ],
+          "generatedWeek": 0,
+          "anchor": "company",
+          "upgraded": false,
+          "debugUsed": false,
+          "rate": 12,
+          "label": "Week 1 · Monday 10:28"
+        },
+        "position": [
+          11554.819946289062,
+          86.25502014160156,
+          -1458.2095947265625
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "downtown-oakland",
+        "agl": 0.06001893281936643,
+        "landing": "safe",
+        "recoveries": 0,
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 1,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 205,
+          "evictions": 184,
+          "rebases": 18,
+          "origin": [
+            10000,
+            0,
+            -1000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 44.29999999701977,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "RETURN_HOME",
+          "seconds": 315.11666666670874,
+          "distance": 37294.438807065446,
+          "completed": 0,
+          "message": "Company reached · return to the hillside estate"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            2970,
+            58.150999999999996,
+            24502.5
+          ],
+          "bed": [
+            2963,
+            58.150999999999996,
+            24485
+          ],
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "Project delivered and Monday request",
+      "realSeconds": 454.581,
+      "state": {
+        "view": {
+          "yaw": -112.29679632679431,
+          "pitch": 0
+        },
+        "life": {
+          "clock": {
+            "seconds": 61200
+          },
+          "needs": {
+            "fatigue": 51.18244444445632,
+            "hunger": 60.00133333342532
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 249650000,
+            "budget": 1650000,
+            "stake": 7901000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": [
+              {
+                "id": "w1-capacitor",
+                "time": 36000,
+                "reason": "Capacitor II",
+                "personal": 0,
+                "company": -350000
+              }
+            ]
+          },
+          "reputation": {
+            "ego": 61,
+            "ceo": 52,
+            "hero": 50,
+            "board": 66,
+            "history": [
+              {
+                "id": "w0-meeting-0",
+                "time": 36000,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Strategy and weekly budget completed"
+              },
+              {
+                "id": "w1-capacitor",
+                "time": 57600,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Capacitor II delivered"
+              },
+              {
+                "id": "w1-capacitor-credit",
+                "time": 57600,
+                "audience": "ego",
+                "delta": -4,
+                "reason": "Credited the team"
+              },
+              {
+                "id": "w1-capacitor-credit",
+                "time": 57600,
+                "audience": "ceo",
+                "delta": 2,
+                "reason": "Project announcement"
+              }
+            ]
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "completed",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [
+            {
+              "id": "w1-capacitor",
+              "title": "Capacitor II",
+              "lead": "engineering",
+              "remaining": 0,
+              "done": true,
+              "cost": 350000
+            }
+          ],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "available",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "monday-brief",
+            "w0-meeting-0-complete",
+            "w1-capacitor",
+            "monday-project-decision",
+            "monday-survey-accepted",
+            "monday-survey-complete",
+            "w1-capacitor-complete",
+            "w1-capacitor-credit"
+          ],
+          "generatedWeek": 0,
+          "anchor": "company",
+          "upgraded": true,
+          "debugUsed": false,
+          "rate": 12,
+          "label": "Week 1 · Monday 17:00"
+        },
+        "position": [
+          645.792236328125,
+          170.62120056152344,
+          -161.06228637695312
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.013208007812499978,
+        "landing": "safe",
+        "recoveries": 0,
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 2,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 261,
+          "evictions": 239,
+          "rebases": 22,
+          "origin": [
+            2000,
+            0,
+            0
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 56.79999999701977,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "RETURN_HOME",
+          "seconds": 433.3999999999345,
+          "distance": 49035.07003132374,
+          "completed": 0,
+          "message": "Company reached · return to the hillside estate"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            2970,
+            58.150999999999996,
+            24502.5
+          ],
+          "bed": [
+            2963,
+            58.150999999999996,
+            24485
+          ],
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "Encounter entered after regional travel",
+      "realSeconds": 625.642,
+      "state": {
+        "view": {
+          "yaw": -263.782796326794,
+          "pitch": 0.00999999999999976
+        },
+        "life": {
+          "clock": {
+            "seconds": 63251.599999970145
+          },
+          "needs": {
+            "fatigue": 54.0817777777623,
+            "hunger": 64.56044444449341
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 249650000,
+            "budget": 1650000,
+            "stake": 7901000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": [
+              {
+                "id": "w1-capacitor",
+                "time": 36000,
+                "reason": "Capacitor II",
+                "personal": 0,
+                "company": -350000
+              }
+            ]
+          },
+          "reputation": {
+            "ego": 61,
+            "ceo": 52,
+            "hero": 50,
+            "board": 66,
+            "history": [
+              {
+                "id": "w0-meeting-0",
+                "time": 36000,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Strategy and weekly budget completed"
+              },
+              {
+                "id": "w1-capacitor",
+                "time": 57600,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Capacitor II delivered"
+              },
+              {
+                "id": "w1-capacitor-credit",
+                "time": 57600,
+                "audience": "ego",
+                "delta": -4,
+                "reason": "Credited the team"
+              },
+              {
+                "id": "w1-capacitor-credit",
+                "time": 57600,
+                "audience": "ceo",
+                "delta": 2,
+                "reason": "Project announcement"
+              }
+            ]
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "completed",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [
+            {
+              "id": "w1-capacitor",
+              "title": "Capacitor II",
+              "lead": "engineering",
+              "remaining": 0,
+              "done": true,
+              "cost": 350000
+            }
+          ],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "active",
+              "seconds": 11.066666666666796,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "monday-brief",
+            "w0-meeting-0-complete",
+            "w1-capacitor",
+            "monday-project-decision",
+            "monday-survey-accepted",
+            "monday-survey-complete",
+            "w1-capacitor-complete",
+            "w1-capacitor-credit"
+          ],
+          "generatedWeek": 0,
+          "anchor": "company",
+          "upgraded": true,
+          "debugUsed": false,
+          "rate": 12,
+          "label": "Week 1 · Monday 17:34"
+        },
+        "position": [
+          3379.9135131835938,
+          238.1596221923828,
+          24249.220962524414
+        ],
+        "velocity": [
+          0.13562459541185626,
+          -0.013382131230469422,
+          1.225373940017482
+        ],
+        "mode": "AIRBORNE",
+        "surface": "3_24:terrain",
+        "agl": 201.12835083007812,
+        "landing": null,
+        "recoveries": 0,
+        "weapons": {
+          "targets": [
+            {
+              "id": 0,
+              "position": [
+                3472.3094721039374,
+                240.5395872925718,
+                24150
+              ],
+              "health": 3
+            },
+            {
+              "id": 1,
+              "position": [
+                3515.9905383828554,
+                250.96892774838767,
+                24185
+              ],
+              "health": 3
+            },
+            {
+              "id": 2,
+              "position": [
+                3565.196675958524,
+                258.8074784278756,
+                24150
+              ],
+              "health": 3
+            }
+          ],
+          "remaining": 3,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 2,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 388,
+          "evictions": 366,
+          "rebases": 34,
+          "origin": [
+            3000,
+            0,
+            24000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 56.79999999701977,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "RETURN_HOME",
+          "seconds": 604.3666666664457,
+          "distance": 73935.94275612828,
+          "completed": 0,
+          "message": "Company reached · return to the hillside estate"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            2970,
+            58.150999999999996,
+            24502.5
+          ],
+          "bed": [
+            2963,
+            58.150999999999996,
+            24485
+          ],
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "Day reviewed before bed",
+      "realSeconds": 683.123,
+      "state": {
+        "view": {
+          "yaw": -92.67479632679449,
+          "pitch": 0
+        },
+        "life": {
+          "clock": {
+            "seconds": 82800
+          },
+          "needs": {
+            "fatigue": 75.80222222224359,
+            "hunger": 52.917333333421716
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 249650000,
+            "budget": 1650000,
+            "stake": 7901000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": [
+              {
+                "id": "w1-capacitor",
+                "time": 36000,
+                "reason": "Capacitor II",
+                "personal": 0,
+                "company": -350000
+              }
+            ]
+          },
+          "reputation": {
+            "ego": 63,
+            "ceo": 52,
+            "hero": 55,
+            "board": 66,
+            "history": [
+              {
+                "id": "w0-meeting-0",
+                "time": 36000,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Strategy and weekly budget completed"
+              },
+              {
+                "id": "w1-capacitor",
+                "time": 57600,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Capacitor II delivered"
+              },
+              {
+                "id": "w1-capacitor-credit",
+                "time": 57600,
+                "audience": "ego",
+                "delta": -4,
+                "reason": "Credited the team"
+              },
+              {
+                "id": "w1-capacitor-credit",
+                "time": 57600,
+                "audience": "ceo",
+                "delta": 2,
+                "reason": "Project announcement"
+              },
+              {
+                "id": "w0-incident-0",
+                "time": 63270.799999969866,
+                "audience": "hero",
+                "delta": 5,
+                "reason": "Witnessed drone containment"
+              },
+              {
+                "id": "w0-incident-0",
+                "time": 63270.799999969866,
+                "audience": "ego",
+                "delta": 2,
+                "reason": "Public rescue"
+              }
+            ]
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "completed",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [
+            {
+              "id": "w1-capacitor",
+              "title": "Capacitor II",
+              "lead": "engineering",
+              "remaining": 0,
+              "done": true,
+              "cost": 350000
+            }
+          ],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "success",
+              "seconds": 12.666666666666876,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "monday-brief",
+            "w0-meeting-0-complete",
+            "w1-capacitor",
+            "monday-project-decision",
+            "monday-survey-accepted",
+            "monday-survey-complete",
+            "w1-capacitor-complete",
+            "w1-capacitor-credit",
+            "w0-incident-0-result",
+            "monday-recap"
+          ],
+          "generatedWeek": 0,
+          "anchor": "home",
+          "upgraded": true,
+          "debugUsed": false,
+          "rate": 12,
+          "label": "Week 1 · Monday 23:00"
+        },
+        "position": [
+          2970.122299194336,
+          58.140995025634766,
+          24500.000061035156
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "estate-floor",
+        "agl": 0.019994294643402077,
+        "landing": "safe",
+        "recoveries": 0,
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 6,
+          "shots": 6,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": "Drone secured"
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 3,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 390,
+          "evictions": 369,
+          "rebases": 34,
+          "origin": [
+            3000,
+            0,
+            24000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 56.79999999701977,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "COMPLETE",
+          "seconds": 654.183333333067,
+          "distance": 74914.2328532299,
+          "completed": 1,
+          "message": "Round trip complete · free exploration available"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            2970,
+            58.150999999999996,
+            24502.5
+          ],
+          "bed": [
+            2963,
+            58.150999999999996,
+            24485
+          ],
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "Tuesday morning",
+      "realSeconds": 688.643,
+      "state": {
+        "view": {
+          "yaw": -94.23479632679448,
+          "pitch": 0
+        },
+        "life": {
+          "clock": {
+            "seconds": 111664.79999999906
+          },
+          "needs": {
+            "fatigue": 0,
+            "hunger": 77.061333333419
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 249650000,
+            "budget": 1650000,
+            "stake": 7901000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": [
+              {
+                "id": "w1-capacitor",
+                "time": 36000,
+                "reason": "Capacitor II",
+                "personal": 0,
+                "company": -350000
+              }
+            ]
+          },
+          "reputation": {
+            "ego": 63,
+            "ceo": 52,
+            "hero": 55,
+            "board": 66,
+            "history": [
+              {
+                "id": "w0-meeting-0",
+                "time": 36000,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Strategy and weekly budget completed"
+              },
+              {
+                "id": "w1-capacitor",
+                "time": 57600,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Capacitor II delivered"
+              },
+              {
+                "id": "w1-capacitor-credit",
+                "time": 57600,
+                "audience": "ego",
+                "delta": -4,
+                "reason": "Credited the team"
+              },
+              {
+                "id": "w1-capacitor-credit",
+                "time": 57600,
+                "audience": "ceo",
+                "delta": 2,
+                "reason": "Project announcement"
+              },
+              {
+                "id": "w0-incident-0",
+                "time": 63270.799999969866,
+                "audience": "hero",
+                "delta": 5,
+                "reason": "Witnessed drone containment"
+              },
+              {
+                "id": "w0-incident-0",
+                "time": 63270.799999969866,
+                "audience": "ego",
+                "delta": 2,
+                "reason": "Public rescue"
+              }
+            ]
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "completed",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [
+            {
+              "id": "w1-capacitor",
+              "title": "Capacitor II",
+              "lead": "engineering",
+              "remaining": 0,
+              "done": true,
+              "cost": 350000
+            }
+          ],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "success",
+              "seconds": 12.666666666666876,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "monday-brief",
+            "w0-meeting-0-complete",
+            "w1-capacitor",
+            "monday-project-decision",
+            "monday-survey-accepted",
+            "monday-survey-complete",
+            "w1-capacitor-complete",
+            "w1-capacitor-credit",
+            "w0-incident-0-result",
+            "monday-recap"
+          ],
+          "generatedWeek": 0,
+          "anchor": "home",
+          "upgraded": true,
+          "debugUsed": false,
+          "rate": 12,
+          "label": "Week 1 · Tuesday 07:01"
+        },
+        "position": [
+          2963.0016021728516,
+          58.14109420776367,
+          24485.124237060547
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "estate-floor",
+        "agl": 0.020093536376953103,
+        "landing": "safe",
+        "recoveries": 0,
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 6,
+          "shots": 6,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": "Drone secured"
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 3,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 390,
+          "evictions": 369,
+          "rebases": 34,
+          "origin": [
+            3000,
+            0,
+            24000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 56.79999999701977,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "COMPLETE",
+          "seconds": 654.183333333067,
+          "distance": 74914.2328532299,
+          "completed": 1,
+          "message": "Round trip complete · free exploration available"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            2970,
+            58.150999999999996,
+            24502.5
+          ],
+          "bed": [
+            2963,
+            58.150999999999996,
+            24485
+          ],
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "Reload preserved Monday",
+      "realSeconds": 689.324,
+      "state": {
+        "view": {
+          "yaw": -1.5707963267948966,
+          "pitch": 0
+        },
+        "life": {
+          "clock": {
+            "seconds": 111664.79999999906
+          },
+          "needs": {
+            "fatigue": 0,
+            "hunger": 77.061333333419
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 249650000,
+            "budget": 1650000,
+            "stake": 7901000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": [
+              {
+                "id": "w1-capacitor",
+                "time": 36000,
+                "reason": "Capacitor II",
+                "personal": 0,
+                "company": -350000
+              }
+            ]
+          },
+          "reputation": {
+            "ego": 63,
+            "ceo": 52,
+            "hero": 55,
+            "board": 66,
+            "history": [
+              {
+                "id": "w0-meeting-0",
+                "time": 36000,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Strategy and weekly budget completed"
+              },
+              {
+                "id": "w1-capacitor",
+                "time": 57600,
+                "audience": "board",
+                "delta": 3,
+                "reason": "Capacitor II delivered"
+              },
+              {
+                "id": "w1-capacitor-credit",
+                "time": 57600,
+                "audience": "ego",
+                "delta": -4,
+                "reason": "Credited the team"
+              },
+              {
+                "id": "w1-capacitor-credit",
+                "time": 57600,
+                "audience": "ceo",
+                "delta": 2,
+                "reason": "Project announcement"
+              },
+              {
+                "id": "w0-incident-0",
+                "time": 63270.799999969866,
+                "audience": "hero",
+                "delta": 5,
+                "reason": "Witnessed drone containment"
+              },
+              {
+                "id": "w0-incident-0",
+                "time": 63270.799999969866,
+                "audience": "ego",
+                "delta": 2,
+                "reason": "Public rescue"
+              }
+            ]
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "completed",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [
+            {
+              "id": "w1-capacitor",
+              "title": "Capacitor II",
+              "lead": "engineering",
+              "remaining": 0,
+              "done": true,
+              "cost": 350000
+            }
+          ],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "success",
+              "seconds": 12.666666666666876,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "monday-brief",
+            "w0-meeting-0-complete",
+            "w1-capacitor",
+            "monday-project-decision",
+            "monday-survey-accepted",
+            "monday-survey-complete",
+            "w1-capacitor-complete",
+            "w1-capacitor-credit",
+            "w0-incident-0-result",
+            "monday-recap"
+          ],
+          "generatedWeek": 0,
+          "anchor": "home",
+          "upgraded": true,
+          "debugUsed": false,
+          "rate": 12,
+          "label": "Week 1 · Tuesday 07:01"
+        },
+        "position": [
+          2970,
+          58.1510009765625,
+          24500
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "home-pad",
+        "agl": 0,
+        "landing": null,
+        "recoveries": 0,
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 7,
+          "pending": 2,
+          "decoded": 0,
+          "loads": 7,
+          "evictions": 0,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 7,
+          "maxCommitMs": 23.200000002980232,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "PREPARE",
+          "seconds": 0,
+          "distance": 0,
+          "completed": 0,
+          "message": "Home → company → home · suit up and launch from the estate"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            2970,
+            58.150999999999996,
+            24502.5
+          ],
+          "bed": [
+            2963,
+            58.150999999999996,
+            24485
+          ],
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    }
+  ],
+  "final": {
+    "view": {
+      "yaw": -1.5707963267948966,
+      "pitch": 0
+    },
+    "life": {
+      "clock": {
+        "seconds": 111664.79999999906
+      },
+      "needs": {
+        "fatigue": 0,
+        "hunger": 77.061333333419
+      },
+      "ledger": {
+        "personal": 20000000,
+        "company": 249650000,
+        "budget": 1650000,
+        "stake": 7901000000,
+        "assets": 100000000,
+        "liabilities": 20000000,
+        "entries": [
+          {
+            "id": "w1-capacitor",
+            "time": 36000,
+            "reason": "Capacitor II",
+            "personal": 0,
+            "company": -350000
+          }
+        ]
+      },
+      "reputation": {
+        "ego": 63,
+        "ceo": 52,
+        "hero": 55,
+        "board": 66,
+        "history": [
+          {
+            "id": "w0-meeting-0",
+            "time": 36000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Strategy and weekly budget completed"
+          },
+          {
+            "id": "w1-capacitor",
+            "time": 57600,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Capacitor II delivered"
+          },
+          {
+            "id": "w1-capacitor-credit",
+            "time": 57600,
+            "audience": "ego",
+            "delta": -4,
+            "reason": "Credited the team"
+          },
+          {
+            "id": "w1-capacitor-credit",
+            "time": 57600,
+            "audience": "ceo",
+            "delta": 2,
+            "reason": "Project announcement"
+          },
+          {
+            "id": "w0-incident-0",
+            "time": 63270.799999969866,
+            "audience": "hero",
+            "delta": 5,
+            "reason": "Witnessed drone containment"
+          },
+          {
+            "id": "w0-incident-0",
+            "time": 63270.799999969866,
+            "audience": "ego",
+            "delta": 2,
+            "reason": "Public rescue"
+          }
+        ]
+      },
+      "agenda": [
+        {
+          "id": "w0-meeting-0",
+          "title": "Strategy and weekly budget",
+          "start": 32400,
+          "end": 36000,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-1",
+          "title": "Engineering bottleneck",
+          "start": 118800,
+          "end": 122400,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-2",
+          "title": "People and retention",
+          "start": 205200,
+          "end": 208800,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-3",
+          "title": "Public product demonstration",
+          "start": 320400,
+          "end": 324000,
+          "remote": false,
+          "status": "open",
+          "rescheduled": false,
+          "public": true
+        },
+        {
+          "id": "w0-meeting-4",
+          "title": "Board and finance review",
+          "start": 378000,
+          "end": 381600,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        }
+      ],
+      "projects": [
+        {
+          "id": "w1-capacitor",
+          "title": "Capacitor II",
+          "lead": "engineering",
+          "remaining": 0,
+          "done": true,
+          "cost": 350000
+        }
+      ],
+      "incidents": [
+        {
+          "id": "w0-incident-0",
+          "start": 61200,
+          "end": 68400,
+          "status": "success",
+          "seconds": 12.666666666666876,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-1",
+          "start": 140400,
+          "end": 147600,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-3",
+          "start": 316800,
+          "end": 324000,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-5",
+          "start": 475200,
+          "end": 482400,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": false
+        }
+      ],
+      "activity": null,
+      "settled": [
+        "w1-budget",
+        "monday-brief",
+        "w0-meeting-0-complete",
+        "w1-capacitor",
+        "monday-project-decision",
+        "monday-survey-accepted",
+        "monday-survey-complete",
+        "w1-capacitor-complete",
+        "w1-capacitor-credit",
+        "w0-incident-0-result",
+        "monday-recap"
+      ],
+      "generatedWeek": 0,
+      "anchor": "home",
+      "upgraded": true,
+      "debugUsed": false,
+      "rate": 12,
+      "label": "Week 1 · Tuesday 07:01"
+    },
+    "position": [
+      2970,
+      58.1510009765625,
+      24500
+    ],
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "mode": "GROUNDED",
+    "surface": "home-pad",
+    "agl": 0,
+    "landing": null,
+    "recoveries": 0,
+    "weapons": {
+      "targets": [],
+      "remaining": 0,
+      "lockId": null,
+      "lockProgress": 0,
+      "hits": 0,
+      "shots": 0,
+      "guidedShots": 0,
+      "projectiles": 0,
+      "message": ""
+    },
+    "incidentCenter": [
+      3480,
+      238.151,
+      24150
+    ],
+    "equipment": "CEO",
+    "progress": 0,
+    "completedCycles": 0,
+    "streaming": {
+      "resident": 7,
+      "pending": 2,
+      "decoded": 0,
+      "loads": 7,
+      "evictions": 0,
+      "rebases": 1,
+      "origin": [
+        3000,
+        0,
+        25000
+      ],
+      "holding": false,
+      "status": "",
+      "errors": [],
+      "peakResidents": 7,
+      "maxCommitMs": 23.200000002980232,
+      "holdFrames": 0
+    },
+    "destinations": [
+      {
+        "id": "foundry",
+        "name": "Foundry Tower",
+        "position": [
+          670.784579432574,
+          170.638,
+          -136.7291010339595
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006530:0",
+        "id": "north-beach",
+        "name": "North Beach survey roof",
+        "position": [
+          -623.884,
+          38.107,
+          -978.938
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006568:0",
+        "id": "chinatown",
+        "name": "Chinatown survey roof",
+        "position": [
+          -498.355,
+          55.625,
+          -209.981
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+        "id": "soma",
+        "name": "SoMa survey roof",
+        "position": [
+          -308.502,
+          11.41,
+          1530.842
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+        "id": "mission",
+        "name": "Mission survey roof",
+        "position": [
+          -1371.774,
+          28.218,
+          3636.204
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+        "id": "west-oakland",
+        "name": "West Oakland survey roof",
+        "position": [
+          9397.479,
+          12.558,
+          -1494.797
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+        "id": "downtown-oakland",
+        "name": "Downtown Oakland survey roof",
+        "position": [
+          11554.807,
+          86.035,
+          -1458.21
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+        "id": "jack-london-square",
+        "name": "Jack London Square survey roof",
+        "position": [
+          10815.531,
+          13.361,
+          -443.981
+        ]
+      },
+      {
+        "id": "estate",
+        "name": "Hillside estate",
+        "position": [
+          3030,
+          58.150999999999996,
+          24500
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+        "id": "south-san-francisco",
+        "name": "South San Francisco survey roof",
+        "position": [
+          -482.701,
+          13.366,
+          15298.118
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+        "id": "burlingame",
+        "name": "Burlingame survey roof",
+        "position": [
+          5063.134,
+          14.389,
+          23119.572
+        ]
+      }
+    ],
+    "journey": {
+      "phase": "PREPARE",
+      "seconds": 0,
+      "distance": 0,
+      "completed": 0,
+      "message": "Home → company → home · suit up and launch from the estate"
+    },
+    "company": {
+      "office": [
+        645.7069158949217,
+        170.638,
+        -161.1444812581605
+      ],
+      "meal": [
+        643.9629601646217,
+        170.638,
+        -159.35321957689962
+      ],
+      "terrace": [
+        670.784579432574,
+        170.638,
+        -136.7291010339595
+      ],
+      "station": [
+        658.604,
+        170.638,
+        -148.588
+      ],
+      "floorY": 169.708
+    },
+    "facility": {
+      "meal": [
+        2970,
+        58.150999999999996,
+        24502.5
+      ],
+      "bed": [
+        2963,
+        58.150999999999996,
+        24485
+      ],
+      "office": [
+        2970,
+        58.150999999999996,
+        24500
+      ],
+      "station": [
+        2997,
+        58.150999999999996,
+        24500
+      ],
+      "terrace": [
+        3030,
+        58.150999999999996,
+        24500
+      ],
+      "yaw": 0,
+      "floorY": 57.221
+    }
+  }
+}

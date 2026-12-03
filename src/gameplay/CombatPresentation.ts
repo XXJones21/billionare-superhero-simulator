@@ -1,0 +1,8 @@
+import * as THREE from 'three';
+import type {Weapons} from './Weapons';
+/** Original uncrewed survey-drone silhouettes and short-lived weapon effects. */
+export class CombatPresentation {
+ readonly root=new THREE.Group();private drones:THREE.Group[]=[];private missiles:THREE.Mesh[]=[];private lines:THREE.Line[]=[];
+ constructor(){for(let i=0;i<3;i++){const g=new THREE.Group(),body=new THREE.Mesh(new THREE.OctahedronGeometry(5),new THREE.MeshStandardMaterial({color:0xd2b36a,metalness:.6,roughness:.4}));g.add(body);for(const x of [-8,8]){const ring=new THREE.Mesh(new THREE.TorusGeometry(3,.6,8,20),new THREE.MeshStandardMaterial({color:0x264d56,emissive:0x193b3e}));ring.rotation.x=Math.PI/2;ring.position.x=x;g.add(ring);}this.drones.push(g);this.root.add(g);}for(let i=0;i<8;i++){const mesh=new THREE.Mesh(new THREE.SphereGeometry(.45,8,6),new THREE.MeshBasicMaterial({color:0xffe8a5}));this.missiles.push(mesh);this.root.add(mesh);}for(let i=0;i<8;i++){const line=new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(),new THREE.Vector3()]),new THREE.LineBasicMaterial({color:0xadffde}));this.lines.push(line);this.root.add(line);}}
+ update(weapons:Weapons){this.drones.forEach((g,i)=>{const t=weapons.targets[i];g.visible=!!t&&t.health>0;if(t){g.position.copy(t.position);g.rotation.y+=.008;}});this.missiles.forEach((m,i)=>{m.visible=!!weapons.projectiles[i];if(m.visible)m.position.copy(weapons.projectiles[i].position);});this.lines.forEach((line,i)=>{const t=weapons.traces[i];line.visible=!!t;if(t){const p=line.geometry.getAttribute('position');p.setXYZ(0,t.start.x,t.start.y,t.start.z);p.setXYZ(1,t.end.x,t.end.y,t.end.z);p.needsUpdate=true;line.geometry.computeBoundingSphere();}});}
+}

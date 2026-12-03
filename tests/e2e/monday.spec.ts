@@ -1,0 +1,20 @@
+import {expect,test} from '@playwright/test';
+test('Monday phone guides an early office arrival through an ordinary preparation and business choice',async({page})=>{
+ test.setTimeout(60000);
+ await page.goto('/?world=bay&start=foundry&diagnostics=1');await expect(page.locator('.intro')).toContainText('09:00 review');await page.locator('#start').click();await page.keyboard.press('l');
+ const panel=page.locator('#life-panel');await expect(panel).toHaveAttribute('data-mode','phone');
+ await page.getByRole('button',{name:'Read Monday briefing',exact:true}).click();
+ await page.getByRole('button',{name:'Prepare until next event',exact:true}).click();await expect(page.getByRole('heading',{name:'Confirm prepare'})).toBeVisible();
+ await expect(page.locator('.activity-preview')).toContainText('Monday 09:00');await page.getByRole('button',{name:'Confirm activity',exact:true}).click();
+ await page.getByRole('button',{name:'Delegate current review',exact:true}).click();
+ await page.getByRole('tab',{name:'Company',exact:true}).click();await expect(page.locator('#phone-company')).toBeInViewport();
+ await page.getByRole('button',{name:'Keep the budget · no project today',exact:true}).click();
+ await page.getByRole('tab',{name:'Today',exact:true}).click();await page.getByRole('button',{name:'Assign inspection to survey team',exact:true}).click();
+ const state=await page.evaluate(()=>window.__flightDiagnostics!.state());expect(state.life!.agenda[0].status).toBe('delegated');expect(state.life!.debugUsed).toBe(false);expect(state.life!.ledger.entries).toHaveLength(0);
+ await page.setViewportSize({width:390,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await page.setViewportSize({width:1440,height:900});await page.getByRole('button',{name:'Close · return to game',exact:true}).click();await page.waitForFunction(()=>!!document.pointerLockElement);await page.waitForTimeout(100);
+ await expect(page.locator('#needs-strip')).toContainText('HUNGER');await expect(page.locator('#journey-panel')).toBeHidden();
+ await expect(page.locator('#destination')).toBeVisible();await expect(page.locator('#destination')).toContainText('OFFICE');
+ await page.keyboard.down('w');await page.waitForTimeout(4000);await page.keyboard.up('w');await page.keyboard.press('v');await expect(page.locator('#telemetry')).toHaveAttribute('data-equipment','HERO');
+ await page.keyboard.press('l');await expect(panel).toHaveAttribute('data-mode','suit');await expect(panel).toContainText('Mission & life');await page.screenshot({path:'docs/images/live-suit-link.png'});
+});

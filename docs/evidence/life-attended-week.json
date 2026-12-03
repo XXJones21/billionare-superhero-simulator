@@ -1,0 +1,1473 @@
+{
+  "pass": true,
+  "base": "http://127.0.0.1:5181",
+  "checkpoints": [
+    {
+      "clock": {
+        "seconds": 36000
+      },
+      "needs": {
+        "fatigue": 21.99999999999996,
+        "hunger": 43.99999999999992
+      },
+      "ledger": {
+        "personal": 20000000,
+        "company": 249500000,
+        "budget": 1500000,
+        "stake": 7900000000,
+        "assets": 100000000,
+        "liabilities": 20000000,
+        "entries": [
+          {
+            "id": "w1-capacitor",
+            "time": 25201.000000000004,
+            "reason": "Capacitor II",
+            "personal": 0,
+            "company": -350000
+          },
+          {
+            "id": "w1-fabrication",
+            "time": 25201.000000000004,
+            "reason": "Rescue sensor prototype",
+            "personal": 0,
+            "company": -150000
+          }
+        ]
+      },
+      "reputation": {
+        "ego": 65,
+        "ceo": 50,
+        "hero": 50,
+        "board": 63,
+        "history": [
+          {
+            "id": "w0-meeting-0",
+            "time": 36000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Strategy and weekly budget completed"
+          }
+        ]
+      },
+      "agenda": [
+        {
+          "id": "w0-meeting-0",
+          "title": "Strategy and weekly budget",
+          "start": 32400,
+          "end": 36000,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-1",
+          "title": "Engineering bottleneck",
+          "start": 118800,
+          "end": 122400,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-2",
+          "title": "People and retention",
+          "start": 205200,
+          "end": 208800,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-3",
+          "title": "Public product demonstration",
+          "start": 320400,
+          "end": 324000,
+          "remote": false,
+          "status": "open",
+          "rescheduled": false,
+          "public": true
+        },
+        {
+          "id": "w0-meeting-4",
+          "title": "Board and finance review",
+          "start": 378000,
+          "end": 381600,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        }
+      ],
+      "projects": [
+        {
+          "id": "w1-capacitor",
+          "title": "Capacitor II",
+          "lead": "engineering",
+          "remaining": 18000,
+          "done": false,
+          "cost": 350000
+        },
+        {
+          "id": "w1-fabrication",
+          "title": "Rescue sensor prototype",
+          "lead": "fabricator",
+          "remaining": 25201,
+          "done": false,
+          "cost": 150000
+        }
+      ],
+      "incidents": [
+        {
+          "id": "w0-incident-1",
+          "start": 140400,
+          "end": 147600,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-3",
+          "start": 316800,
+          "end": 324000,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-5",
+          "start": 475200,
+          "end": 482400,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": false
+        }
+      ],
+      "activity": null,
+      "settled": [
+        "w1-budget",
+        "w1-capacitor",
+        "w1-fabrication",
+        "w0-meeting-0-complete"
+      ],
+      "generatedWeek": 0,
+      "anchor": "company",
+      "upgraded": false,
+      "debugUsed": true,
+      "rate": 12,
+      "label": "Week 1 · Monday 10:00"
+    },
+    {
+      "clock": {
+        "seconds": 122400
+      },
+      "needs": {
+        "fatigue": 100,
+        "hunger": 100
+      },
+      "ledger": {
+        "personal": 20000000,
+        "company": 249500000,
+        "budget": 1500000,
+        "stake": 7901400000,
+        "assets": 100000000,
+        "liabilities": 20000000,
+        "entries": [
+          {
+            "id": "w1-capacitor",
+            "time": 25201.000000000004,
+            "reason": "Capacitor II",
+            "personal": 0,
+            "company": -350000
+          },
+          {
+            "id": "w1-fabrication",
+            "time": 25201.000000000004,
+            "reason": "Rescue sensor prototype",
+            "personal": 0,
+            "company": -150000
+          }
+        ]
+      },
+      "reputation": {
+        "ego": 65,
+        "ceo": 50,
+        "hero": 50,
+        "board": 72,
+        "history": [
+          {
+            "id": "w0-meeting-0",
+            "time": 36000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Strategy and weekly budget completed"
+          },
+          {
+            "id": "w1-capacitor",
+            "time": 54000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Capacitor II delivered"
+          },
+          {
+            "id": "w1-fabrication",
+            "time": 61201,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Rescue sensor prototype delivered"
+          },
+          {
+            "id": "w0-meeting-1",
+            "time": 122400,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Engineering bottleneck completed"
+          }
+        ]
+      },
+      "agenda": [
+        {
+          "id": "w0-meeting-0",
+          "title": "Strategy and weekly budget",
+          "start": 32400,
+          "end": 36000,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-1",
+          "title": "Engineering bottleneck",
+          "start": 118800,
+          "end": 122400,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-2",
+          "title": "People and retention",
+          "start": 205200,
+          "end": 208800,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-3",
+          "title": "Public product demonstration",
+          "start": 320400,
+          "end": 324000,
+          "remote": false,
+          "status": "open",
+          "rescheduled": false,
+          "public": true
+        },
+        {
+          "id": "w0-meeting-4",
+          "title": "Board and finance review",
+          "start": 378000,
+          "end": 381600,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        }
+      ],
+      "projects": [
+        {
+          "id": "w1-capacitor",
+          "title": "Capacitor II",
+          "lead": "engineering",
+          "remaining": 0,
+          "done": true,
+          "cost": 350000
+        },
+        {
+          "id": "w1-fabrication",
+          "title": "Rescue sensor prototype",
+          "lead": "fabricator",
+          "remaining": 0,
+          "done": true,
+          "cost": 150000
+        }
+      ],
+      "incidents": [
+        {
+          "id": "w0-incident-1",
+          "start": 140400,
+          "end": 147600,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-3",
+          "start": 316800,
+          "end": 324000,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-5",
+          "start": 475200,
+          "end": 482400,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": false
+        }
+      ],
+      "activity": null,
+      "settled": [
+        "w1-budget",
+        "w1-capacitor",
+        "w1-fabrication",
+        "w0-meeting-0-complete",
+        "w1-capacitor-complete",
+        "w1-fabrication-complete",
+        "w0-meeting-1-complete"
+      ],
+      "generatedWeek": 0,
+      "anchor": "company",
+      "upgraded": true,
+      "debugUsed": true,
+      "rate": 12,
+      "label": "Week 1 · Tuesday 10:00"
+    },
+    {
+      "clock": {
+        "seconds": 208800
+      },
+      "needs": {
+        "fatigue": 100,
+        "hunger": 100
+      },
+      "ledger": {
+        "personal": 20000000,
+        "company": 249500000,
+        "budget": 1500000,
+        "stake": 7901400000,
+        "assets": 100000000,
+        "liabilities": 20000000,
+        "entries": [
+          {
+            "id": "w1-capacitor",
+            "time": 25201.000000000004,
+            "reason": "Capacitor II",
+            "personal": 0,
+            "company": -350000
+          },
+          {
+            "id": "w1-fabrication",
+            "time": 25201.000000000004,
+            "reason": "Rescue sensor prototype",
+            "personal": 0,
+            "company": -150000
+          }
+        ]
+      },
+      "reputation": {
+        "ego": 65,
+        "ceo": 50,
+        "hero": 50,
+        "board": 75,
+        "history": [
+          {
+            "id": "w0-meeting-0",
+            "time": 36000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Strategy and weekly budget completed"
+          },
+          {
+            "id": "w1-capacitor",
+            "time": 54000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Capacitor II delivered"
+          },
+          {
+            "id": "w1-fabrication",
+            "time": 61201,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Rescue sensor prototype delivered"
+          },
+          {
+            "id": "w0-meeting-1",
+            "time": 122400,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Engineering bottleneck completed"
+          },
+          {
+            "id": "w0-meeting-2",
+            "time": 208800,
+            "audience": "board",
+            "delta": 3,
+            "reason": "People and retention completed"
+          }
+        ]
+      },
+      "agenda": [
+        {
+          "id": "w0-meeting-0",
+          "title": "Strategy and weekly budget",
+          "start": 32400,
+          "end": 36000,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-1",
+          "title": "Engineering bottleneck",
+          "start": 118800,
+          "end": 122400,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-2",
+          "title": "People and retention",
+          "start": 205200,
+          "end": 208800,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-3",
+          "title": "Public product demonstration",
+          "start": 320400,
+          "end": 324000,
+          "remote": false,
+          "status": "open",
+          "rescheduled": false,
+          "public": true
+        },
+        {
+          "id": "w0-meeting-4",
+          "title": "Board and finance review",
+          "start": 378000,
+          "end": 381600,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        }
+      ],
+      "projects": [
+        {
+          "id": "w1-capacitor",
+          "title": "Capacitor II",
+          "lead": "engineering",
+          "remaining": 0,
+          "done": true,
+          "cost": 350000
+        },
+        {
+          "id": "w1-fabrication",
+          "title": "Rescue sensor prototype",
+          "lead": "fabricator",
+          "remaining": 0,
+          "done": true,
+          "cost": 150000
+        }
+      ],
+      "incidents": [
+        {
+          "id": "w0-incident-1",
+          "start": 140400,
+          "end": 147600,
+          "status": "dispatched",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-3",
+          "start": 316800,
+          "end": 324000,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-5",
+          "start": 475200,
+          "end": 482400,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": false
+        }
+      ],
+      "activity": null,
+      "settled": [
+        "w1-budget",
+        "w1-capacitor",
+        "w1-fabrication",
+        "w0-meeting-0-complete",
+        "w1-capacitor-complete",
+        "w1-fabrication-complete",
+        "w0-meeting-1-complete",
+        "w0-meeting-2-complete"
+      ],
+      "generatedWeek": 0,
+      "anchor": "company",
+      "upgraded": true,
+      "debugUsed": true,
+      "rate": 12,
+      "label": "Week 1 · Wednesday 10:00"
+    },
+    {
+      "clock": {
+        "seconds": 324000
+      },
+      "needs": {
+        "fatigue": 100,
+        "hunger": 100
+      },
+      "ledger": {
+        "personal": 20000000,
+        "company": 249500000,
+        "budget": 1500000,
+        "stake": 7901400000,
+        "assets": 100000000,
+        "liabilities": 20000000,
+        "entries": [
+          {
+            "id": "w1-capacitor",
+            "time": 25201.000000000004,
+            "reason": "Capacitor II",
+            "personal": 0,
+            "company": -350000
+          },
+          {
+            "id": "w1-fabrication",
+            "time": 25201.000000000004,
+            "reason": "Rescue sensor prototype",
+            "personal": 0,
+            "company": -150000
+          }
+        ]
+      },
+      "reputation": {
+        "ego": 65,
+        "ceo": 54,
+        "hero": 50,
+        "board": 78,
+        "history": [
+          {
+            "id": "w0-meeting-0",
+            "time": 36000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Strategy and weekly budget completed"
+          },
+          {
+            "id": "w1-capacitor",
+            "time": 54000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Capacitor II delivered"
+          },
+          {
+            "id": "w1-fabrication",
+            "time": 61201,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Rescue sensor prototype delivered"
+          },
+          {
+            "id": "w0-meeting-1",
+            "time": 122400,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Engineering bottleneck completed"
+          },
+          {
+            "id": "w0-meeting-2",
+            "time": 208800,
+            "audience": "board",
+            "delta": 3,
+            "reason": "People and retention completed"
+          },
+          {
+            "id": "w0-meeting-3",
+            "time": 324000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Public product demonstration completed"
+          },
+          {
+            "id": "w0-meeting-3",
+            "time": 324000,
+            "audience": "ceo",
+            "delta": 4,
+            "reason": "Public promise kept"
+          }
+        ]
+      },
+      "agenda": [
+        {
+          "id": "w0-meeting-0",
+          "title": "Strategy and weekly budget",
+          "start": 32400,
+          "end": 36000,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-1",
+          "title": "Engineering bottleneck",
+          "start": 118800,
+          "end": 122400,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-2",
+          "title": "People and retention",
+          "start": 205200,
+          "end": 208800,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-3",
+          "title": "Public product demonstration",
+          "start": 320400,
+          "end": 324000,
+          "remote": false,
+          "status": "completed",
+          "rescheduled": false,
+          "public": true
+        },
+        {
+          "id": "w0-meeting-4",
+          "title": "Board and finance review",
+          "start": 378000,
+          "end": 381600,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        }
+      ],
+      "projects": [
+        {
+          "id": "w1-capacitor",
+          "title": "Capacitor II",
+          "lead": "engineering",
+          "remaining": 0,
+          "done": true,
+          "cost": 350000
+        },
+        {
+          "id": "w1-fabrication",
+          "title": "Rescue sensor prototype",
+          "lead": "fabricator",
+          "remaining": 0,
+          "done": true,
+          "cost": 150000
+        }
+      ],
+      "incidents": [
+        {
+          "id": "w0-incident-1",
+          "start": 140400,
+          "end": 147600,
+          "status": "dispatched",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-3",
+          "start": 316800,
+          "end": 324000,
+          "status": "dispatched",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-5",
+          "start": 475200,
+          "end": 482400,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": false
+        }
+      ],
+      "activity": null,
+      "settled": [
+        "w1-budget",
+        "w1-capacitor",
+        "w1-fabrication",
+        "w0-meeting-0-complete",
+        "w1-capacitor-complete",
+        "w1-fabrication-complete",
+        "w0-meeting-1-complete",
+        "w0-meeting-2-complete",
+        "w0-meeting-3-complete"
+      ],
+      "generatedWeek": 0,
+      "anchor": "company",
+      "upgraded": true,
+      "debugUsed": true,
+      "rate": 12,
+      "label": "Week 1 · Thursday 18:00"
+    },
+    {
+      "clock": {
+        "seconds": 381600
+      },
+      "needs": {
+        "fatigue": 100,
+        "hunger": 100
+      },
+      "ledger": {
+        "personal": 20000000,
+        "company": 249500000,
+        "budget": 1500000,
+        "stake": 7901400000,
+        "assets": 100000000,
+        "liabilities": 20000000,
+        "entries": [
+          {
+            "id": "w1-capacitor",
+            "time": 25201.000000000004,
+            "reason": "Capacitor II",
+            "personal": 0,
+            "company": -350000
+          },
+          {
+            "id": "w1-fabrication",
+            "time": 25201.000000000004,
+            "reason": "Rescue sensor prototype",
+            "personal": 0,
+            "company": -150000
+          }
+        ]
+      },
+      "reputation": {
+        "ego": 65,
+        "ceo": 54,
+        "hero": 50,
+        "board": 81,
+        "history": [
+          {
+            "id": "w0-meeting-0",
+            "time": 36000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Strategy and weekly budget completed"
+          },
+          {
+            "id": "w1-capacitor",
+            "time": 54000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Capacitor II delivered"
+          },
+          {
+            "id": "w1-fabrication",
+            "time": 61201,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Rescue sensor prototype delivered"
+          },
+          {
+            "id": "w0-meeting-1",
+            "time": 122400,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Engineering bottleneck completed"
+          },
+          {
+            "id": "w0-meeting-2",
+            "time": 208800,
+            "audience": "board",
+            "delta": 3,
+            "reason": "People and retention completed"
+          },
+          {
+            "id": "w0-meeting-3",
+            "time": 324000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Public product demonstration completed"
+          },
+          {
+            "id": "w0-meeting-3",
+            "time": 324000,
+            "audience": "ceo",
+            "delta": 4,
+            "reason": "Public promise kept"
+          },
+          {
+            "id": "w0-meeting-4",
+            "time": 381600,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Board and finance review completed"
+          }
+        ]
+      },
+      "agenda": [
+        {
+          "id": "w0-meeting-0",
+          "title": "Strategy and weekly budget",
+          "start": 32400,
+          "end": 36000,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-1",
+          "title": "Engineering bottleneck",
+          "start": 118800,
+          "end": 122400,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-2",
+          "title": "People and retention",
+          "start": 205200,
+          "end": 208800,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-3",
+          "title": "Public product demonstration",
+          "start": 320400,
+          "end": 324000,
+          "remote": false,
+          "status": "completed",
+          "rescheduled": false,
+          "public": true
+        },
+        {
+          "id": "w0-meeting-4",
+          "title": "Board and finance review",
+          "start": 378000,
+          "end": 381600,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        }
+      ],
+      "projects": [
+        {
+          "id": "w1-capacitor",
+          "title": "Capacitor II",
+          "lead": "engineering",
+          "remaining": 0,
+          "done": true,
+          "cost": 350000
+        },
+        {
+          "id": "w1-fabrication",
+          "title": "Rescue sensor prototype",
+          "lead": "fabricator",
+          "remaining": 0,
+          "done": true,
+          "cost": 150000
+        }
+      ],
+      "incidents": [
+        {
+          "id": "w0-incident-1",
+          "start": 140400,
+          "end": 147600,
+          "status": "dispatched",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-3",
+          "start": 316800,
+          "end": 324000,
+          "status": "dispatched",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-5",
+          "start": 475200,
+          "end": 482400,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": false
+        }
+      ],
+      "activity": null,
+      "settled": [
+        "w1-budget",
+        "w1-capacitor",
+        "w1-fabrication",
+        "w0-meeting-0-complete",
+        "w1-capacitor-complete",
+        "w1-fabrication-complete",
+        "w0-meeting-1-complete",
+        "w0-meeting-2-complete",
+        "w0-meeting-3-complete",
+        "w0-meeting-4-complete"
+      ],
+      "generatedWeek": 0,
+      "anchor": "company",
+      "upgraded": true,
+      "debugUsed": true,
+      "rate": 12,
+      "label": "Week 1 · Friday 10:00"
+    }
+  ],
+  "final": {
+    "life": {
+      "clock": {
+        "seconds": 604800
+      },
+      "needs": {
+        "fatigue": 100,
+        "hunger": 100
+      },
+      "ledger": {
+        "personal": 20000000,
+        "company": 249000000,
+        "budget": 1500000,
+        "stake": 7901400000,
+        "assets": 100000000,
+        "liabilities": 20000000,
+        "entries": [
+          {
+            "id": "w1-capacitor",
+            "time": 25201.000000000004,
+            "reason": "Capacitor II",
+            "personal": 0,
+            "company": -350000
+          },
+          {
+            "id": "w1-fabrication",
+            "time": 25201.000000000004,
+            "reason": "Rescue sensor prototype",
+            "personal": 0,
+            "company": -150000
+          },
+          {
+            "id": "operations-1",
+            "time": 604800,
+            "reason": "Weekly operating expenses",
+            "personal": 0,
+            "company": -500000
+          }
+        ]
+      },
+      "reputation": {
+        "ego": 61,
+        "ceo": 56,
+        "hero": 50,
+        "board": 81,
+        "history": [
+          {
+            "id": "w0-meeting-0",
+            "time": 36000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Strategy and weekly budget completed"
+          },
+          {
+            "id": "w1-capacitor",
+            "time": 54000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Capacitor II delivered"
+          },
+          {
+            "id": "w1-fabrication",
+            "time": 61201,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Rescue sensor prototype delivered"
+          },
+          {
+            "id": "w0-meeting-1",
+            "time": 122400,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Engineering bottleneck completed"
+          },
+          {
+            "id": "w0-meeting-2",
+            "time": 208800,
+            "audience": "board",
+            "delta": 3,
+            "reason": "People and retention completed"
+          },
+          {
+            "id": "w0-meeting-3",
+            "time": 324000,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Public product demonstration completed"
+          },
+          {
+            "id": "w0-meeting-3",
+            "time": 324000,
+            "audience": "ceo",
+            "delta": 4,
+            "reason": "Public promise kept"
+          },
+          {
+            "id": "w0-meeting-4",
+            "time": 381600,
+            "audience": "board",
+            "delta": 3,
+            "reason": "Board and finance review completed"
+          },
+          {
+            "id": "w1-capacitor-credit",
+            "time": 381600,
+            "audience": "ego",
+            "delta": -4,
+            "reason": "Credited the team"
+          },
+          {
+            "id": "w1-capacitor-credit",
+            "time": 381600,
+            "audience": "ceo",
+            "delta": 2,
+            "reason": "Project announcement"
+          }
+        ]
+      },
+      "agenda": [
+        {
+          "id": "w0-meeting-0",
+          "title": "Strategy and weekly budget",
+          "start": 32400,
+          "end": 36000,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-1",
+          "title": "Engineering bottleneck",
+          "start": 118800,
+          "end": 122400,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-2",
+          "title": "People and retention",
+          "start": 205200,
+          "end": 208800,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-3",
+          "title": "Public product demonstration",
+          "start": 320400,
+          "end": 324000,
+          "remote": false,
+          "status": "completed",
+          "rescheduled": false,
+          "public": true
+        },
+        {
+          "id": "w0-meeting-4",
+          "title": "Board and finance review",
+          "start": 378000,
+          "end": 381600,
+          "remote": true,
+          "status": "completed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w1-meeting-0",
+          "title": "Strategy and weekly budget",
+          "start": 637200,
+          "end": 640800,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w1-meeting-1",
+          "title": "Engineering bottleneck",
+          "start": 723600,
+          "end": 727200,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w1-meeting-2",
+          "title": "People and retention",
+          "start": 810000,
+          "end": 813600,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w1-meeting-3",
+          "title": "Public product demonstration",
+          "start": 925200,
+          "end": 928800,
+          "remote": false,
+          "status": "open",
+          "rescheduled": false,
+          "public": true
+        },
+        {
+          "id": "w1-meeting-4",
+          "title": "Board and finance review",
+          "start": 982800,
+          "end": 986400,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        }
+      ],
+      "projects": [
+        {
+          "id": "w1-capacitor",
+          "title": "Capacitor II",
+          "lead": "engineering",
+          "remaining": 0,
+          "done": true,
+          "cost": 350000
+        },
+        {
+          "id": "w1-fabrication",
+          "title": "Rescue sensor prototype",
+          "lead": "fabricator",
+          "remaining": 0,
+          "done": true,
+          "cost": 150000
+        }
+      ],
+      "incidents": [
+        {
+          "id": "w0-incident-1",
+          "start": 140400,
+          "end": 147600,
+          "status": "dispatched",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-3",
+          "start": 316800,
+          "end": 324000,
+          "status": "dispatched",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-5",
+          "start": 475200,
+          "end": 482400,
+          "status": "dispatched",
+          "seconds": 0,
+          "witnessed": false
+        },
+        {
+          "id": "w1-incident-1",
+          "start": 745200,
+          "end": 752400,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w1-incident-3",
+          "start": 921600,
+          "end": 928800,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w1-incident-5",
+          "start": 1080000,
+          "end": 1087200,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": false
+        }
+      ],
+      "activity": null,
+      "settled": [
+        "w1-budget",
+        "w1-capacitor",
+        "w1-fabrication",
+        "w0-meeting-0-complete",
+        "w1-capacitor-complete",
+        "w1-fabrication-complete",
+        "w0-meeting-1-complete",
+        "w0-meeting-2-complete",
+        "w0-meeting-3-complete",
+        "w0-meeting-4-complete",
+        "w1-capacitor-credit",
+        "operations-1"
+      ],
+      "generatedWeek": 1,
+      "anchor": "company",
+      "upgraded": true,
+      "debugUsed": true,
+      "rate": 12,
+      "label": "Week 2 · Monday 00:00"
+    },
+    "position": [
+      645.7069091796875,
+      170.62808227539062,
+      -161.1444854736328
+    ],
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "mode": "GROUNDED",
+    "surface": "foundry-floor",
+    "agl": 0.020089721679687478,
+    "landing": null,
+    "recoveries": 0,
+    "weapons": {
+      "targets": [],
+      "remaining": 0,
+      "lockId": null,
+      "lockProgress": 0,
+      "hits": 0,
+      "shots": 0,
+      "guidedShots": 0,
+      "projectiles": 0,
+      "message": ""
+    },
+    "incidentCenter": [
+      3480,
+      238.151,
+      24150
+    ],
+    "equipment": "CEO",
+    "progress": 0,
+    "completedCycles": 0,
+    "streaming": {
+      "resident": 22,
+      "pending": 0,
+      "decoded": 0,
+      "loads": 22,
+      "evictions": 0,
+      "rebases": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "holding": false,
+      "status": "",
+      "errors": [],
+      "peakResidents": 22,
+      "maxCommitMs": 53.400000005960464,
+      "holdFrames": 0
+    },
+    "destinations": [
+      {
+        "id": "foundry",
+        "name": "Foundry Tower",
+        "position": [
+          670.784579432574,
+          170.638,
+          -136.7291010339595
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006530:0",
+        "id": "north-beach",
+        "name": "North Beach survey roof",
+        "position": [
+          -623.884,
+          38.107,
+          -978.938
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006568:0",
+        "id": "chinatown",
+        "name": "Chinatown survey roof",
+        "position": [
+          -498.355,
+          55.625,
+          -209.981
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+        "id": "soma",
+        "name": "SoMa survey roof",
+        "position": [
+          -308.502,
+          11.41,
+          1530.842
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+        "id": "mission",
+        "name": "Mission survey roof",
+        "position": [
+          -1371.774,
+          28.218,
+          3636.204
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+        "id": "west-oakland",
+        "name": "West Oakland survey roof",
+        "position": [
+          9397.479,
+          12.558,
+          -1494.797
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+        "id": "downtown-oakland",
+        "name": "Downtown Oakland survey roof",
+        "position": [
+          11554.807,
+          86.035,
+          -1458.21
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+        "id": "jack-london-square",
+        "name": "Jack London Square survey roof",
+        "position": [
+          10815.531,
+          13.361,
+          -443.981
+        ]
+      },
+      {
+        "id": "estate",
+        "name": "Hillside estate",
+        "position": [
+          3030,
+          58.150999999999996,
+          24500
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+        "id": "south-san-francisco",
+        "name": "South San Francisco survey roof",
+        "position": [
+          -482.701,
+          13.366,
+          15298.118
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+        "id": "burlingame",
+        "name": "Burlingame survey roof",
+        "position": [
+          5063.134,
+          14.389,
+          23119.572
+        ]
+      }
+    ],
+    "journey": {
+      "phase": "PREPARE",
+      "seconds": 0,
+      "distance": 0,
+      "completed": 0,
+      "message": "Home → company → home · suit up and launch from the estate"
+    },
+    "company": {
+      "terrace": [
+        670.784579432574,
+        170.638,
+        -136.7291010339595
+      ],
+      "station": [
+        658.604,
+        170.638,
+        -148.588
+      ],
+      "floorY": 169.708
+    },
+    "facility": {
+      "office": [
+        645.7069158949217,
+        170.638,
+        -161.1444812581605
+      ],
+      "station": [
+        658.604,
+        170.638,
+        -148.588
+      ],
+      "terrace": [
+        670.784579432574,
+        170.638,
+        -136.7291010339595
+      ],
+      "yaw": -0.7720176206420798,
+      "floorY": 169.708
+    }
+  },
+  "errors": [],
+  "notes": "All five meetings attended at the Foundry office through normal UI. Debug calendar advances between commitments. Tests consistency, not natural session pacing."
+}

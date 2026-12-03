@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-01",
+  "build": "0.7.0",
+  "typecheck": "pass",
+  "typescriptTests": 73,
+  "typescriptFiles": 15,
+  "browserTests": 18,
+  "pythonTests": 5,
+  "geoAudit": {
+    "chunks": 484,
+    "sharedEdges": 916,
+    "errors": 0
+  },
+  "sourceLocks": "both verified",
+  "pipCheck": "pass",
+  "productionBundle": "index-CUeXxIKB.js",
+  "fullJourneys": [
+    "regional-flight-profile.json",
+    "regional-worker-profile.json",
+    "journey-flight-profile.json"
+  ],
+  "gameplay": "gameplay-loop.json",
+  "packageBrowser": "package-browser.json",
+  "humanAcceptance": "movement, SF and 03 accepted; new 04\u201307 review pending",
+  "published": false
+}

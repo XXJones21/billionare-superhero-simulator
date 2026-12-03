@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "foundry-tower-v1",
+  "sourceBuildingId": "201006.0001309:0",
+  "sourceSceneSha256": "2f62b0c0d15ae1c3e1f218ab502c997308a5062820d284812e7ca3b01d574e0f",
+  "kind": "original fictional landmark adaptation",
+  "replaces": "Upper 6 meters of the source extrusion; lower tower retained. Original top roof 175.708 m, penthouse floor 169.708 m, shortened source roof 169.458 m.",
+  "footprintCenterXZ": [658.604, -148.588],
+  "floorMeters": [50, 32],
+  "implementation": "src/world/foundryTower.ts",
+  "interactions": ["office", "assembly station", "flight terrace"],
+  "notes": "Original penthouse, crown, materials and signs, not a real interior or tenant. Raw scene and geographic sources unchanged. Shared by survey and main tower scenes; equipment behavior is owned by the player layer."
+}

@@ -1,0 +1,109 @@
+{
+  "sceneSha256": "2f62b0c0d15ae1c3e1f218ab502c997308a5062820d284812e7ca3b01d574e0f",
+  "method": "Perimeter samples at <=1 m, including courtyard boundaries. Pad containment and source height review. Not an independent cadastral survey.",
+  "buildingsChecked": 3488,
+  "foundationsAboveTerrain": [],
+  "processedVsRawMaxHausdorffMeters": 0.35223908530179415,
+  "processedVsSimplifiedSourceMaxMeters": 0.0007044423459235545,
+  "largestAlignmentDifferences": [
+    {
+      "id": "201006.0012603:0",
+      "meters": 0.35223908530179415
+    },
+    {
+      "id": "201006.0036490:0",
+      "meters": 0.31029445920767534
+    },
+    {
+      "id": "201006.0119881:0",
+      "meters": 0.28996018101491383
+    },
+    {
+      "id": "201006.0001291:0",
+      "meters": 0.2891133071809528
+    },
+    {
+      "id": "201006.0002944:0",
+      "meters": 0.26204948958598817
+    }
+  ],
+  "alignmentNote": "Independent re-projection of cached source polygons, before simplification. Checks conversion drift only; the municipal source itself is not a surveyed control network.",
+  "oldRoadEdgeAudit": {
+    "samples": 41084,
+    "absoluteOffsetOver30cm": 4689,
+    "minimumOffsetMeters": -2.885,
+    "maximumOffsetMeters": 3.13,
+    "method": "Pre-fix full-width ribbon vertices versus DEM. New per-triangle draping has a 0.025 m visual offset, checked on every shipped road face in TypeScript tests.",
+    "baselineSceneSha256": "c9827b59334f4561f7c0e1516c636c002939bbc31ebf1de6ad13a6842a12f162"
+  },
+  "largestTerrainRelief": [
+    {
+      "id": "201006.0001291:0",
+      "terrainReliefMeters": 23.321
+    },
+    {
+      "id": "201006.0000391:0",
+      "terrainReliefMeters": 22.213
+    },
+    {
+      "id": "201006.0014893:0",
+      "terrainReliefMeters": 21.958
+    },
+    {
+      "id": "201006.0001401:0",
+      "terrainReliefMeters": 20.44
+    },
+    {
+      "id": "201006.0000453:0",
+      "terrainReliefMeters": 18.762
+    },
+    {
+      "id": "201006.0000336:0",
+      "terrainReliefMeters": 17.05
+    },
+    {
+      "id": "201006.0007669:0",
+      "terrainReliefMeters": 16.377
+    },
+    {
+      "id": "201006.0000837:0",
+      "terrainReliefMeters": 14.675
+    },
+    {
+      "id": "201006.0001471:0",
+      "terrainReliefMeters": 14.495
+    },
+    {
+      "id": "201006.0002936:0",
+      "terrainReliefMeters": 14.13
+    }
+  ],
+  "pads": [
+    {
+      "id": "survey-home",
+      "containedWithOneMeterMargin": true,
+      "undersideRoofDeltaMeters": 0.0
+    },
+    {
+      "id": "survey-target",
+      "containedWithOneMeterMargin": true,
+      "undersideRoofDeltaMeters": 0.0
+    }
+  ],
+  "proposedBase": {
+    "reference": "One Market Plaza / Spear Tower",
+    "sourceBuildingId": "201006.0001309:0",
+    "localCenter": [
+      658.604,
+      -148.588
+    ],
+    "longitudeLatitude": [
+      -122.39450914887351,
+      37.79330097419219
+    ],
+    "sourceMedianHeightMeters": 172.41,
+    "publishedArchitecturalHeightMeters": 172,
+    "publishedHeightSource": "https://www.skyscrapercenter.com/building/spear-tower/2625",
+    "note": "Different height definitions; agreement is a gross-error check, not proof of roof shape. Fictional penthouse overlay planned for milestone 03."
+  }
+}

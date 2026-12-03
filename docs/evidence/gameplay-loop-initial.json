@@ -1,0 +1,4526 @@
+{
+  "recordedUtc": "2026-10-01T16:20:15.801Z",
+  "base": "http://127.0.0.1:5181",
+  "browser": "154.0.4258.48",
+  "pass": true,
+  "checkpoints": [
+    {
+      "label": "station",
+      "state": {
+        "position": [
+          2996.7611606121063,
+          58.14109802246094,
+          24500.000457763672
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "estate-floor",
+        "agl": 0.020097291469573952,
+        "landing": null,
+        "recoveries": 0,
+        "day": {
+          "phase": "ACTIVE",
+          "seconds": 51.866666666666276,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "Board briefed. Containment clock spent 45 seconds."
+        },
+        "weapons": {
+          "targets": [
+            {
+              "id": 0,
+              "position": [
+                3483.0779189915093,
+                235.24356312111465,
+                24150
+              ],
+              "health": 3
+            },
+            {
+              "id": 1,
+              "position": [
+                3517.449416395104,
+                245.95786549459316,
+                24185
+              ],
+              "health": 3
+            },
+            {
+              "id": 2,
+              "position": [
+                3556.0046993789488,
+                258.68852561818477,
+                24150
+              ],
+              "health": 3
+            }
+          ],
+          "remaining": 3,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 21,
+          "evictions": 0,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 21,
+          "maxCommitMs": 23,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "PREPARE",
+          "seconds": 0,
+          "distance": 0,
+          "completed": 0,
+          "message": "Home → company → home · suit up and launch from the estate"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "terrace",
+      "state": {
+        "position": [
+          3029.887372970581,
+          58.14109802246094,
+          24500.000274658203
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "estate-floor",
+        "agl": 0.020097291469573952,
+        "landing": null,
+        "recoveries": 0,
+        "day": {
+          "phase": "ACTIVE",
+          "seconds": 63.64999999999894,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "Board briefed. Containment clock spent 45 seconds."
+        },
+        "weapons": {
+          "targets": [
+            {
+              "id": 0,
+              "position": [
+                3487.3871036902046,
+                236.86268536860297,
+                24150
+              ],
+              "health": 3
+            },
+            {
+              "id": 1,
+              "position": [
+                3528.5753797060925,
+                249.73470848787466,
+                24185
+              ],
+              "health": 3
+            },
+            {
+              "id": 2,
+              "position": [
+                3563.7182819441164,
+                261.1506773270403,
+                24150
+              ],
+              "health": 3
+            }
+          ],
+          "remaining": 3,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 22,
+          "evictions": 1,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 21,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "PREPARE",
+          "seconds": 0,
+          "distance": 0,
+          "completed": 0,
+          "message": "Home → company → home · suit up and launch from the estate"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "clear home",
+      "state": {
+        "position": [
+          3030.003616333008,
+          237.35256958007812,
+          24500.001556396484
+        ],
+        "velocity": [
+          -0.001890726294436503,
+          1.3357808763798613,
+          -0.0009732215685440636
+        ],
+        "mode": "AIRBORNE",
+        "surface": "estate-floor",
+        "agl": 179.23156127929687,
+        "landing": null,
+        "recoveries": 0,
+        "day": {
+          "phase": "ACTIVE",
+          "seconds": 71.11666666666518,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "Board briefed. Containment clock spent 45 seconds."
+        },
+        "weapons": {
+          "targets": [
+            {
+              "id": 0,
+              "position": [
+                3473.175240112828,
+                235.2875971078703,
+                24150
+              ],
+              "health": 3
+            },
+            {
+              "id": 1,
+              "position": [
+                3514.800228656485,
+                245.8508278221583,
+                24185
+              ],
+              "health": 3
+            },
+            {
+              "id": 2,
+              "position": [
+                3563.0446537699236,
+                258.52882622896647,
+                24150
+              ],
+              "health": 3
+            }
+          ],
+          "remaining": 3,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 22,
+          "evictions": 1,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 21,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "TO_COMPANY",
+          "seconds": 7.449999999999979,
+          "distance": 179.07931811777368,
+          "completed": 0,
+          "message": "Land gently on the Foundry terrace"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "containment approach",
+      "state": {
+        "position": [
+          3379.3621215820312,
+          238.15577697753906,
+          24250.455627441406
+        ],
+        "velocity": [
+          1.0765989944471346,
+          -0.007175757928488991,
+          -0.7682596400920905
+        ],
+        "mode": "AIRBORNE",
+        "surface": "3_24:terrain",
+        "agl": 201.0064483642578,
+        "landing": null,
+        "recoveries": 0,
+        "day": {
+          "phase": "ACTIVE",
+          "seconds": 82.18333333333122,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "Board briefed. Containment clock spent 45 seconds."
+        },
+        "weapons": {
+          "targets": [
+            {
+              "id": 0,
+              "position": [
+                3485.928384650773,
+                235.6872907606654,
+                24150
+              ],
+              "health": 3
+            },
+            {
+              "id": 1,
+              "position": [
+                3520.683061127819,
+                248.2602521505827,
+                24185
+              ],
+              "health": 3
+            },
+            {
+              "id": 2,
+              "position": [
+                3556.648525130574,
+                260.7327676170964,
+                24150
+              ],
+              "health": 3
+            }
+          ],
+          "remaining": 3,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 24,
+          "evictions": 2,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "TO_COMPANY",
+          "seconds": 18.516666666666897,
+          "distance": 608.5538440267402,
+          "completed": 0,
+          "message": "Land gently on the Foundry terrace"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "drone 0",
+      "state": {
+        "position": [
+          3379.964324951172,
+          238.15176391601562,
+          24250.026000976562
+        ],
+        "velocity": [
+          0.7972740677349152,
+          -0.005313998751842981,
+          -0.5689337362304767
+        ],
+        "mode": "AIRBORNE",
+        "surface": "3_24:terrain",
+        "agl": 201.094384765625,
+        "landing": null,
+        "recoveries": 0,
+        "day": {
+          "phase": "ACTIVE",
+          "seconds": 82.83333333333118,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "Board briefed. Containment clock spent 45 seconds."
+        },
+        "weapons": {
+          "targets": [
+            {
+              "id": 0,
+              "position": [
+                3484.3481935794434,
+                236.6058279324667,
+                24150
+              ],
+              "health": 0
+            },
+            {
+              "id": 1,
+              "position": [
+                3518.6987368207924,
+                249.47995496049117,
+                24185
+              ],
+              "health": 3
+            },
+            {
+              "id": 2,
+              "position": [
+                3556.0844462045497,
+                261.1322469266299,
+                24150
+              ],
+              "health": 3
+            }
+          ],
+          "remaining": 2,
+          "lockId": 0,
+          "lockProgress": 0.9743589743589749,
+          "hits": 3,
+          "shots": 3,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": "Drone secured"
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 24,
+          "evictions": 2,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "TO_COMPANY",
+          "seconds": 19.16666666666686,
+          "distance": 609.2936036184752,
+          "completed": 0,
+          "message": "Land gently on the Foundry terrace"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "drone 1",
+      "state": {
+        "position": [
+          3381.436065673828,
+          238.14199829101562,
+          24248.975708007812
+        ],
+        "velocity": [
+          0.11447842626111267,
+          -0.0007630227030872985,
+          -0.08169165586378384
+        ],
+        "mode": "AIRBORNE",
+        "surface": "3_24:terrain",
+        "agl": 201.33486328125,
+        "landing": null,
+        "recoveries": 0,
+        "day": {
+          "phase": "ACTIVE",
+          "seconds": 87.03333333333094,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "Board briefed. Containment clock spent 45 seconds."
+        },
+        "weapons": {
+          "targets": [
+            {
+              "id": 0,
+              "position": [
+                3472.8509572874136,
+                240.59589225155491,
+                24150
+              ],
+              "health": 0
+            },
+            {
+              "id": 1,
+              "position": [
+                3515.116112986607,
+                248.00905466299434,
+                24185
+              ],
+              "health": 0
+            },
+            {
+              "id": 2,
+              "position": [
+                3563.7102826592422,
+                255.5527209626623,
+                24150
+              ],
+              "health": 3
+            }
+          ],
+          "remaining": 1,
+          "lockId": 1,
+          "lockProgress": 1,
+          "hits": 4,
+          "shots": 3,
+          "guidedShots": 2,
+          "projectiles": 1,
+          "message": "Guided impact · drone secured"
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 24,
+          "evictions": 2,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "TO_COMPANY",
+          "seconds": 23.36666666666662,
+          "distance": 611.1017110548585,
+          "completed": 0,
+          "message": "Land gently on the Foundry terrace"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "drone 2",
+      "state": {
+        "position": [
+          3381.5000915527344,
+          238.1414031982422,
+          24248.92999267578
+        ],
+        "velocity": [
+          0.0847768584624761,
+          -0.0005650555289408384,
+          -0.060496655771043385
+        ],
+        "mode": "AIRBORNE",
+        "surface": "3_24:terrain",
+        "agl": 201.34517822265624,
+        "landing": null,
+        "recoveries": 0,
+        "day": {
+          "phase": "RESOLVED",
+          "seconds": 87.6833333333309,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "All drones secured. Return to an office in CEO Mode to debrief."
+        },
+        "weapons": {
+          "targets": [
+            {
+              "id": 0,
+              "position": [
+                3472.168207017998,
+                239.66803282692487,
+                24150
+              ],
+              "health": 0
+            },
+            {
+              "id": 1,
+              "position": [
+                3516.395288040649,
+                246.79278841534716,
+                24185
+              ],
+              "health": 0
+            },
+            {
+              "id": 2,
+              "position": [
+                3565.7753153912736,
+                255.16627747098565,
+                24150
+              ],
+              "health": 0
+            }
+          ],
+          "remaining": 0,
+          "lockId": 2,
+          "lockProgress": 0.9743589743589749,
+          "hits": 7,
+          "shots": 6,
+          "guidedShots": 2,
+          "projectiles": 1,
+          "message": "Drone secured"
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 24,
+          "evictions": 2,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "TO_COMPANY",
+          "seconds": 24.016666666666584,
+          "distance": 611.1803869647262,
+          "completed": 0,
+          "message": "Land gently on the Foundry terrace"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "home approach",
+      "state": {
+        "position": [
+          3030.6412563323975,
+          238.1508026123047,
+          24499.542419433594
+        ],
+        "velocity": [
+          -1.1074020246194851,
+          -0.00031799065480808073,
+          0.7909491786368696
+        ],
+        "mode": "AIRBORNE",
+        "surface": "estate-floor",
+        "agl": 180.02979431152343,
+        "landing": null,
+        "recoveries": 0,
+        "day": {
+          "phase": "RESOLVED",
+          "seconds": 98.78333333333028,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "All drones secured. Return to an office in CEO Mode to debrief."
+        },
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 7,
+          "shots": 6,
+          "guidedShots": 2,
+          "projectiles": 0,
+          "message": "Drone secured"
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 25,
+          "evictions": 4,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "TO_COMPANY",
+          "seconds": 35.11666666666596,
+          "distance": 1042.3515210509477,
+          "completed": 0,
+          "message": "Land gently on the Foundry terrace"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "home descent",
+      "state": {
+        "position": [
+          3030.004961013794,
+          82.92539978027344,
+          24499.995666503906
+        ],
+        "velocity": [
+          -0.015193901362359116,
+          -1.115259599913507,
+          0.013531574084078339
+        ],
+        "mode": "AIRBORNE",
+        "surface": "estate-floor",
+        "agl": 24.80439910888672,
+        "landing": null,
+        "recoveries": 0,
+        "day": {
+          "phase": "RESOLVED",
+          "seconds": 105.8666666666632,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "All drones secured. Return to an office in CEO Mode to debrief."
+        },
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 7,
+          "shots": 6,
+          "guidedShots": 2,
+          "projectiles": 0,
+          "message": "Drone secured"
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 25,
+          "evictions": 4,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "TO_COMPANY",
+          "seconds": 42.19999999999889,
+          "distance": 1197.661640929745,
+          "completed": 0,
+          "message": "Land gently on the Foundry terrace"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "home landing",
+      "state": {
+        "position": [
+          3029.990997314453,
+          58.182491302490234,
+          24500.008209228516
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "estate-floor",
+        "agl": 0.0614906311035156,
+        "landing": "safe",
+        "recoveries": 0,
+        "day": {
+          "phase": "RESOLVED",
+          "seconds": 115.74999999999598,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "All drones secured. Return to an office in CEO Mode to debrief."
+        },
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 7,
+          "shots": 6,
+          "guidedShots": 2,
+          "projectiles": 0,
+          "message": "Drone secured"
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 25,
+          "evictions": 4,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "TO_COMPANY",
+          "seconds": 52.08333333333166,
+          "distance": 1222.4049950225033,
+          "completed": 0,
+          "message": "Land gently on the Foundry terrace"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "home workshop",
+      "state": {
+        "position": [
+          2997.1340560913086,
+          58.14109802246094,
+          24499.998596191406
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "estate-floor",
+        "agl": 0.020097291469573952,
+        "landing": "safe",
+        "recoveries": 0,
+        "day": {
+          "phase": "RESOLVED",
+          "seconds": 124.08333333332884,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "All drones secured. Return to an office in CEO Mode to debrief."
+        },
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 7,
+          "shots": 6,
+          "guidedShots": 2,
+          "projectiles": 0,
+          "message": "Drone secured"
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 26,
+          "evictions": 5,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "TO_COMPANY",
+          "seconds": 60.41666666666452,
+          "distance": 1255.3014426568295,
+          "completed": 0,
+          "message": "Land gently on the Foundry terrace"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "office debrief",
+      "state": {
+        "position": [
+          2970.1045246124268,
+          58.140995025634766,
+          24500.000732421875
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "estate-floor",
+        "agl": 0.019994294643402077,
+        "landing": "safe",
+        "recoveries": 0,
+        "day": {
+          "phase": "RESOLVED",
+          "seconds": 133.61666666666642,
+          "credits": 0,
+          "trust": 3,
+          "upgraded": false,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "All drones secured. Return to an office in CEO Mode to debrief."
+        },
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 7,
+          "shots": 6,
+          "guidedShots": 2,
+          "projectiles": 0,
+          "message": "Drone secured"
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 1,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 26,
+          "evictions": 5,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "TO_COMPANY",
+          "seconds": 69.94999999999732,
+          "distance": 1282.341888616725,
+          "completed": 0,
+          "message": "Land gently on the Foundry terrace"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    },
+    {
+      "label": "successful upgraded day",
+      "state": {
+        "position": [
+          2970.1045246124268,
+          58.14109802246094,
+          24500.000732421875
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "estate-floor",
+        "agl": 0.020097291469573952,
+        "landing": "safe",
+        "recoveries": 0,
+        "day": {
+          "phase": "CLOSED",
+          "seconds": 133.61666666666642,
+          "credits": 1,
+          "trust": 4,
+          "upgraded": true,
+          "briefed": true,
+          "boardMissed": false,
+          "day": 1,
+          "message": "Capacitor installed · pulse damage doubled (1 → 2)."
+        },
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 7,
+          "shots": 6,
+          "guidedShots": 2,
+          "projectiles": 0,
+          "message": "Drone secured"
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 1,
+        "streaming": {
+          "resident": 21,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 26,
+          "evictions": 5,
+          "rebases": 1,
+          "origin": [
+            3000,
+            0,
+            25000
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 23,
+          "maxCommitMs": 27,
+          "holdFrames": 0
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "TO_COMPANY",
+          "seconds": 70.03333333333065,
+          "distance": 1282.3421976072036,
+          "completed": 0,
+          "message": "Land gently on the Foundry terrace"
+        },
+        "company": {
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "office": [
+            2970,
+            58.150999999999996,
+            24500
+          ],
+          "station": [
+            2997,
+            58.150999999999996,
+            24500
+          ],
+          "terrace": [
+            3030,
+            58.150999999999996,
+            24500
+          ],
+          "yaw": 0,
+          "floorY": 57.221
+        }
+      }
+    }
+  ],
+  "profile": {
+    "label": "Containment / board / return / upgrade / recovery loop",
+    "loading": {
+      "worldLoadAndGeometryMs": 312.1000000014901,
+      "physicsMs": 78.10000000149012,
+      "readyMs": 623.8000000044703
+    },
+    "wallSeconds": 90.40519999999553,
+    "frameIntervals": {
+      "count": 12789,
+      "medianMs": 6.900000000008731,
+      "p95Ms": 7,
+      "p99Ms": 7.100000000005821,
+      "maxMs": 1201.4000000000015,
+      "over33ms": 3,
+      "over50ms": 3
+    },
+    "appCpu": {
+      "count": 12789,
+      "medianMs": 1.1000000014901161,
+      "p95Ms": 1.6000000014901161,
+      "p99Ms": 2.100000001490116,
+      "maxMs": 32.79999999701977,
+      "over33ms": 0,
+      "over50ms": 0
+    },
+    "capped": false,
+    "distanceMeters": 1342.4062069878273,
+    "droppedSimulationSeconds": 1.2320000000014835,
+    "recoveries": 1,
+    "resources": {
+      "maxDrawCalls": 184,
+      "maxTriangles": 719565,
+      "maxGeometries": 334,
+      "maxTextures": 4,
+      "colliders": 267,
+      "residentRegions": 21
+    },
+    "heap": {
+      "firstBytes": 65064120,
+      "lastBytes": 162795172,
+      "peakBytes": 206374934,
+      "timeline": [
+        {
+          "seconds": 0,
+          "bytes": 65064120
+        },
+        {
+          "seconds": 0.4890999999940395,
+          "bytes": 101169424
+        },
+        {
+          "seconds": 0.9055999999940395,
+          "bytes": 102969528
+        },
+        {
+          "seconds": 1.3221999999955296,
+          "bytes": 103629660
+        },
+        {
+          "seconds": 1.7391999999955297,
+          "bytes": 102720510
+        },
+        {
+          "seconds": 2.1555999999940396,
+          "bytes": 102222823
+        },
+        {
+          "seconds": 2.57239999999851,
+          "bytes": 102978803
+        },
+        {
+          "seconds": 2.9887999999970196,
+          "bytes": 103587303
+        },
+        {
+          "seconds": 3.4055999999940396,
+          "bytes": 103748439
+        },
+        {
+          "seconds": 3.8220999999940397,
+          "bytes": 98592195
+        },
+        {
+          "seconds": 4.239,
+          "bytes": 98609879
+        },
+        {
+          "seconds": 4.6555,
+          "bytes": 98405391
+        },
+        {
+          "seconds": 5.072099999994039,
+          "bytes": 98266979
+        },
+        {
+          "seconds": 5.4886999999955295,
+          "bytes": 98124495
+        },
+        {
+          "seconds": 5.9055,
+          "bytes": 99965531
+        },
+        {
+          "seconds": 6.322199999995529,
+          "bytes": 99674755
+        },
+        {
+          "seconds": 6.73889999999851,
+          "bytes": 99487735
+        },
+        {
+          "seconds": 7.1555,
+          "bytes": 99191633
+        },
+        {
+          "seconds": 7.5722999999970195,
+          "bytes": 98872705
+        },
+        {
+          "seconds": 7.98879999999702,
+          "bytes": 101529410
+        },
+        {
+          "seconds": 8.40559999999404,
+          "bytes": 101186838
+        },
+        {
+          "seconds": 8.82219999999553,
+          "bytes": 100618390
+        },
+        {
+          "seconds": 9.23889999999851,
+          "bytes": 100184862
+        },
+        {
+          "seconds": 9.65539999999851,
+          "bytes": 99561462
+        },
+        {
+          "seconds": 10.07869999999553,
+          "bytes": 102655016
+        },
+        {
+          "seconds": 10.496199999995529,
+          "bytes": 102335003
+        },
+        {
+          "seconds": 10.91239999999851,
+          "bytes": 102020708
+        },
+        {
+          "seconds": 11.35789999999851,
+          "bytes": 105242314
+        },
+        {
+          "seconds": 11.773899999998509,
+          "bytes": 102619143
+        },
+        {
+          "seconds": 12.19039999999851,
+          "bytes": 102157539
+        },
+        {
+          "seconds": 12.607,
+          "bytes": 101818435
+        },
+        {
+          "seconds": 13.02429999999702,
+          "bytes": 108036323
+        },
+        {
+          "seconds": 13.44079999999702,
+          "bytes": 102151395
+        },
+        {
+          "seconds": 13.857,
+          "bytes": 102038419
+        },
+        {
+          "seconds": 14.27369999999553,
+          "bytes": 101757787
+        },
+        {
+          "seconds": 14.69029999999702,
+          "bytes": 107960835
+        },
+        {
+          "seconds": 15.10739999999851,
+          "bytes": 107577079
+        },
+        {
+          "seconds": 15.52369999999553,
+          "bytes": 101392155
+        },
+        {
+          "seconds": 15.94069999999553,
+          "bytes": 107772391
+        },
+        {
+          "seconds": 16.35689999999851,
+          "bytes": 107222607
+        },
+        {
+          "seconds": 16.77379999999702,
+          "bytes": 106873891
+        },
+        {
+          "seconds": 17.190199999995528,
+          "bytes": 106401699
+        },
+        {
+          "seconds": 17.607,
+          "bytes": 101520367
+        },
+        {
+          "seconds": 18.02369999999553,
+          "bytes": 107841171
+        },
+        {
+          "seconds": 18.4405,
+          "bytes": 107426355
+        },
+        {
+          "seconds": 18.870599999994038,
+          "bytes": 102071998
+        },
+        {
+          "seconds": 19.28759999999404,
+          "bytes": 102582318
+        },
+        {
+          "seconds": 19.704,
+          "bytes": 103165150
+        },
+        {
+          "seconds": 20.12069999999553,
+          "bytes": 103576734
+        },
+        {
+          "seconds": 20.53739999999851,
+          "bytes": 103590439
+        },
+        {
+          "seconds": 20.95419999999553,
+          "bytes": 103230467
+        },
+        {
+          "seconds": 21.37069999999553,
+          "bytes": 103079906
+        },
+        {
+          "seconds": 21.78739999999851,
+          "bytes": 102848930
+        },
+        {
+          "seconds": 22.20379999999702,
+          "bytes": 102475451
+        },
+        {
+          "seconds": 22.62069999999553,
+          "bytes": 101868399
+        },
+        {
+          "seconds": 23.03739999999851,
+          "bytes": 107954042
+        },
+        {
+          "seconds": 23.45379999999702,
+          "bytes": 107186653
+        },
+        {
+          "seconds": 23.87129999999702,
+          "bytes": 106870289
+        },
+        {
+          "seconds": 24.38509999999404,
+          "bytes": 107284405
+        },
+        {
+          "seconds": 24.80109999999404,
+          "bytes": 107775733
+        },
+        {
+          "seconds": 25.21809999999404,
+          "bytes": 108244985
+        },
+        {
+          "seconds": 25.63479999999702,
+          "bytes": 108757621
+        },
+        {
+          "seconds": 26.05159999999404,
+          "bytes": 104510626
+        },
+        {
+          "seconds": 26.46829999999702,
+          "bytes": 106109910
+        },
+        {
+          "seconds": 26.88479999999702,
+          "bytes": 107280414
+        },
+        {
+          "seconds": 27.3015,
+          "bytes": 107979457
+        },
+        {
+          "seconds": 27.71819999999553,
+          "bytes": 103102771
+        },
+        {
+          "seconds": 28.14869999999553,
+          "bytes": 114705738
+        },
+        {
+          "seconds": 28.57219999999553,
+          "bytes": 121735684
+        },
+        {
+          "seconds": 28.98879999999702,
+          "bytes": 116472532
+        },
+        {
+          "seconds": 29.40559999999404,
+          "bytes": 113662898
+        },
+        {
+          "seconds": 29.82229999999702,
+          "bytes": 114852597
+        },
+        {
+          "seconds": 30.23889999999851,
+          "bytes": 115964061
+        },
+        {
+          "seconds": 30.65559999999404,
+          "bytes": 115992933
+        },
+        {
+          "seconds": 31.07219999999553,
+          "bytes": 123463993
+        },
+        {
+          "seconds": 31.48859999999404,
+          "bytes": 116855453
+        },
+        {
+          "seconds": 31.90529999999702,
+          "bytes": 124190813
+        },
+        {
+          "seconds": 32.32189999999851,
+          "bytes": 118056517
+        },
+        {
+          "seconds": 32.73859999999404,
+          "bytes": 119779346
+        },
+        {
+          "seconds": 33.15609999999404,
+          "bytes": 113374314
+        },
+        {
+          "seconds": 33.57219999999553,
+          "bytes": 120446162
+        },
+        {
+          "seconds": 33.98859999999404,
+          "bytes": 114230946
+        },
+        {
+          "seconds": 34.40529999999702,
+          "bytes": 115588298
+        },
+        {
+          "seconds": 34.822,
+          "bytes": 122770334
+        },
+        {
+          "seconds": 35.23869999999553,
+          "bytes": 117707534
+        },
+        {
+          "seconds": 35.6555,
+          "bytes": 125792610
+        },
+        {
+          "seconds": 36.07209999999404,
+          "bytes": 121079386
+        },
+        {
+          "seconds": 36.48909999999404,
+          "bytes": 119517386
+        },
+        {
+          "seconds": 36.90539999999851,
+          "bytes": 114270058
+        },
+        {
+          "seconds": 37.32919999999553,
+          "bytes": 122362626
+        },
+        {
+          "seconds": 37.74539999999851,
+          "bytes": 116385334
+        },
+        {
+          "seconds": 38.16989999999851,
+          "bytes": 114071178
+        },
+        {
+          "seconds": 38.58589999999851,
+          "bytes": 120979394
+        },
+        {
+          "seconds": 39.00259999999404,
+          "bytes": 114234782
+        },
+        {
+          "seconds": 39.4195,
+          "bytes": 120959770
+        },
+        {
+          "seconds": 39.836,
+          "bytes": 127626238
+        },
+        {
+          "seconds": 41.454,
+          "bytes": 181623774
+        },
+        {
+          "seconds": 41.87109999999404,
+          "bytes": 189027478
+        },
+        {
+          "seconds": 42.28739999999851,
+          "bytes": 196074742
+        },
+        {
+          "seconds": 42.70409999999404,
+          "bytes": 203179782
+        },
+        {
+          "seconds": 43.1205,
+          "bytes": 183470486
+        },
+        {
+          "seconds": 43.53739999999851,
+          "bytes": 190862942
+        },
+        {
+          "seconds": 43.95389999999851,
+          "bytes": 198447122
+        },
+        {
+          "seconds": 44.37109999999404,
+          "bytes": 206374934
+        },
+        {
+          "seconds": 44.78729999999702,
+          "bytes": 187518950
+        },
+        {
+          "seconds": 45.20429999999702,
+          "bytes": 195364305
+        },
+        {
+          "seconds": 45.621,
+          "bytes": 168354057
+        },
+        {
+          "seconds": 46.03709999999404,
+          "bytes": 176528373
+        },
+        {
+          "seconds": 46.45379999999702,
+          "bytes": 184646665
+        },
+        {
+          "seconds": 46.87059999999404,
+          "bytes": 166152345
+        },
+        {
+          "seconds": 47.28709999999404,
+          "bytes": 174362857
+        },
+        {
+          "seconds": 47.704,
+          "bytes": 182458329
+        },
+        {
+          "seconds": 48.1205,
+          "bytes": 164128256
+        },
+        {
+          "seconds": 48.537,
+          "bytes": 172256868
+        },
+        {
+          "seconds": 48.95389999999851,
+          "bytes": 181109883
+        },
+        {
+          "seconds": 49.37059999999404,
+          "bytes": 188611750
+        },
+        {
+          "seconds": 49.78769999999553,
+          "bytes": 169423197
+        },
+        {
+          "seconds": 50.20389999999851,
+          "bytes": 176688919
+        },
+        {
+          "seconds": 50.62139999999851,
+          "bytes": 183834013
+        },
+        {
+          "seconds": 51.03769999999553,
+          "bytes": 167504668
+        },
+        {
+          "seconds": 51.45439999999851,
+          "bytes": 174656192
+        },
+        {
+          "seconds": 51.87039999999851,
+          "bytes": 181732704
+        },
+        {
+          "seconds": 52.28709999999404,
+          "bytes": 188831728
+        },
+        {
+          "seconds": 52.70379999999702,
+          "bytes": 168928892
+        },
+        {
+          "seconds": 53.12039999999851,
+          "bytes": 176029732
+        },
+        {
+          "seconds": 53.53719999999553,
+          "bytes": 183319488
+        },
+        {
+          "seconds": 53.9535,
+          "bytes": 190575436
+        },
+        {
+          "seconds": 54.37029999999702,
+          "bytes": 171099528
+        },
+        {
+          "seconds": 54.78689999999851,
+          "bytes": 178317420
+        },
+        {
+          "seconds": 55.20369999999553,
+          "bytes": 185323528
+        },
+        {
+          "seconds": 55.62019999999553,
+          "bytes": 165436544
+        },
+        {
+          "seconds": 56.037,
+          "bytes": 172491439
+        },
+        {
+          "seconds": 56.45369999999553,
+          "bytes": 179356262
+        },
+        {
+          "seconds": 56.87029999999702,
+          "bytes": 186218210
+        },
+        {
+          "seconds": 57.28669999999553,
+          "bytes": 166086944
+        },
+        {
+          "seconds": 57.70339999999851,
+          "bytes": 172859348
+        },
+        {
+          "seconds": 58.12019999999553,
+          "bytes": 179666352
+        },
+        {
+          "seconds": 58.53689999999851,
+          "bytes": 186522932
+        },
+        {
+          "seconds": 58.9535,
+          "bytes": 155352988
+        },
+        {
+          "seconds": 59.37019999999553,
+          "bytes": 162002024
+        },
+        {
+          "seconds": 59.787,
+          "bytes": 168563492
+        },
+        {
+          "seconds": 60.20329999999702,
+          "bytes": 174202072
+        },
+        {
+          "seconds": 60.62,
+          "bytes": 152970008
+        },
+        {
+          "seconds": 61.03669999999553,
+          "bytes": 158532248
+        },
+        {
+          "seconds": 61.45369999999553,
+          "bytes": 164091576
+        },
+        {
+          "seconds": 61.87029999999702,
+          "bytes": 169709244
+        },
+        {
+          "seconds": 62.28669999999553,
+          "bytes": 175680280
+        },
+        {
+          "seconds": 62.70339999999851,
+          "bytes": 154851328
+        },
+        {
+          "seconds": 63.12009999999404,
+          "bytes": 160783344
+        },
+        {
+          "seconds": 63.53689999999851,
+          "bytes": 166777056
+        },
+        {
+          "seconds": 63.95339999999851,
+          "bytes": 172668640
+        },
+        {
+          "seconds": 64.37009999999404,
+          "bytes": 178584564
+        },
+        {
+          "seconds": 64.78669999999553,
+          "bytes": 153344630
+        },
+        {
+          "seconds": 65.20339999999851,
+          "bytes": 159204054
+        },
+        {
+          "seconds": 65.62009999999404,
+          "bytes": 165126838
+        },
+        {
+          "seconds": 66.03669999999553,
+          "bytes": 170960854
+        },
+        {
+          "seconds": 66.45329999999701,
+          "bytes": 176799914
+        },
+        {
+          "seconds": 66.87009999999404,
+          "bytes": 155861482
+        },
+        {
+          "seconds": 67.28669999999553,
+          "bytes": 161732066
+        },
+        {
+          "seconds": 67.70339999999851,
+          "bytes": 167533118
+        },
+        {
+          "seconds": 68.12,
+          "bytes": 173337978
+        },
+        {
+          "seconds": 68.537,
+          "bytes": 152357794
+        },
+        {
+          "seconds": 68.95339999999851,
+          "bytes": 158152106
+        },
+        {
+          "seconds": 69.37,
+          "bytes": 164008258
+        },
+        {
+          "seconds": 69.78659999999404,
+          "bytes": 169807114
+        },
+        {
+          "seconds": 70.20339999999851,
+          "bytes": 175577450
+        },
+        {
+          "seconds": 70.61989999999851,
+          "bytes": 154541114
+        },
+        {
+          "seconds": 71.03659999999404,
+          "bytes": 160551418
+        },
+        {
+          "seconds": 71.45319999999553,
+          "bytes": 166377602
+        },
+        {
+          "seconds": 71.87039999999851,
+          "bytes": 172417179
+        },
+        {
+          "seconds": 72.287,
+          "bytes": 154962395
+        },
+        {
+          "seconds": 72.70369999999554,
+          "bytes": 161256291
+        },
+        {
+          "seconds": 73.12019999999553,
+          "bytes": 167586127
+        },
+        {
+          "seconds": 73.53689999999851,
+          "bytes": 173843915
+        },
+        {
+          "seconds": 73.95359999999404,
+          "bytes": 153323043
+        },
+        {
+          "seconds": 74.37059999999404,
+          "bytes": 159552559
+        },
+        {
+          "seconds": 74.787,
+          "bytes": 165797483
+        },
+        {
+          "seconds": 75.20369999999554,
+          "bytes": 172064871
+        },
+        {
+          "seconds": 75.62039999999851,
+          "bytes": 178261551
+        },
+        {
+          "seconds": 76.03739999999851,
+          "bytes": 157794907
+        },
+        {
+          "seconds": 76.4535,
+          "bytes": 163984435
+        },
+        {
+          "seconds": 76.8705,
+          "bytes": 170212503
+        },
+        {
+          "seconds": 77.28689999999851,
+          "bytes": 176400911
+        },
+        {
+          "seconds": 77.70359999999404,
+          "bytes": 155791043
+        },
+        {
+          "seconds": 78.12029999999702,
+          "bytes": 161947963
+        },
+        {
+          "seconds": 78.53719999999554,
+          "bytes": 168047223
+        },
+        {
+          "seconds": 78.95369999999554,
+          "bytes": 174240087
+        },
+        {
+          "seconds": 79.3705,
+          "bytes": 153459143
+        },
+        {
+          "seconds": 79.787,
+          "bytes": 162646748
+        },
+        {
+          "seconds": 80.20359999999404,
+          "bytes": 168657014
+        },
+        {
+          "seconds": 80.62039999999851,
+          "bytes": 174945582
+        },
+        {
+          "seconds": 81.03689999999851,
+          "bytes": 180688846
+        },
+        {
+          "seconds": 81.4535,
+          "bytes": 160136182
+        },
+        {
+          "seconds": 81.87029999999702,
+          "bytes": 165978490
+        },
+        {
+          "seconds": 82.287,
+          "bytes": 171851094
+        },
+        {
+          "seconds": 82.70359999999404,
+          "bytes": 177706048
+        },
+        {
+          "seconds": 83.12029999999702,
+          "bytes": 183635020
+        },
+        {
+          "seconds": 83.53669999999553,
+          "bytes": 163092556
+        },
+        {
+          "seconds": 83.95359999999404,
+          "bytes": 169010424
+        },
+        {
+          "seconds": 84.37029999999702,
+          "bytes": 157565923
+        },
+        {
+          "seconds": 84.78679999999702,
+          "bytes": 163545219
+        },
+        {
+          "seconds": 85.20359999999404,
+          "bytes": 169380435
+        },
+        {
+          "seconds": 85.62009999999404,
+          "bytes": 175266451
+        },
+        {
+          "seconds": 86.03669999999553,
+          "bytes": 148377356
+        },
+        {
+          "seconds": 86.45339999999851,
+          "bytes": 154244368
+        },
+        {
+          "seconds": 86.87009999999404,
+          "bytes": 160037624
+        },
+        {
+          "seconds": 87.28669999999553,
+          "bytes": 165861792
+        },
+        {
+          "seconds": 87.7035,
+          "bytes": 171681556
+        },
+        {
+          "seconds": 88.12009999999404,
+          "bytes": 150776348
+        },
+        {
+          "seconds": 88.53689999999851,
+          "bytes": 156591468
+        },
+        {
+          "seconds": 88.9535,
+          "bytes": 162355068
+        },
+        {
+          "seconds": 89.37009999999404,
+          "bytes": 168148980
+        },
+        {
+          "seconds": 89.78669999999553,
+          "bytes": 173832504
+        },
+        {
+          "seconds": 90.3423999999985,
+          "bytes": 162038348
+        },
+        {
+          "seconds": 90.40519999999553,
+          "bytes": 162795172
+        }
+      ]
+    },
+    "environment": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0",
+      "hardwareConcurrency": 24,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "drawingBuffer": [
+        1920,
+        1080
+      ],
+      "pixelRatio": 1,
+      "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 (0x00002704) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "finalState": {
+      "position": [
+        2970,
+        58.141075134277344,
+        24500
+      ],
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "mode": "GROUNDED",
+      "surface": "estate-floor",
+      "agl": 0.020074462890624978,
+      "landing": null,
+      "recoveries": 1,
+      "day": {
+        "phase": "FAILED",
+        "seconds": 0.03333333333333333,
+        "credits": 0,
+        "trust": 3,
+        "upgraded": true,
+        "briefed": false,
+        "boardMissed": false,
+        "day": 2,
+        "message": "Emergency recovery · containment failed · 1 credit repair / trust −1"
+      },
+      "weapons": {
+        "targets": [],
+        "remaining": 0,
+        "lockId": null,
+        "lockProgress": 0,
+        "hits": 0,
+        "shots": 0,
+        "guidedShots": 0,
+        "projectiles": 0,
+        "message": "Drone secured"
+      },
+      "incidentCenter": [
+        3480,
+        238.151,
+        24150
+      ],
+      "equipment": "CEO",
+      "progress": 0,
+      "completedCycles": 0,
+      "streaming": {
+        "resident": 21,
+        "pending": 0,
+        "decoded": 0,
+        "loads": 26,
+        "evictions": 5,
+        "rebases": 1,
+        "origin": [
+          3000,
+          0,
+          25000
+        ],
+        "holding": false,
+        "status": "",
+        "errors": [],
+        "peakResidents": 23,
+        "maxCommitMs": 27,
+        "holdFrames": 0
+      },
+      "destinations": [
+        {
+          "id": "foundry",
+          "name": "Foundry Tower",
+          "position": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "sf:201006.0006530:0",
+          "id": "north-beach",
+          "name": "North Beach survey roof",
+          "position": [
+            -623.884,
+            38.107,
+            -978.938
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "sf:201006.0006568:0",
+          "id": "chinatown",
+          "name": "Chinatown survey roof",
+          "position": [
+            -498.355,
+            55.625,
+            -209.981
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+          "id": "soma",
+          "name": "SoMa survey roof",
+          "position": [
+            -308.502,
+            11.41,
+            1530.842
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+          "id": "mission",
+          "name": "Mission survey roof",
+          "position": [
+            -1371.774,
+            28.218,
+            3636.204
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+          "id": "west-oakland",
+          "name": "West Oakland survey roof",
+          "position": [
+            9397.479,
+            12.558,
+            -1494.797
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+          "id": "downtown-oakland",
+          "name": "Downtown Oakland survey roof",
+          "position": [
+            11554.807,
+            86.035,
+            -1458.21
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+          "id": "jack-london-square",
+          "name": "Jack London Square survey roof",
+          "position": [
+            10815.531,
+            13.361,
+            -443.981
+          ]
+        },
+        {
+          "id": "estate",
+          "name": "Hillside estate",
+          "position": [
+            3030,
+            58.150999999999996,
+            24500
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+          "id": "south-san-francisco",
+          "name": "South San Francisco survey roof",
+          "position": [
+            -482.701,
+            13.366,
+            15298.118
+          ]
+        },
+        {
+          "authored": true,
+          "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+          "id": "burlingame",
+          "name": "Burlingame survey roof",
+          "position": [
+            5063.134,
+            14.389,
+            23119.572
+          ]
+        }
+      ],
+      "journey": {
+        "phase": "PREPARE",
+        "seconds": 0,
+        "distance": 0,
+        "completed": 0,
+        "message": "Home → company → home · suit up and launch from the estate"
+      },
+      "company": {
+        "terrace": [
+          670.784579432574,
+          170.638,
+          -136.7291010339595
+        ],
+        "station": [
+          658.604,
+          170.638,
+          -148.588
+        ],
+        "floorY": 169.708
+      },
+      "facility": {
+        "office": [
+          2970,
+          58.150999999999996,
+          24500
+        ],
+        "station": [
+          2997,
+          58.150999999999996,
+          24500
+        ],
+        "terrace": [
+          3030,
+          58.150999999999996,
+          24500
+        ],
+        "yaw": 0,
+        "floorY": 57.221
+      }
+    },
+    "notes": "Frame intervals include scheduling and GPU backpressure. CPU is JS simulation/HUD/render submission, not GPU duration. JS heap excludes full WASM/GPU/browser memory. Regional residency and shifts are reported in finalState.streaming when enabled."
+  },
+  "final": {
+    "position": [
+      2970,
+      58.141075134277344,
+      24500
+    ],
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "mode": "GROUNDED",
+    "surface": "estate-floor",
+    "agl": 0.020074462890624978,
+    "landing": null,
+    "recoveries": 1,
+    "day": {
+      "phase": "FAILED",
+      "seconds": 0.03333333333333333,
+      "credits": 0,
+      "trust": 3,
+      "upgraded": true,
+      "briefed": false,
+      "boardMissed": false,
+      "day": 2,
+      "message": "Emergency recovery · containment failed · 1 credit repair / trust −1"
+    },
+    "weapons": {
+      "targets": [],
+      "remaining": 0,
+      "lockId": null,
+      "lockProgress": 0,
+      "hits": 0,
+      "shots": 0,
+      "guidedShots": 0,
+      "projectiles": 0,
+      "message": "Drone secured"
+    },
+    "incidentCenter": [
+      3480,
+      238.151,
+      24150
+    ],
+    "equipment": "CEO",
+    "progress": 0,
+    "completedCycles": 0,
+    "streaming": {
+      "resident": 21,
+      "pending": 0,
+      "decoded": 0,
+      "loads": 26,
+      "evictions": 5,
+      "rebases": 1,
+      "origin": [
+        3000,
+        0,
+        25000
+      ],
+      "holding": false,
+      "status": "",
+      "errors": [],
+      "peakResidents": 23,
+      "maxCommitMs": 27,
+      "holdFrames": 0
+    },
+    "destinations": [
+      {
+        "id": "foundry",
+        "name": "Foundry Tower",
+        "position": [
+          670.784579432574,
+          170.638,
+          -136.7291010339595
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006530:0",
+        "id": "north-beach",
+        "name": "North Beach survey roof",
+        "position": [
+          -623.884,
+          38.107,
+          -978.938
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006568:0",
+        "id": "chinatown",
+        "name": "Chinatown survey roof",
+        "position": [
+          -498.355,
+          55.625,
+          -209.981
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+        "id": "soma",
+        "name": "SoMa survey roof",
+        "position": [
+          -308.502,
+          11.41,
+          1530.842
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+        "id": "mission",
+        "name": "Mission survey roof",
+        "position": [
+          -1371.774,
+          28.218,
+          3636.204
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+        "id": "west-oakland",
+        "name": "West Oakland survey roof",
+        "position": [
+          9397.479,
+          12.558,
+          -1494.797
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+        "id": "downtown-oakland",
+        "name": "Downtown Oakland survey roof",
+        "position": [
+          11554.807,
+          86.035,
+          -1458.21
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+        "id": "jack-london-square",
+        "name": "Jack London Square survey roof",
+        "position": [
+          10815.531,
+          13.361,
+          -443.981
+        ]
+      },
+      {
+        "id": "estate",
+        "name": "Hillside estate",
+        "position": [
+          3030,
+          58.150999999999996,
+          24500
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+        "id": "south-san-francisco",
+        "name": "South San Francisco survey roof",
+        "position": [
+          -482.701,
+          13.366,
+          15298.118
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+        "id": "burlingame",
+        "name": "Burlingame survey roof",
+        "position": [
+          5063.134,
+          14.389,
+          23119.572
+        ]
+      }
+    ],
+    "journey": {
+      "phase": "PREPARE",
+      "seconds": 0,
+      "distance": 0,
+      "completed": 0,
+      "message": "Home → company → home · suit up and launch from the estate"
+    },
+    "company": {
+      "terrace": [
+        670.784579432574,
+        170.638,
+        -136.7291010339595
+      ],
+      "station": [
+        658.604,
+        170.638,
+        -148.588
+      ],
+      "floorY": 169.708
+    },
+    "facility": {
+      "office": [
+        2970,
+        58.150999999999996,
+        24500
+      ],
+      "station": [
+        2997,
+        58.150999999999996,
+        24500
+      ],
+      "terrace": [
+        3030,
+        58.150999999999996,
+        24500
+      ],
+      "yaw": 0,
+      "floorY": 57.221
+    }
+  },
+  "pageErrors": [],
+  "failedRequests": []
+}

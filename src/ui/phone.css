@@ -1,0 +1,288 @@
+/* Foundry's native phone and suit link. Only .phone-content scrolls. */
+#life-panel {
+  --phone-bg: #eee9dd;
+  --phone-paper: #faf8f1;
+  --phone-ink: #243638;
+  --phone-muted: #586968;
+  --phone-rule: #c8cec3;
+  --phone-accent: #24705f;
+  --phone-accent-ink: #f4f8ec;
+  --phone-walnut: #70523d;
+  position: fixed;
+  inset: 24px 24px 24px auto;
+  width: min(440px, calc(100vw - 48px));
+  height: calc(100dvh - 48px);
+  max-height: calc(100dvh - 48px);
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  border: 1px solid #334a47;
+  border-radius: 19px;
+  background: var(--phone-bg);
+  color: var(--phone-ink);
+  box-shadow: 0 28px 90px #091b20af, 0 0 0 5px #10282bbb;
+  font: 14px/1.55 Inter, "Segoe UI", Arial, sans-serif;
+  isolation: isolate;
+}
+
+#life-panel[hidden], #life-panel [hidden] { display: none !important; }
+
+#life-panel[data-mode=suit] {
+  --phone-bg: #102a32;
+  --phone-paper: #193941;
+  --phone-ink: #e3f0e9;
+  --phone-muted: #a9c6bd;
+  --phone-rule: #4b716d;
+  --phone-accent: #8de4c7;
+  --phone-accent-ink: #0f2d32;
+  --phone-walnut: #a7c3b7;
+  width: min(740px, calc(100vw - 48px));
+  border-color: #72cdbb;
+  border-radius: 8px;
+  background: var(--phone-bg);
+  color: var(--phone-ink);
+  box-shadow: 0 28px 90px #07191ac9, 0 0 0 1px #b6ffe640 inset;
+}
+
+#life-panel .phone-header {
+  flex: none;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 19px 20px 16px;
+  border-bottom: 1px solid var(--phone-rule);
+  background: var(--phone-bg);
+}
+#life-panel .phone-header > div { min-width: 0; }
+#life-panel .phone-header small {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--phone-walnut);
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .16em;
+}
+#life-panel .phone-header h1 {
+  margin: 0;
+  color: var(--phone-ink);
+  font: 650 28px/1.13 Inter, "Segoe UI", Arial, sans-serif;
+  letter-spacing: -.035em;
+}
+#life-panel .phone-header p {
+  margin: 6px 0 0;
+  color: var(--phone-muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
+#life-panel .phone-header button {
+  flex: none;
+  margin: 0;
+  padding: 7px 10px;
+  min-height: 34px;
+  border: 1px solid var(--phone-rule);
+  background: transparent;
+  color: var(--phone-ink);
+  font-size: 11px;
+}
+
+#life-panel .phone-content {
+  flex: 1 1 auto;
+  min-height: 0;
+  min-width: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 16px 16px 24px;
+  scrollbar-color: var(--phone-rule) transparent;
+  scrollbar-width: thin;
+}
+#life-panel .phone-page { min-width: 0; }
+#life-panel .phone-page > :first-child { margin-top: 0; }
+
+#life-panel .phone-nav {
+  order: 3;
+  position: static;
+  flex: none;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0;
+  padding: 5px 5px max(5px, env(safe-area-inset-bottom));
+  margin: 0;
+  border-top: 1px solid var(--phone-rule);
+  border-bottom: 0;
+  background: var(--phone-bg);
+}
+#life-panel .phone-nav button {
+  min-width: 0;
+  min-height: 55px;
+  margin: 0;
+  padding: 5px 1px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--phone-muted);
+  font: 700 9px/1.1 Inter, "Segoe UI", Arial, sans-serif;
+  letter-spacing: .01em;
+}
+#life-panel .phone-nav button span {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#life-panel .phone-nav button svg {
+  display: block;
+  width: 19px;
+  height: 19px;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#life-panel .phone-nav button[aria-selected=true] {
+  border-color: var(--phone-rule);
+  background: var(--phone-paper);
+  color: var(--phone-accent);
+}
+#life-panel .phone-nav button:hover { background: var(--phone-paper); }
+
+#life-panel .phone-art {
+  height: 116px;
+  margin: 0 0 14px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #10252ef0 0%, #10252e8c 45%, transparent 78%), url('/art/foundry-phone-v1.png') center / cover;
+  color: #fbf4e8;
+  padding: 18px;
+}
+#life-panel .phone-art span { font-size: 10px; }
+#life-panel .phone-art b { margin-top: 8px; font-size: 21px; }
+#life-panel[data-mode=suit] .phone-art { display: none; }
+
+#life-panel .phone-page > section,
+#life-panel .phone-page > article,
+#life-panel .phone-page .life-grid > article {
+  min-width: 0;
+  margin: 0 0 12px;
+  padding: 16px;
+  border: 1px solid var(--phone-rule);
+  border-radius: 9px;
+  background: var(--phone-paper);
+  color: var(--phone-ink);
+}
+#life-panel .phone-page > section:empty { display: none; }
+#life-panel .life-grid { grid-template-columns: 1fr; gap: 0; }
+#life-panel h2 { margin: 4px 0 9px; color: var(--phone-ink); font: 650 19px/1.22 Inter, "Segoe UI", Arial, sans-serif; }
+#life-panel h3 { margin: 14px 0 7px; color: var(--phone-ink); font-size: 15px; }
+#life-panel p { margin: 9px 0; color: var(--phone-ink); overflow-wrap: anywhere; }
+#life-panel small { color: var(--phone-muted); font-size: 10px; font-weight: 700; letter-spacing: .1em; }
+#life-panel ul { padding-left: 20px; margin: 9px 0; }
+#life-panel li { margin: 6px 0; overflow-wrap: anywhere; }
+#life-panel hr { border: 0; border-top: 1px solid var(--phone-rule); margin: 16px 0; }
+#life-panel button:not(.phone-nav button) {
+  max-width: 100%;
+  margin: 4px 4px 4px 0;
+  padding: 9px 11px;
+  border: 1px solid var(--phone-accent);
+  border-radius: 6px;
+  background: var(--phone-accent);
+  color: var(--phone-accent-ink);
+  font: 650 12px/1.35 Inter, "Segoe UI", Arial, sans-serif;
+  white-space: normal;
+  text-align: left;
+}
+#life-panel button:not(.phone-nav button):hover { filter: brightness(1.1); }
+#life-panel button:focus-visible,
+#life-panel input:focus-visible,
+#life-panel select:focus-visible,
+#life-panel summary:focus-visible {
+  outline: 3px solid #d69c43;
+  outline-offset: 2px;
+}
+#life-panel .phone-header button:not(.phone-nav button) {
+  background: transparent;
+  border-color: var(--phone-rule);
+  color: var(--phone-ink);
+}
+#life-panel .life-notice {
+  margin: 12px 0;
+  padding: 11px 13px;
+  border: 0;
+  border-left: 3px solid var(--phone-accent);
+  border-radius: 0 5px 5px 0;
+  background: var(--phone-paper);
+  color: var(--phone-ink);
+  font-size: 12px;
+}
+#life-panel .life-notice:empty { display: none; }
+#life-panel details { padding-top: 10px; border-top: 1px solid var(--phone-rule); }
+#life-panel summary { color: var(--phone-ink); font-size: 12px; }
+#life-panel label { display: flex; align-items: center; justify-content: flex-start; gap: 9px; color: var(--phone-ink); }
+#life-panel select { max-width: 100%; border-color: var(--phone-rule); border-radius: 4px; background: var(--phone-paper); color: var(--phone-ink); }
+#life-panel .debug-time { border-color: var(--phone-walnut); border-radius: 6px; }
+#life-panel .debug-time label { flex-wrap: wrap; }
+
+#life-panel .phone-needs label { display: grid; grid-template-columns: 1fr auto; column-gap: 8px; align-items: baseline; margin: 10px 0; }
+#life-panel .phone-needs meter { grid-column: 1 / -1; display: block; width: 100%; height: 10px; margin-top: 4px; accent-color: var(--phone-accent); }
+#life-panel meter::-webkit-meter-bar { background: var(--phone-bg); border: 1px solid var(--phone-rule); border-radius: 4px; }
+#life-panel meter::-webkit-meter-optimum-value { background: var(--phone-accent); border-radius: 4px; }
+#life-panel meter::-webkit-meter-suboptimum-value { background: #b58c4f; border-radius: 4px; }
+#life-panel meter::-webkit-meter-even-less-good-value { background: #a94e3e; border-radius: 4px; }
+
+#life-panel .life-table { overflow: visible; }
+#life-panel .life-table table { width: 100%; min-width: 0; border-collapse: separate; border-spacing: 0 8px; }
+#life-panel .life-table thead { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+#life-panel .life-table tbody, #life-panel .life-table tr { display: block; }
+#life-panel .life-table tr { padding: 9px 11px; border: 1px solid var(--phone-rule); border-radius: 7px; background: var(--phone-bg); }
+#life-panel .life-table td { display: block; min-width: 0; padding: 5px 0; border: 0; overflow-wrap: anywhere; }
+#life-panel .life-table td + td { border-top: 1px solid var(--phone-rule); }
+#life-panel .life-table td::before { display: block; margin-bottom: 2px; color: var(--phone-muted); font: 750 9px/1.2 Inter, "Segoe UI", Arial, sans-serif; letter-spacing: .11em; text-transform: uppercase; }
+#life-panel .life-table td:nth-child(1)::before { content: 'Commitment'; }
+#life-panel .life-table td:nth-child(2)::before { content: 'When / location'; }
+#life-panel .life-table td:nth-child(3)::before { content: 'Decision'; }
+
+#life-panel .activity-preview {
+  position: absolute;
+  z-index: 10;
+  inset: auto 10px 68px;
+  max-height: min(70dvh, 520px);
+  overflow: auto;
+  padding: 17px;
+  border: 1px solid var(--phone-accent);
+  border-top: 4px solid var(--phone-accent);
+  border-radius: 9px;
+  background: var(--phone-paper);
+  color: var(--phone-ink);
+  box-shadow: 0 0 0 120vmax #08191db8, 0 15px 45px #06141888;
+}
+#life-panel .activity-preview h2 { margin-top: 0; }
+
+@media (max-width: 650px) {
+  #life-panel, #life-panel[data-mode=phone], #life-panel[data-mode=suit] {
+    inset: 0;
+    width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+  }
+  #life-panel .phone-header { padding: 13px 14px 11px; }
+  #life-panel .phone-header h1 { font-size: 24px; }
+  #life-panel .phone-content { padding: 12px 12px 20px; }
+  #life-panel .phone-page > section, #life-panel .phone-page > article, #life-panel .phone-page .life-grid > article { padding: 14px; }
+  #life-panel .phone-nav button { font-size: 8px; }
+}
+
+#life-panel .phone-nav button.has-event::after { content: ""; position: absolute; top: 4px; right: 12px; width: 6px; height: 6px; border-radius: 50%; background: #bc693b; }
+#life-panel .phone-nav button { position: relative; }
+#life-panel .life-notice { position: sticky; top: 0; z-index: 4; margin: 0 0 12px; box-shadow: 0 4px 12px #132e3320; }

@@ -1,0 +1,257 @@
+{
+  "sceneSha256": "c9827b59334f4561f7c0e1516c636c002939bbc31ebf1de6ad13a6842a12f162",
+  "method": "Perimeter samples at <=1 m, including courtyard boundaries. Pad containment and source height review. Not an independent cadastral survey.",
+  "buildingsChecked": 3488,
+  "foundationsAboveTerrain": [
+    {
+      "id": "201006.0000550:0",
+      "gapMeters": 1.351
+    },
+    {
+      "id": "201006.0006756:0",
+      "gapMeters": 0.905
+    },
+    {
+      "id": "201006.0001038:0",
+      "gapMeters": 0.755
+    },
+    {
+      "id": "201006.0000146:0",
+      "gapMeters": 0.697
+    },
+    {
+      "id": "201006.0001443:0",
+      "gapMeters": 0.661
+    },
+    {
+      "id": "201006.0006783:0",
+      "gapMeters": 0.657
+    },
+    {
+      "id": "201006.0008685:0",
+      "gapMeters": 0.609
+    },
+    {
+      "id": "201006.0005126:0",
+      "gapMeters": 0.599
+    },
+    {
+      "id": "201006.0003757:0",
+      "gapMeters": 0.587
+    },
+    {
+      "id": "201006.0002241:0",
+      "gapMeters": 0.571
+    },
+    {
+      "id": "201006.0013384:0",
+      "gapMeters": 0.562
+    },
+    {
+      "id": "201006.0014376:0",
+      "gapMeters": 0.522
+    },
+    {
+      "id": "201006.0008762:0",
+      "gapMeters": 0.49
+    },
+    {
+      "id": "201006.0002116:0",
+      "gapMeters": 0.431
+    },
+    {
+      "id": "201006.0001545:0",
+      "gapMeters": 0.419
+    },
+    {
+      "id": "201006.0125328:0",
+      "gapMeters": 0.408
+    },
+    {
+      "id": "201006.0012603:0",
+      "gapMeters": 0.375
+    },
+    {
+      "id": "201006.0012969:0",
+      "gapMeters": 0.364
+    },
+    {
+      "id": "201006.0009725:0",
+      "gapMeters": 0.349
+    },
+    {
+      "id": "201006.0007940:0",
+      "gapMeters": 0.344
+    },
+    {
+      "id": "201006.0084072:0",
+      "gapMeters": 0.343
+    },
+    {
+      "id": "201006.0003465:0",
+      "gapMeters": 0.312
+    },
+    {
+      "id": "201006.0001940:0",
+      "gapMeters": 0.308
+    },
+    {
+      "id": "201006.0002486:0",
+      "gapMeters": 0.302
+    },
+    {
+      "id": "201006.0000534:0",
+      "gapMeters": 0.287
+    },
+    {
+      "id": "201006.0001993:0",
+      "gapMeters": 0.276
+    },
+    {
+      "id": "201006.0000058:0",
+      "gapMeters": 0.253
+    },
+    {
+      "id": "201006.0010451:0",
+      "gapMeters": 0.249
+    },
+    {
+      "id": "201006.0003409:0",
+      "gapMeters": 0.209
+    },
+    {
+      "id": "201006.0001863:0",
+      "gapMeters": 0.137
+    },
+    {
+      "id": "201006.0000028:0",
+      "gapMeters": 0.127
+    },
+    {
+      "id": "201006.0001735:0",
+      "gapMeters": 0.121
+    },
+    {
+      "id": "201006.0008469:0",
+      "gapMeters": 0.097
+    },
+    {
+      "id": "201006.0003722:0",
+      "gapMeters": 0.093
+    },
+    {
+      "id": "201006.0000912:0",
+      "gapMeters": 0.085
+    },
+    {
+      "id": "201006.0045053:0",
+      "gapMeters": 0.078
+    },
+    {
+      "id": "201006.0000391:0",
+      "gapMeters": 0.077
+    },
+    {
+      "id": "201006.0002538:0",
+      "gapMeters": 0.075
+    },
+    {
+      "id": "201006.0001185:0",
+      "gapMeters": 0.065
+    },
+    {
+      "id": "201006.0008197:0",
+      "gapMeters": 0.064
+    },
+    {
+      "id": "201006.0014871:0",
+      "gapMeters": 0.064
+    },
+    {
+      "id": "201006.0006089:0",
+      "gapMeters": 0.051
+    },
+    {
+      "id": "201006.0007966:0",
+      "gapMeters": 0.05
+    },
+    {
+      "id": "201006.0011107:0",
+      "gapMeters": 0.031
+    },
+    {
+      "id": "201006.0001788:0",
+      "gapMeters": 0.027
+    }
+  ],
+  "largestTerrainRelief": [
+    {
+      "id": "201006.0001291:0",
+      "terrainReliefMeters": 23.321
+    },
+    {
+      "id": "201006.0000391:0",
+      "terrainReliefMeters": 22.213
+    },
+    {
+      "id": "201006.0014893:0",
+      "terrainReliefMeters": 21.958
+    },
+    {
+      "id": "201006.0001401:0",
+      "terrainReliefMeters": 20.44
+    },
+    {
+      "id": "201006.0000453:0",
+      "terrainReliefMeters": 18.762
+    },
+    {
+      "id": "201006.0000336:0",
+      "terrainReliefMeters": 17.05
+    },
+    {
+      "id": "201006.0007669:0",
+      "terrainReliefMeters": 16.377
+    },
+    {
+      "id": "201006.0000837:0",
+      "terrainReliefMeters": 14.675
+    },
+    {
+      "id": "201006.0001471:0",
+      "terrainReliefMeters": 14.495
+    },
+    {
+      "id": "201006.0002936:0",
+      "terrainReliefMeters": 14.13
+    }
+  ],
+  "pads": [
+    {
+      "id": "survey-home",
+      "containedWithOneMeterMargin": true,
+      "undersideRoofDeltaMeters": 0.0
+    },
+    {
+      "id": "survey-target",
+      "containedWithOneMeterMargin": true,
+      "undersideRoofDeltaMeters": 0.0
+    }
+  ],
+  "proposedBase": {
+    "reference": "One Market Plaza / Spear Tower",
+    "sourceBuildingId": "201006.0001309:0",
+    "localCenter": [
+      658.604,
+      -148.588
+    ],
+    "longitudeLatitude": [
+      -122.39450914887351,
+      37.79330097419219
+    ],
+    "sourceMedianHeightMeters": 172.41,
+    "publishedArchitecturalHeightMeters": 172,
+    "publishedHeightSource": "https://www.skyscrapercenter.com/building/spear-tower/2625",
+    "note": "Different height definitions; agreement is a gross-error check, not proof of roof shape. Fictional penthouse overlay planned for milestone 03."
+  }
+}

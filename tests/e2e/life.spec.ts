@@ -1,0 +1,49 @@
+import {expect,test,type Page} from '@playwright/test';
+const state=(page:Page)=>page.evaluate(()=>window.__flightDiagnostics!.state());
+async function start(page:Page){await page.goto('/?world=bay&diagnostics=1');await page.getByRole('button',{name:'Enter estate'}).click();await expect(page.locator('#telemetry')).toHaveAttribute('data-paused','false');await expect(page.locator('#telemetry')).toHaveAttribute('data-loading','false');}
+async function open(page:Page){await page.keyboard.press('l');await expect(page.locator('#life-panel')).toBeVisible();}
+async function tab(page:Page,name:string){await page.getByRole('tab',{name,exact:true}).click();}
+async function debug(page:Page){await tab(page,'Settings');await page.getByLabel('Enable debug time controls').check();}
+async function jump(page:Page,hours:string){await page.locator('#debug-hours').selectOption(hours);await page.getByLabel('Stop at commitments and new requests').uncheck();await page.getByRole('button',{name:'Advance game time',exact:true}).click();}
+test('clock lifecycle, explicit debug controls, normal-input dining and persisted decisions',async({page})=>{
+ test.setTimeout(60000);const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));await start(page);const before=(await state(page)).life!.clock.seconds;
+ await page.waitForTimeout(250);expect((await state(page)).life!.clock.seconds).toBeGreaterThan(before);await open(page);
+ const live=(await state(page)).life!.clock.seconds;await page.waitForTimeout(250);expect((await state(page)).life!.clock.seconds).toBeGreaterThan(live);await debug(page);await page.locator('#debug-rate').selectOption('0');await page.getByRole('button',{name:'Apply rate',exact:true}).click();const paused=(await state(page)).life!.clock.seconds;
+ await tab(page,'Personal');await page.getByRole('button',{name:'Meal · 30 game minutes',exact:true}).click();await expect(page.getByRole('heading',{name:'Confirm meal'})).toBeVisible();await page.getByRole('button',{name:'Cancel preview',exact:true}).click();expect((await state(page)).life!.clock.seconds).toBe(paused);
+ await tab(page,'Personal');await page.getByRole('button',{name:'Meal · 30 game minutes',exact:true}).click();await page.getByRole('button',{name:'Confirm activity',exact:true}).click();expect((await state(page)).life!.needs.hunger).toBe(15);
+ await tab(page,'Company');await page.getByRole('button',{name:'Commission Capacitor II · $350k / 6 staff hours',exact:true}).click();expect((await state(page)).life!.ledger.budget).toBe(1_650_000);
+ await tab(page,'Agenda');await page.locator('#phone-agenda button[data-action="delegate"]').first().click();await debug(page);await jump(page,'8');expect((await state(page)).life!.upgraded).toBe(true);
+ const result=(await state(page)).life!;await tab(page,'Settings');await page.getByRole('button',{name:'Save progress',exact:true}).click();await page.reload();await expect(page.getByRole('button',{name:'Enter estate'})).toBeEnabled();expect((await state(page)).life!.clock.seconds).toBe(result.clock.seconds);expect((await state(page)).life!.ledger.entries).toHaveLength(1);expect((await state(page)).equipment).toBe('CEO');
+ await page.getByRole('button',{name:'Life, agenda & debug time · L',exact:true}).click();await debug(page);await page.locator('#debug-rate').selectOption('60');await page.getByRole('button',{name:'Apply rate',exact:true}).click();await page.getByRole('button',{name:'Close · return to game',exact:true}).click();await page.getByRole('button',{name:'Enter estate'}).click();await expect(page.locator('#telemetry')).toHaveAttribute('data-paused','false');const accelerated=(await state(page)).life!.clock.seconds;await page.waitForTimeout(500);expect((await state(page)).life!.clock.seconds-accelerated).toBeGreaterThan(20);
+ await page.evaluate(()=>window.dispatchEvent(new Event('blur')));await expect(page.locator('#telemetry')).toHaveAttribute('data-paused','true');const frozen=(await state(page)).life!.clock.seconds;await page.waitForTimeout(250);expect((await state(page)).life!.clock.seconds).toBe(frozen);expect(errors).toEqual([]);
+});
+test('rest requires walking to its marker and sleeping crosses midnight without resetting the world',async({page})=>{
+ test.setTimeout(45000);await start(page);await open(page);await tab(page,'Personal');await page.getByRole('button',{name:'Sleep · 8 game hours',exact:true}).click();await expect(page.locator('.life-notice')).toContainText('rest marker');
+ await debug(page);await page.locator('#debug-rate').selectOption('0');await page.getByRole('button',{name:'Apply rate',exact:true}).click();await page.getByLabel('Stop at commitments and new requests').uncheck();await page.getByRole('button',{name:'Night · 00:00',exact:true}).click();await page.getByRole('button',{name:'Close · return to game',exact:true}).click();await page.waitForFunction(()=>!!document.pointerLockElement);await page.waitForTimeout(100);await expect(page.locator('#telemetry')).toHaveAttribute('data-paused','false');
+ // Default facing east: backward goes west; left goes north. Stay clear of office furniture.
+ await page.keyboard.down('s');await page.waitForTimeout(1550);await page.keyboard.up('s');await page.keyboard.down('a');await page.waitForTimeout(3100);await page.keyboard.up('a');await open(page);
+ const tired=(await state(page)).life!.needs.fatigue;await tab(page,'Personal');await page.getByRole('button',{name:'Sleep · 8 game hours',exact:true}).click();await expect(page.getByRole('heading',{name:'Confirm sleep'})).toBeVisible();await page.getByRole('button',{name:'Confirm activity',exact:true}).click();const result=(await state(page)).life!;expect(result.clock.seconds/3600).toBeGreaterThanOrEqual(32);expect(result.needs.fatigue).toBeCloseTo(Math.max(0,tired-80),4);await page.screenshot({path:'artifacts/life-sleep.png'});
+});
+test('debug week advancement resolves deadlines, preserves finances and produces a week review',async({page})=>{
+ test.setTimeout(45000);await start(page);await open(page);await tab(page,'Company');await page.getByRole('button',{name:'Commission Capacitor II · $350k / 6 staff hours',exact:true}).click();
+ await tab(page,'Agenda');for(let i=0;i<5;i++)await page.locator('#phone-agenda button[data-action="delegate"]').first().click();
+ await debug(page);await jump(page,'168');const s=(await state(page)).life!;expect(s.label).toContain('Week 2');expect(s.agenda.filter(a=>a.status==='completed')).toHaveLength(5);expect(s.ledger.entries.filter(e=>e.reason==='Weekly operating expenses')).toHaveLength(1);expect(s.upgraded).toBe(true);expect(s.incidents.filter(i=>i.status==='dispatched')).toHaveLength(4);
+ await tab(page,'Personal');await page.getByRole('button',{name:'Share project credit',exact:true}).click();const ego=(await state(page)).life!.reputation.ego;await tab(page,'Personal');await page.getByRole('button',{name:'Share project credit',exact:true}).click();expect((await state(page)).life!.reputation.ego).toBe(ego);
+ await page.setViewportSize({width:390,height:844});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:'artifacts/life-week-panel-mobile.png'});
+});
+test('malformed progress is preserved',async({page})=>{
+ await page.addInitScript(()=>localStorage.setItem('bss-life-v1','invalid'));await start(page);await open(page);await tab(page,'Settings');await expect(page.locator('#phone-save-status')).toContainText('preserved');expect(await page.evaluate(()=>localStorage.getItem('bss-life-v1'))).toBe('invalid');
+});
+
+test('denied writes retain a playable unsaved session',async({page})=>{
+ await page.addInitScript(()=>{Storage.prototype.setItem=()=>{throw new DOMException('Unavailable','QuotaExceededError');};});await start(page);await open(page);await tab(page,'Settings');await page.getByRole('button',{name:'Save progress',exact:true}).click();await expect(page.locator('#life-panel')).toContainText('Storage unavailable or full');expect((await state(page)).life).toBeTruthy();
+});
+test('remote acceptance reserves travel and unupgraded weapons activate only on arrival',async({page})=>{
+ test.setTimeout(45000);await start(page);await open(page);await debug(page);await jump(page,'24');await jump(page,'8');await tab(page,'Messages');await page.getByRole('button',{name:'Respond personally',exact:true}).click();await page.waitForFunction(()=>!!document.pointerLockElement);await page.waitForTimeout(100);await expect(page.locator('#telemetry')).toHaveAttribute('data-paused','false');
+ await page.mouse.down();await page.waitForTimeout(100);await page.mouse.up();expect((await state(page)).weapons!.shots).toBe(0);
+ await page.keyboard.down('w');await expect.poll(async()=>(await state(page)).position[0],{timeout:15000,intervals:[50]}).toBeGreaterThan(2996);await page.keyboard.up('w');await page.keyboard.press('v');await expect(page.locator('#telemetry')).toHaveAttribute('data-equipment','HERO');await page.mouse.down();await page.waitForTimeout(400);await page.mouse.up();expect((await state(page)).weapons!.shots).toBe(0);expect((await state(page)).life!.incidents.some(i=>i.status==='traveling')).toBe(true);expect((await state(page)).life!.upgraded).toBe(false);
+ await page.evaluate(()=>{const view=window.__flightDiagnostics!.state().view!;window.dispatchEvent(new MouseEvent('mousemove',{movementX:(view.yaw+Math.PI/2)/.002,movementY:view.pitch/.002}));});
+ await page.keyboard.down('w');await expect.poll(async()=>(await state(page)).life!.incidents.some(i=>i.status==='active'),{timeout:15000}).toBe(true);await page.keyboard.up('w');
+ expect((await state(page)).life!.incidents.find(i=>i.status==='active')!.seconds).toBeLessThan(3);
+ await page.mouse.down();await page.waitForTimeout(400);await page.mouse.up();expect((await state(page)).weapons!.shots).toBeGreaterThan(0);
+});

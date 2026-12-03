@@ -1,0 +1,11 @@
+{
+  "chunks": 484,
+  "buildingParts": 231126,
+  "sharedEdges": 916,
+  "estateFloor": 57.221,
+  "estateTerrainRange": [
+    40.32699966430664,
+    55.1619987487793
+  ],
+  "errors": []
+}

@@ -1,0 +1,6227 @@
+{
+  "recordedUtc": "2026-10-02T02:17:41.448Z",
+  "enabled": false,
+  "base": "http://127.0.0.1:5182",
+  "browser": "154.0.4258.48",
+  "pass": true,
+  "start": {
+    "render": {
+      "drawCalls": 67,
+      "triangles": 227936,
+      "geometries": 144,
+      "textures": 5
+    },
+    "view": {
+      "yaw": -2.3428139474369765,
+      "pitch": 0
+    },
+    "life": {
+      "clock": {
+        "seconds": 43200
+      },
+      "needs": {
+        "fatigue": 29.99999999999993,
+        "hunger": 59.99999999999986
+      },
+      "ledger": {
+        "personal": 20000000,
+        "company": 250000000,
+        "budget": 2000000,
+        "stake": 7900000000,
+        "assets": 100000000,
+        "liabilities": 20000000,
+        "entries": []
+      },
+      "reputation": {
+        "ego": 65,
+        "ceo": 50,
+        "hero": 50,
+        "board": 56,
+        "history": [
+          {
+            "id": "w0-meeting-0",
+            "time": 36000,
+            "audience": "board",
+            "delta": -4,
+            "reason": "Missed Strategy and weekly budget"
+          }
+        ]
+      },
+      "agenda": [
+        {
+          "id": "w0-meeting-0",
+          "title": "Strategy and weekly budget",
+          "start": 32400,
+          "end": 36000,
+          "remote": true,
+          "status": "missed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-1",
+          "title": "Engineering bottleneck",
+          "start": 118800,
+          "end": 122400,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-2",
+          "title": "People and retention",
+          "start": 205200,
+          "end": 208800,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-3",
+          "title": "Public product demonstration",
+          "start": 320400,
+          "end": 324000,
+          "remote": false,
+          "status": "open",
+          "rescheduled": false,
+          "public": true
+        },
+        {
+          "id": "w0-meeting-4",
+          "title": "Board and finance review",
+          "start": 378000,
+          "end": 381600,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        }
+      ],
+      "projects": [],
+      "incidents": [
+        {
+          "id": "w0-incident-0",
+          "start": 61200,
+          "end": 68400,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-1",
+          "start": 140400,
+          "end": 147600,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-3",
+          "start": 316800,
+          "end": 324000,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-5",
+          "start": 475200,
+          "end": 482400,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": false
+        }
+      ],
+      "activity": null,
+      "settled": [
+        "w1-budget",
+        "w0-meeting-0-miss"
+      ],
+      "generatedWeek": 0,
+      "anchor": "company",
+      "upgraded": false,
+      "debugUsed": true,
+      "rate": 0,
+      "label": "Week 1 · Monday 12:00"
+    },
+    "position": [
+      697.6953125,
+      482.58453369140625,
+      -110.55571746826172
+    ],
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "mode": "AIRBORNE",
+    "surface": "0_-1:buildings-5",
+    "agl": 450.5195556640625,
+    "landing": null,
+    "recoveries": 0,
+    "weapons": {
+      "targets": [],
+      "remaining": 0,
+      "lockId": null,
+      "lockProgress": 0,
+      "hits": 0,
+      "shots": 0,
+      "guidedShots": 0,
+      "projectiles": 0,
+      "message": ""
+    },
+    "incidentCenter": [
+      3480,
+      238.151,
+      24150
+    ],
+    "equipment": "HERO",
+    "progress": 0,
+    "completedCycles": 0,
+    "streaming": {
+      "resident": 22,
+      "pending": 0,
+      "decoded": 0,
+      "loads": 22,
+      "evictions": 0,
+      "rebases": 0,
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "holding": false,
+      "status": "",
+      "errors": [],
+      "peakResidents": 22,
+      "maxCommitMs": 55,
+      "holdFrames": 0,
+      "distantStatus": "disabled"
+    },
+    "destinations": [
+      {
+        "id": "foundry",
+        "name": "Foundry Tower",
+        "position": [
+          670.784579432574,
+          170.638,
+          -136.7291010339595
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006530:0",
+        "id": "north-beach",
+        "name": "North Beach survey roof",
+        "position": [
+          -623.884,
+          38.107,
+          -978.938
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006568:0",
+        "id": "chinatown",
+        "name": "Chinatown survey roof",
+        "position": [
+          -498.355,
+          55.625,
+          -209.981
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+        "id": "soma",
+        "name": "SoMa survey roof",
+        "position": [
+          -308.502,
+          11.41,
+          1530.842
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+        "id": "mission",
+        "name": "Mission survey roof",
+        "position": [
+          -1371.774,
+          28.218,
+          3636.204
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+        "id": "west-oakland",
+        "name": "West Oakland survey roof",
+        "position": [
+          9397.479,
+          12.558,
+          -1494.797
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+        "id": "downtown-oakland",
+        "name": "Downtown Oakland survey roof",
+        "position": [
+          11554.807,
+          86.035,
+          -1458.21
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+        "id": "jack-london-square",
+        "name": "Jack London Square survey roof",
+        "position": [
+          10815.531,
+          13.361,
+          -443.981
+        ]
+      },
+      {
+        "id": "estate",
+        "name": "Hillside estate",
+        "position": [
+          3030,
+          58.150999999999996,
+          24500
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+        "id": "south-san-francisco",
+        "name": "South San Francisco survey roof",
+        "position": [
+          -482.701,
+          13.366,
+          15298.118
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+        "id": "burlingame",
+        "name": "Burlingame survey roof",
+        "position": [
+          5063.134,
+          14.389,
+          23119.572
+        ]
+      }
+    ],
+    "journey": {
+      "phase": "PREPARE",
+      "seconds": 0,
+      "distance": 0,
+      "completed": 0,
+      "message": "Home → company → home · suit up and launch from the estate"
+    },
+    "company": {
+      "office": [
+        645.7069158949217,
+        170.638,
+        -161.1444812581605
+      ],
+      "meal": [
+        643.9629601646217,
+        170.638,
+        -159.35321957689962
+      ],
+      "terrace": [
+        670.784579432574,
+        170.638,
+        -136.7291010339595
+      ],
+      "station": [
+        658.604,
+        170.638,
+        -148.588
+      ],
+      "floorY": 169.708
+    },
+    "facility": {
+      "meal": [
+        643.9629601646217,
+        170.638,
+        -159.35321957689962
+      ],
+      "office": [
+        645.7069158949217,
+        170.638,
+        -161.1444812581605
+      ],
+      "station": [
+        658.604,
+        170.638,
+        -148.588
+      ],
+      "terrace": [
+        670.784579432574,
+        170.638,
+        -136.7291010339595
+      ],
+      "yaw": -0.7720176206420798,
+      "floorY": 169.708
+    }
+  },
+  "legs": [
+    {
+      "before": {
+        "render": {
+          "drawCalls": 67,
+          "triangles": 227936,
+          "geometries": 144,
+          "textures": 5
+        },
+        "view": {
+          "yaw": -1.5708139474369764,
+          "pitch": 0
+        },
+        "life": {
+          "clock": {
+            "seconds": 43200
+          },
+          "needs": {
+            "fatigue": 29.99999999999993,
+            "hunger": 59.99999999999986
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 250000000,
+            "budget": 2000000,
+            "stake": 7900000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": []
+          },
+          "reputation": {
+            "ego": 65,
+            "ceo": 50,
+            "hero": 50,
+            "board": 56,
+            "history": [
+              {
+                "id": "w0-meeting-0",
+                "time": 36000,
+                "audience": "board",
+                "delta": -4,
+                "reason": "Missed Strategy and weekly budget"
+              }
+            ]
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "missed",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "w0-meeting-0-miss"
+          ],
+          "generatedWeek": 0,
+          "anchor": "company",
+          "upgraded": false,
+          "debugUsed": true,
+          "rate": 0,
+          "label": "Week 1 · Monday 12:00"
+        },
+        "position": [
+          697.6953125,
+          482.58453369140625,
+          -110.55571746826172
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "AIRBORNE",
+        "surface": "0_-1:buildings-5",
+        "agl": 450.5195556640625,
+        "landing": null,
+        "recoveries": 0,
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 22,
+          "evictions": 0,
+          "rebases": 0,
+          "origin": [
+            0,
+            0,
+            0
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 22,
+          "maxCommitMs": 55,
+          "holdFrames": 0,
+          "distantStatus": "disabled"
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "PREPARE",
+          "seconds": 0,
+          "distance": 0,
+          "completed": 0,
+          "message": "Home → company → home · suit up and launch from the estate"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      },
+      "profile": {
+        "label": "LOD off / leg 1",
+        "loading": {
+          "worldLoadAndGeometryMs": 501.5,
+          "physicsMs": 93.6000000089407,
+          "readyMs": 947.5
+        },
+        "wallSeconds": 58.967,
+        "frameIntervals": {
+          "count": 8467,
+          "medianMs": 6.900000000008731,
+          "p95Ms": 7,
+          "p99Ms": 7.100000000005821,
+          "maxMs": 27.80000000000291,
+          "over33ms": 0,
+          "over50ms": 0
+        },
+        "appCpu": {
+          "count": 8467,
+          "medianMs": 1.300000011920929,
+          "p95Ms": 1.9000000059604645,
+          "p99Ms": 2.2999999970197678,
+          "maxMs": 29.5,
+          "over33ms": 0,
+          "over50ms": 0
+        },
+        "capped": false,
+        "distanceMeters": 10287.337464791875,
+        "droppedSimulationSeconds": 0,
+        "recoveries": 0,
+        "resources": {
+          "maxDrawCalls": 130,
+          "maxTriangles": 585674,
+          "maxGeometries": 347,
+          "maxTextures": 5,
+          "colliders": 283,
+          "residentRegions": 22
+        },
+        "heap": {
+          "firstBytes": 109763241,
+          "lastBytes": 115133868,
+          "peakBytes": 127315728,
+          "timeline": [
+            {
+              "seconds": 0,
+              "bytes": 109763241
+            },
+            {
+              "seconds": 0.4185,
+              "bytes": 110788315
+            },
+            {
+              "seconds": 0.835,
+              "bytes": 111068534
+            },
+            {
+              "seconds": 1.2517999999970197,
+              "bytes": 112709743
+            },
+            {
+              "seconds": 1.6681000000089408,
+              "bytes": 112773795
+            },
+            {
+              "seconds": 2.0847999999970197,
+              "bytes": 112734444
+            },
+            {
+              "seconds": 2.5015,
+              "bytes": 112731568
+            },
+            {
+              "seconds": 2.91870000000298,
+              "bytes": 108515260
+            },
+            {
+              "seconds": 3.3349000000059603,
+              "bytes": 108518800
+            },
+            {
+              "seconds": 3.7514000000059604,
+              "bytes": 108290413
+            },
+            {
+              "seconds": 4.168400000005961,
+              "bytes": 109233340
+            },
+            {
+              "seconds": 4.58479999999702,
+              "bytes": 109027844
+            },
+            {
+              "seconds": 5.0015,
+              "bytes": 112461802
+            },
+            {
+              "seconds": 5.41820000000298,
+              "bytes": 105035927
+            },
+            {
+              "seconds": 5.835,
+              "bytes": 107139569
+            },
+            {
+              "seconds": 6.251200000002981,
+              "bytes": 107315985
+            },
+            {
+              "seconds": 6.66810000000894,
+              "bytes": 103843610
+            },
+            {
+              "seconds": 7.085100000008941,
+              "bytes": 80513375
+            },
+            {
+              "seconds": 7.501600000008941,
+              "bytes": 80216687
+            },
+            {
+              "seconds": 7.91820000000298,
+              "bytes": 79889279
+            },
+            {
+              "seconds": 8.335,
+              "bytes": 79424991
+            },
+            {
+              "seconds": 8.75160000000894,
+              "bytes": 83914707
+            },
+            {
+              "seconds": 9.16820000000298,
+              "bytes": 83603950
+            },
+            {
+              "seconds": 9.58490000000596,
+              "bytes": 84259234
+            },
+            {
+              "seconds": 10.00160000000894,
+              "bytes": 83762642
+            },
+            {
+              "seconds": 10.418100000008941,
+              "bytes": 82064094
+            },
+            {
+              "seconds": 10.83460000000894,
+              "bytes": 65337551
+            },
+            {
+              "seconds": 11.25170000000298,
+              "bytes": 67061538
+            },
+            {
+              "seconds": 11.667900000005961,
+              "bytes": 66504582
+            },
+            {
+              "seconds": 12.08729999999702,
+              "bytes": 65163447
+            },
+            {
+              "seconds": 12.50129999999702,
+              "bytes": 71200135
+            },
+            {
+              "seconds": 12.918,
+              "bytes": 50331231
+            },
+            {
+              "seconds": 13.33460000000894,
+              "bytes": 49784627
+            },
+            {
+              "seconds": 13.751,
+              "bytes": 49514179
+            },
+            {
+              "seconds": 14.167900000005961,
+              "bytes": 49249611
+            },
+            {
+              "seconds": 14.58470000000298,
+              "bytes": 49795006
+            },
+            {
+              "seconds": 15.00129999999702,
+              "bytes": 49395190
+            },
+            {
+              "seconds": 15.41829999999702,
+              "bytes": 50456822
+            },
+            {
+              "seconds": 15.83490000000596,
+              "bytes": 49204695
+            },
+            {
+              "seconds": 16.2515,
+              "bytes": 36028690
+            },
+            {
+              "seconds": 16.66820000000298,
+              "bytes": 35869474
+            },
+            {
+              "seconds": 17.08540000000596,
+              "bytes": 35638118
+            },
+            {
+              "seconds": 17.501600000008942,
+              "bytes": 35520807
+            },
+            {
+              "seconds": 17.91829999999702,
+              "bytes": 35158967
+            },
+            {
+              "seconds": 18.33510000000894,
+              "bytes": 34763047
+            },
+            {
+              "seconds": 18.75190000000596,
+              "bytes": 34469383
+            },
+            {
+              "seconds": 19.16840000000596,
+              "bytes": 34410851
+            },
+            {
+              "seconds": 19.58520000000298,
+              "bytes": 36316182
+            },
+            {
+              "seconds": 20.002,
+              "bytes": 36426442
+            },
+            {
+              "seconds": 20.41820000000298,
+              "bytes": 36013794
+            },
+            {
+              "seconds": 20.835,
+              "bytes": 37271385
+            },
+            {
+              "seconds": 21.25190000000596,
+              "bytes": 39403328
+            },
+            {
+              "seconds": 21.66879999999702,
+              "bytes": 32649540
+            },
+            {
+              "seconds": 22.08510000000894,
+              "bytes": 39127488
+            },
+            {
+              "seconds": 22.50140000000596,
+              "bytes": 32277158
+            },
+            {
+              "seconds": 22.91810000000894,
+              "bytes": 38725722
+            },
+            {
+              "seconds": 23.335,
+              "bytes": 31641583
+            },
+            {
+              "seconds": 23.75170000000298,
+              "bytes": 37996619
+            },
+            {
+              "seconds": 24.168700000002982,
+              "bytes": 31229111
+            },
+            {
+              "seconds": 24.58570000000298,
+              "bytes": 39544658
+            },
+            {
+              "seconds": 25.0015,
+              "bytes": 33954898
+            },
+            {
+              "seconds": 25.41790000000596,
+              "bytes": 40418878
+            },
+            {
+              "seconds": 25.8345,
+              "bytes": 35907547
+            },
+            {
+              "seconds": 26.2515,
+              "bytes": 42460371
+            },
+            {
+              "seconds": 26.668,
+              "bytes": 35154678
+            },
+            {
+              "seconds": 27.08460000000894,
+              "bytes": 41868746
+            },
+            {
+              "seconds": 27.50129999999702,
+              "bytes": 35419078
+            },
+            {
+              "seconds": 27.91790000000596,
+              "bytes": 40549613
+            },
+            {
+              "seconds": 28.33540000000596,
+              "bytes": 47252297
+            },
+            {
+              "seconds": 28.75140000000596,
+              "bytes": 39646431
+            },
+            {
+              "seconds": 29.16820000000298,
+              "bytes": 46260539
+            },
+            {
+              "seconds": 29.58460000000894,
+              "bytes": 38261951
+            },
+            {
+              "seconds": 30.00140000000596,
+              "bytes": 51047532
+            },
+            {
+              "seconds": 30.41820000000298,
+              "bytes": 44829448
+            },
+            {
+              "seconds": 30.835,
+              "bytes": 41882824
+            },
+            {
+              "seconds": 31.2515,
+              "bytes": 46873244
+            },
+            {
+              "seconds": 31.66829999999702,
+              "bytes": 42152594
+            },
+            {
+              "seconds": 32.08479999999702,
+              "bytes": 49216090
+            },
+            {
+              "seconds": 32.501299999997016,
+              "bytes": 43262810
+            },
+            {
+              "seconds": 32.91810000000894,
+              "bytes": 47089609
+            },
+            {
+              "seconds": 33.335,
+              "bytes": 54087109
+            },
+            {
+              "seconds": 33.751299999997016,
+              "bytes": 46863635
+            },
+            {
+              "seconds": 34.16810000000894,
+              "bytes": 53815887
+            },
+            {
+              "seconds": 34.58470000000298,
+              "bytes": 44012055
+            },
+            {
+              "seconds": 35.00840000000596,
+              "bytes": 58398570
+            },
+            {
+              "seconds": 35.42490000000596,
+              "bytes": 52377874
+            },
+            {
+              "seconds": 35.84179999999702,
+              "bytes": 59332626
+            },
+            {
+              "seconds": 36.2795,
+              "bytes": 55879399
+            },
+            {
+              "seconds": 36.70290000000596,
+              "bytes": 59789400
+            },
+            {
+              "seconds": 37.11970000000298,
+              "bytes": 67244808
+            },
+            {
+              "seconds": 37.53620000000298,
+              "bytes": 59381070
+            },
+            {
+              "seconds": 37.95290000000596,
+              "bytes": 66689958
+            },
+            {
+              "seconds": 38.3695,
+              "bytes": 58959371
+            },
+            {
+              "seconds": 38.78660000000894,
+              "bytes": 66216551
+            },
+            {
+              "seconds": 39.20279999999702,
+              "bytes": 59946339
+            },
+            {
+              "seconds": 39.619600000008944,
+              "bytes": 62151355
+            },
+            {
+              "seconds": 40.04179999999702,
+              "bytes": 74549976
+            },
+            {
+              "seconds": 40.4605,
+              "bytes": 73304524
+            },
+            {
+              "seconds": 40.87679999999702,
+              "bytes": 67595324
+            },
+            {
+              "seconds": 41.30729999999702,
+              "bytes": 74802534
+            },
+            {
+              "seconds": 41.72420000000298,
+              "bytes": 82089394
+            },
+            {
+              "seconds": 42.17510000000894,
+              "bytes": 92054232
+            },
+            {
+              "seconds": 42.59170000000298,
+              "bytes": 82753984
+            },
+            {
+              "seconds": 43.00879999999702,
+              "bytes": 90323908
+            },
+            {
+              "seconds": 43.42540000000596,
+              "bytes": 81653207
+            },
+            {
+              "seconds": 43.841900000005964,
+              "bytes": 89097771
+            },
+            {
+              "seconds": 44.25840000000596,
+              "bytes": 83060183
+            },
+            {
+              "seconds": 44.67529999999702,
+              "bytes": 83036423
+            },
+            {
+              "seconds": 45.09170000000298,
+              "bytes": 90353835
+            },
+            {
+              "seconds": 45.5155,
+              "bytes": 93715176
+            },
+            {
+              "seconds": 45.93220000000298,
+              "bytes": 88050564
+            },
+            {
+              "seconds": 46.35560000000894,
+              "bytes": 90177139
+            },
+            {
+              "seconds": 46.77210000000894,
+              "bytes": 97721539
+            },
+            {
+              "seconds": 47.23060000000894,
+              "bytes": 110040910
+            },
+            {
+              "seconds": 47.64740000000596,
+              "bytes": 117704314
+            },
+            {
+              "seconds": 48.06440000000596,
+              "bytes": 107136029
+            },
+            {
+              "seconds": 48.48120000000298,
+              "bytes": 114698405
+            },
+            {
+              "seconds": 48.89729999999702,
+              "bytes": 105026991
+            },
+            {
+              "seconds": 49.31420000000298,
+              "bytes": 112525403
+            },
+            {
+              "seconds": 49.7305,
+              "bytes": 106431951
+            },
+            {
+              "seconds": 50.1475,
+              "bytes": 104482735
+            },
+            {
+              "seconds": 50.57090000000596,
+              "bytes": 107115712
+            },
+            {
+              "seconds": 50.98779999999702,
+              "bytes": 114595516
+            },
+            {
+              "seconds": 51.41240000000596,
+              "bytes": 113681266
+            },
+            {
+              "seconds": 51.821,
+              "bytes": 109895851
+            },
+            {
+              "seconds": 52.25190000000596,
+              "bytes": 125019568
+            },
+            {
+              "seconds": 52.66790000000596,
+              "bytes": 119735228
+            },
+            {
+              "seconds": 53.08470000000298,
+              "bytes": 127315728
+            },
+            {
+              "seconds": 53.50140000000596,
+              "bytes": 121969832
+            },
+            {
+              "seconds": 53.9185,
+              "bytes": 119159097
+            },
+            {
+              "seconds": 54.33460000000894,
+              "bytes": 126392049
+            },
+            {
+              "seconds": 54.751299999997016,
+              "bytes": 119143144
+            },
+            {
+              "seconds": 55.168600000008944,
+              "bytes": 112929805
+            },
+            {
+              "seconds": 55.584400000005964,
+              "bytes": 119977349
+            },
+            {
+              "seconds": 56.00140000000596,
+              "bytes": 117362936
+            },
+            {
+              "seconds": 56.41840000000596,
+              "bytes": 124371764
+            },
+            {
+              "seconds": 56.83490000000596,
+              "bytes": 117883928
+            },
+            {
+              "seconds": 57.25140000000596,
+              "bytes": 124580264
+            },
+            {
+              "seconds": 57.66840000000596,
+              "bytes": 117817473
+            },
+            {
+              "seconds": 58.08510000000894,
+              "bytes": 115200032
+            },
+            {
+              "seconds": 58.5015,
+              "bytes": 121815216
+            },
+            {
+              "seconds": 58.91890000000596,
+              "bytes": 114363196
+            },
+            {
+              "seconds": 58.966900000005964,
+              "bytes": 115133868
+            }
+          ]
+        },
+        "environment": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0",
+          "hardwareConcurrency": 24,
+          "viewport": [
+            1440,
+            900
+          ],
+          "drawingBuffer": [
+            1440,
+            900
+          ],
+          "pixelRatio": 1,
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 (0x00002704) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "finalState": {
+          "render": {
+            "drawCalls": 102,
+            "triangles": 412925,
+            "geometries": 328,
+            "textures": 5
+          },
+          "view": {
+            "yaw": -1.5708139474369764,
+            "pitch": 0
+          },
+          "life": {
+            "clock": {
+              "seconds": 43200
+            },
+            "needs": {
+              "fatigue": 29.99999999999993,
+              "hunger": 59.99999999999986
+            },
+            "ledger": {
+              "personal": 20000000,
+              "company": 250000000,
+              "budget": 2000000,
+              "stake": 7900000000,
+              "assets": 100000000,
+              "liabilities": 20000000,
+              "entries": []
+            },
+            "reputation": {
+              "ego": 65,
+              "ceo": 50,
+              "hero": 50,
+              "board": 56,
+              "history": [
+                {
+                  "id": "w0-meeting-0",
+                  "time": 36000,
+                  "audience": "board",
+                  "delta": -4,
+                  "reason": "Missed Strategy and weekly budget"
+                }
+              ]
+            },
+            "agenda": [
+              {
+                "id": "w0-meeting-0",
+                "title": "Strategy and weekly budget",
+                "start": 32400,
+                "end": 36000,
+                "remote": true,
+                "status": "missed",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-1",
+                "title": "Engineering bottleneck",
+                "start": 118800,
+                "end": 122400,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-2",
+                "title": "People and retention",
+                "start": 205200,
+                "end": 208800,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-3",
+                "title": "Public product demonstration",
+                "start": 320400,
+                "end": 324000,
+                "remote": false,
+                "status": "open",
+                "rescheduled": false,
+                "public": true
+              },
+              {
+                "id": "w0-meeting-4",
+                "title": "Board and finance review",
+                "start": 378000,
+                "end": 381600,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              }
+            ],
+            "projects": [],
+            "incidents": [
+              {
+                "id": "w0-incident-0",
+                "start": 61200,
+                "end": 68400,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-1",
+                "start": 140400,
+                "end": 147600,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-3",
+                "start": 316800,
+                "end": 324000,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-5",
+                "start": 475200,
+                "end": 482400,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": false
+              }
+            ],
+            "activity": null,
+            "settled": [
+              "w1-budget",
+              "w0-meeting-0-miss"
+            ],
+            "generatedWeek": 0,
+            "anchor": "company",
+            "upgraded": false,
+            "debugUsed": true,
+            "rate": 0,
+            "label": "Week 1 · Monday 12:00"
+          },
+          "position": [
+            10985.032775878906,
+            482.58453369140625,
+            -110.3853530883789
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "mode": "AIRBORNE",
+          "surface": "10_-1:terrain",
+          "agl": 484.6845336914063,
+          "landing": null,
+          "recoveries": 0,
+          "weapons": {
+            "targets": [],
+            "remaining": 0,
+            "lockId": null,
+            "lockProgress": 0,
+            "hits": 0,
+            "shots": 0,
+            "guidedShots": 0,
+            "projectiles": 0,
+            "message": ""
+          },
+          "incidentCenter": [
+            3480,
+            238.151,
+            24150
+          ],
+          "equipment": "HERO",
+          "progress": 0,
+          "completedCycles": 0,
+          "streaming": {
+            "resident": 22,
+            "pending": 0,
+            "decoded": 0,
+            "loads": 72,
+            "evictions": 50,
+            "rebases": 5,
+            "origin": [
+              10000,
+              0,
+              0
+            ],
+            "holding": false,
+            "status": "",
+            "errors": [],
+            "peakResidents": 24,
+            "maxCommitMs": 55,
+            "holdFrames": 0,
+            "distantStatus": "disabled"
+          },
+          "destinations": [
+            {
+              "id": "foundry",
+              "name": "Foundry Tower",
+              "position": [
+                670.784579432574,
+                170.638,
+                -136.7291010339595
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "sf:201006.0006530:0",
+              "id": "north-beach",
+              "name": "North Beach survey roof",
+              "position": [
+                -623.884,
+                38.107,
+                -978.938
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "sf:201006.0006568:0",
+              "id": "chinatown",
+              "name": "Chinatown survey roof",
+              "position": [
+                -498.355,
+                55.625,
+                -209.981
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+              "id": "soma",
+              "name": "SoMa survey roof",
+              "position": [
+                -308.502,
+                11.41,
+                1530.842
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+              "id": "mission",
+              "name": "Mission survey roof",
+              "position": [
+                -1371.774,
+                28.218,
+                3636.204
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+              "id": "west-oakland",
+              "name": "West Oakland survey roof",
+              "position": [
+                9397.479,
+                12.558,
+                -1494.797
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+              "id": "downtown-oakland",
+              "name": "Downtown Oakland survey roof",
+              "position": [
+                11554.807,
+                86.035,
+                -1458.21
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+              "id": "jack-london-square",
+              "name": "Jack London Square survey roof",
+              "position": [
+                10815.531,
+                13.361,
+                -443.981
+              ]
+            },
+            {
+              "id": "estate",
+              "name": "Hillside estate",
+              "position": [
+                3030,
+                58.150999999999996,
+                24500
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+              "id": "south-san-francisco",
+              "name": "South San Francisco survey roof",
+              "position": [
+                -482.701,
+                13.366,
+                15298.118
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+              "id": "burlingame",
+              "name": "Burlingame survey roof",
+              "position": [
+                5063.134,
+                14.389,
+                23119.572
+              ]
+            }
+          ],
+          "journey": {
+            "phase": "PREPARE",
+            "seconds": 0,
+            "distance": 0,
+            "completed": 0,
+            "message": "Home → company → home · suit up and launch from the estate"
+          },
+          "company": {
+            "office": [
+              645.7069158949217,
+              170.638,
+              -161.1444812581605
+            ],
+            "meal": [
+              643.9629601646217,
+              170.638,
+              -159.35321957689962
+            ],
+            "terrace": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ],
+            "station": [
+              658.604,
+              170.638,
+              -148.588
+            ],
+            "floorY": 169.708
+          },
+          "facility": {
+            "meal": [
+              643.9629601646217,
+              170.638,
+              -159.35321957689962
+            ],
+            "office": [
+              645.7069158949217,
+              170.638,
+              -161.1444812581605
+            ],
+            "station": [
+              658.604,
+              170.638,
+              -148.588
+            ],
+            "terrace": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ],
+            "yaw": -0.7720176206420798,
+            "floorY": 169.708
+          }
+        },
+        "notes": "Frame intervals include scheduling and GPU backpressure. CPU is JS simulation/HUD/render submission, not GPU duration. JS heap excludes full WASM/GPU/browser memory. Regional residency and shifts are reported in finalState.streaming when enabled."
+      }
+    },
+    {
+      "before": {
+        "render": {
+          "drawCalls": 102,
+          "triangles": 412925,
+          "geometries": 328,
+          "textures": 5
+        },
+        "view": {
+          "yaw": -4.710813947436977,
+          "pitch": 0
+        },
+        "life": {
+          "clock": {
+            "seconds": 43200
+          },
+          "needs": {
+            "fatigue": 29.99999999999993,
+            "hunger": 59.99999999999986
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 250000000,
+            "budget": 2000000,
+            "stake": 7900000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": []
+          },
+          "reputation": {
+            "ego": 65,
+            "ceo": 50,
+            "hero": 50,
+            "board": 56,
+            "history": [
+              {
+                "id": "w0-meeting-0",
+                "time": 36000,
+                "audience": "board",
+                "delta": -4,
+                "reason": "Missed Strategy and weekly budget"
+              }
+            ]
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "missed",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "w0-meeting-0-miss"
+          ],
+          "generatedWeek": 0,
+          "anchor": "company",
+          "upgraded": false,
+          "debugUsed": true,
+          "rate": 0,
+          "label": "Week 1 · Monday 12:00"
+        },
+        "position": [
+          10985.032775878906,
+          482.58453369140625,
+          -110.3853530883789
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "AIRBORNE",
+        "surface": "10_-1:terrain",
+        "agl": 484.6845336914063,
+        "landing": null,
+        "recoveries": 0,
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 72,
+          "evictions": 50,
+          "rebases": 5,
+          "origin": [
+            10000,
+            0,
+            0
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 24,
+          "maxCommitMs": 55,
+          "holdFrames": 0,
+          "distantStatus": "disabled"
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "PREPARE",
+          "seconds": 0,
+          "distance": 0,
+          "completed": 0,
+          "message": "Home → company → home · suit up and launch from the estate"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      },
+      "profile": {
+        "label": "LOD off / leg 2",
+        "loading": {
+          "worldLoadAndGeometryMs": 501.5,
+          "physicsMs": 93.6000000089407,
+          "readyMs": 947.5
+        },
+        "wallSeconds": 58.37,
+        "frameIntervals": {
+          "count": 8367,
+          "medianMs": 6.900000000008731,
+          "p95Ms": 7,
+          "p99Ms": 7.100000000005821,
+          "maxMs": 76.39999999999418,
+          "over33ms": 5,
+          "over50ms": 2
+        },
+        "appCpu": {
+          "count": 8367,
+          "medianMs": 1.4000000059604645,
+          "p95Ms": 2.1000000089406967,
+          "p99Ms": 2.8999999910593033,
+          "maxMs": 74.59999999403954,
+          "over33ms": 4,
+          "over50ms": 2
+        },
+        "capped": false,
+        "distanceMeters": 10170.672221416327,
+        "droppedSimulationSeconds": 0.0014666666726178418,
+        "recoveries": 0,
+        "resources": {
+          "maxDrawCalls": 191,
+          "maxTriangles": 767662,
+          "maxGeometries": 347,
+          "maxTextures": 6,
+          "colliders": 220,
+          "residentRegions": 23
+        },
+        "heap": {
+          "firstBytes": 117061978,
+          "lastBytes": 104308225,
+          "peakBytes": 130445365,
+          "timeline": [
+            {
+              "seconds": 0,
+              "bytes": 117061978
+            },
+            {
+              "seconds": 0.4190999999940395,
+              "bytes": 111867856
+            },
+            {
+              "seconds": 0.8358999999910594,
+              "bytes": 119913715
+            },
+            {
+              "seconds": 1.2525,
+              "bytes": 114094673
+            },
+            {
+              "seconds": 1.6695999999940396,
+              "bytes": 121953565
+            },
+            {
+              "seconds": 2.086,
+              "bytes": 116436789
+            },
+            {
+              "seconds": 2.5023999999910593,
+              "bytes": 124201289
+            },
+            {
+              "seconds": 2.919,
+              "bytes": 118588482
+            },
+            {
+              "seconds": 3.3355999999940393,
+              "bytes": 112608438
+            },
+            {
+              "seconds": 3.7522999999970197,
+              "bytes": 120243866
+            },
+            {
+              "seconds": 4.16909999999404,
+              "bytes": 115843935
+            },
+            {
+              "seconds": 4.5853999999910595,
+              "bytes": 123608855
+            },
+            {
+              "seconds": 5.00220000000298,
+              "bytes": 118121072
+            },
+            {
+              "seconds": 5.42170000000298,
+              "bytes": 112320613
+            },
+            {
+              "seconds": 5.8355,
+              "bytes": 119948477
+            },
+            {
+              "seconds": 6.25229999999702,
+              "bytes": 114103426
+            },
+            {
+              "seconds": 6.669,
+              "bytes": 121610194
+            },
+            {
+              "seconds": 7.0855,
+              "bytes": 115801498
+            },
+            {
+              "seconds": 7.50259999999404,
+              "bytes": 123545801
+            },
+            {
+              "seconds": 7.918799999997019,
+              "bytes": 120748363
+            },
+            {
+              "seconds": 8.3355,
+              "bytes": 109880737
+            },
+            {
+              "seconds": 8.75229999999702,
+              "bytes": 120218332
+            },
+            {
+              "seconds": 9.16859999999404,
+              "bytes": 114599060
+            },
+            {
+              "seconds": 9.58570000000298,
+              "bytes": 126166778
+            },
+            {
+              "seconds": 10.00270000000298,
+              "bytes": 120852320
+            },
+            {
+              "seconds": 10.4195,
+              "bytes": 100748461
+            },
+            {
+              "seconds": 10.83579999999702,
+              "bytes": 108117381
+            },
+            {
+              "seconds": 11.252200000002981,
+              "bytes": 102001217
+            },
+            {
+              "seconds": 11.66920000000298,
+              "bytes": 109218709
+            },
+            {
+              "seconds": 12.08570000000298,
+              "bytes": 105597917
+            },
+            {
+              "seconds": 12.50229999999702,
+              "bytes": 112610505
+            },
+            {
+              "seconds": 12.919,
+              "bytes": 108463284
+            },
+            {
+              "seconds": 13.33559999999404,
+              "bytes": 102406932
+            },
+            {
+              "seconds": 13.752,
+              "bytes": 111758736
+            },
+            {
+              "seconds": 14.169,
+              "bytes": 108784347
+            },
+            {
+              "seconds": 14.5855,
+              "bytes": 87251948
+            },
+            {
+              "seconds": 15.001899999991059,
+              "bytes": 94452756
+            },
+            {
+              "seconds": 15.419099999994039,
+              "bytes": 88351512
+            },
+            {
+              "seconds": 15.83870000000298,
+              "bytes": 85955535
+            },
+            {
+              "seconds": 16.25220000000298,
+              "bytes": 92909031
+            },
+            {
+              "seconds": 16.66929999999702,
+              "bytes": 80004393
+            },
+            {
+              "seconds": 17.08570000000298,
+              "bytes": 86905121
+            },
+            {
+              "seconds": 17.50209999999404,
+              "bytes": 80260597
+            },
+            {
+              "seconds": 17.91859999999404,
+              "bytes": 80696699
+            },
+            {
+              "seconds": 18.335399999991058,
+              "bytes": 87453823
+            },
+            {
+              "seconds": 18.752,
+              "bytes": 74036029
+            },
+            {
+              "seconds": 19.168700000002982,
+              "bytes": 82268924
+            },
+            {
+              "seconds": 19.585399999991058,
+              "bytes": 76149826
+            },
+            {
+              "seconds": 20.00279999999702,
+              "bytes": 76631869
+            },
+            {
+              "seconds": 20.41929999999702,
+              "bytes": 83363093
+            },
+            {
+              "seconds": 20.8355,
+              "bytes": 59564573
+            },
+            {
+              "seconds": 21.25189999999106,
+              "bytes": 66137597
+            },
+            {
+              "seconds": 21.668700000002982,
+              "bytes": 59266185
+            },
+            {
+              "seconds": 22.085399999991058,
+              "bytes": 61147797
+            },
+            {
+              "seconds": 22.502,
+              "bytes": 67626621
+            },
+            {
+              "seconds": 22.918700000002982,
+              "bytes": 60544261
+            },
+            {
+              "seconds": 23.33520000000298,
+              "bytes": 67997180
+            },
+            {
+              "seconds": 23.75209999999404,
+              "bytes": 61115076
+            },
+            {
+              "seconds": 24.16829999999702,
+              "bytes": 53453982
+            },
+            {
+              "seconds": 24.585,
+              "bytes": 59682706
+            },
+            {
+              "seconds": 25.00189999999106,
+              "bytes": 53741448
+            },
+            {
+              "seconds": 25.41889999999106,
+              "bytes": 60048476
+            },
+            {
+              "seconds": 25.835399999991058,
+              "bytes": 50448781
+            },
+            {
+              "seconds": 26.25179999999702,
+              "bytes": 56730081
+            },
+            {
+              "seconds": 26.6685,
+              "bytes": 41999933
+            },
+            {
+              "seconds": 27.08520000000298,
+              "bytes": 48129657
+            },
+            {
+              "seconds": 27.50159999999404,
+              "bytes": 54202421
+            },
+            {
+              "seconds": 27.91879999999702,
+              "bytes": 46167373
+            },
+            {
+              "seconds": 28.33529999999702,
+              "bytes": 53280952
+            },
+            {
+              "seconds": 28.75159999999404,
+              "bytes": 46001376
+            },
+            {
+              "seconds": 29.1685,
+              "bytes": 52225496
+            },
+            {
+              "seconds": 29.585399999991058,
+              "bytes": 45207629
+            },
+            {
+              "seconds": 30.00189999999106,
+              "bytes": 47932892
+            },
+            {
+              "seconds": 30.41879999999702,
+              "bytes": 40792928
+            },
+            {
+              "seconds": 30.83489999999106,
+              "bytes": 47052440
+            },
+            {
+              "seconds": 31.252,
+              "bytes": 39140485
+            },
+            {
+              "seconds": 31.66839999999106,
+              "bytes": 45242529
+            },
+            {
+              "seconds": 32.08509999999404,
+              "bytes": 34008033
+            },
+            {
+              "seconds": 32.502,
+              "bytes": 40519917
+            },
+            {
+              "seconds": 32.91870000000298,
+              "bytes": 47652421
+            },
+            {
+              "seconds": 33.33539999999106,
+              "bytes": 41160338
+            },
+            {
+              "seconds": 33.75209999999404,
+              "bytes": 35096278
+            },
+            {
+              "seconds": 34.168599999994036,
+              "bytes": 42152274
+            },
+            {
+              "seconds": 34.58539999999106,
+              "bytes": 37139298
+            },
+            {
+              "seconds": 35.00189999999106,
+              "bytes": 35136038
+            },
+            {
+              "seconds": 35.418599999994036,
+              "bytes": 44134816
+            },
+            {
+              "seconds": 35.83529999999702,
+              "bytes": 38106136
+            },
+            {
+              "seconds": 36.25189999999106,
+              "bytes": 45232964
+            },
+            {
+              "seconds": 36.669,
+              "bytes": 35333657
+            },
+            {
+              "seconds": 37.08529999999702,
+              "bytes": 42381357
+            },
+            {
+              "seconds": 37.50229999999702,
+              "bytes": 35868297
+            },
+            {
+              "seconds": 37.9185,
+              "bytes": 42901377
+            },
+            {
+              "seconds": 38.33529999999702,
+              "bytes": 33191957
+            },
+            {
+              "seconds": 38.75209999999404,
+              "bytes": 43353218
+            },
+            {
+              "seconds": 39.1685,
+              "bytes": 37376530
+            },
+            {
+              "seconds": 39.58529999999702,
+              "bytes": 44978856
+            },
+            {
+              "seconds": 40.00220000000298,
+              "bytes": 34538417
+            },
+            {
+              "seconds": 40.41870000000298,
+              "bytes": 42869770
+            },
+            {
+              "seconds": 40.8355,
+              "bytes": 37028714
+            },
+            {
+              "seconds": 41.25179999999702,
+              "bytes": 44345874
+            },
+            {
+              "seconds": 41.6685,
+              "bytes": 37502968
+            },
+            {
+              "seconds": 42.08539999999106,
+              "bytes": 44792232
+            },
+            {
+              "seconds": 42.502399999991056,
+              "bytes": 52045188
+            },
+            {
+              "seconds": 42.918599999994036,
+              "bytes": 59343240
+            },
+            {
+              "seconds": 43.33559999999404,
+              "bytes": 35949493
+            },
+            {
+              "seconds": 43.766,
+              "bytes": 53490230
+            },
+            {
+              "seconds": 44.18259999999404,
+              "bytes": 60980422
+            },
+            {
+              "seconds": 44.59929999999702,
+              "bytes": 68480818
+            },
+            {
+              "seconds": 45.016,
+              "bytes": 46733751
+            },
+            {
+              "seconds": 45.43979999999702,
+              "bytes": 59558470
+            },
+            {
+              "seconds": 45.8575,
+              "bytes": 67898752
+            },
+            {
+              "seconds": 46.2735,
+              "bytes": 49052724
+            },
+            {
+              "seconds": 46.69,
+              "bytes": 51479227
+            },
+            {
+              "seconds": 47.10709999999404,
+              "bytes": 59265323
+            },
+            {
+              "seconds": 47.52309999999404,
+              "bytes": 67052863
+            },
+            {
+              "seconds": 47.93970000000298,
+              "bytes": 47057837
+            },
+            {
+              "seconds": 48.3565,
+              "bytes": 47842629
+            },
+            {
+              "seconds": 48.8565,
+              "bytes": 81933372
+            },
+            {
+              "seconds": 49.27379999999702,
+              "bytes": 90033712
+            },
+            {
+              "seconds": 49.69220000000298,
+              "bytes": 67490189
+            },
+            {
+              "seconds": 50.136,
+              "bytes": 84755488
+            },
+            {
+              "seconds": 50.57220000000298,
+              "bytes": 103653358
+            },
+            {
+              "seconds": 50.98889999999106,
+              "bytes": 86077134
+            },
+            {
+              "seconds": 51.40579999999702,
+              "bytes": 88736720
+            },
+            {
+              "seconds": 51.82270000000298,
+              "bytes": 97060964
+            },
+            {
+              "seconds": 52.23929999999702,
+              "bytes": 105309536
+            },
+            {
+              "seconds": 52.65520000000298,
+              "bytes": 83345637
+            },
+            {
+              "seconds": 53.072399999991056,
+              "bytes": 81527901
+            },
+            {
+              "seconds": 53.4895,
+              "bytes": 89350870
+            },
+            {
+              "seconds": 53.91759999999404,
+              "bytes": 103219237
+            },
+            {
+              "seconds": 54.43309999999404,
+              "bytes": 106930049
+            },
+            {
+              "seconds": 54.85,
+              "bytes": 109932501
+            },
+            {
+              "seconds": 55.266,
+              "bytes": 116749937
+            },
+            {
+              "seconds": 55.68359999999404,
+              "bytes": 123617821
+            },
+            {
+              "seconds": 56.09979999999702,
+              "bytes": 130445365
+            },
+            {
+              "seconds": 56.51609999999404,
+              "bytes": 102425865
+            },
+            {
+              "seconds": 56.933,
+              "bytes": 108908457
+            },
+            {
+              "seconds": 57.34929999999702,
+              "bytes": 115355101
+            },
+            {
+              "seconds": 57.76579999999702,
+              "bytes": 121817561
+            },
+            {
+              "seconds": 58.18239999999106,
+              "bytes": 128240065
+            },
+            {
+              "seconds": 58.37,
+              "bytes": 104308225
+            }
+          ]
+        },
+        "environment": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0",
+          "hardwareConcurrency": 24,
+          "viewport": [
+            1440,
+            900
+          ],
+          "drawingBuffer": [
+            1440,
+            900
+          ],
+          "pixelRatio": 1,
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 (0x00002704) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "finalState": {
+          "render": {
+            "drawCalls": 107,
+            "triangles": 700127,
+            "geometries": 260,
+            "textures": 6
+          },
+          "view": {
+            "yaw": -4.710813947436977,
+            "pitch": 0
+          },
+          "life": {
+            "clock": {
+              "seconds": 43200
+            },
+            "needs": {
+              "fatigue": 29.99999999999993,
+              "hunger": 59.99999999999986
+            },
+            "ledger": {
+              "personal": 20000000,
+              "company": 250000000,
+              "budget": 2000000,
+              "stake": 7900000000,
+              "assets": 100000000,
+              "liabilities": 20000000,
+              "entries": []
+            },
+            "reputation": {
+              "ego": 65,
+              "ceo": 50,
+              "hero": 50,
+              "board": 56,
+              "history": [
+                {
+                  "id": "w0-meeting-0",
+                  "time": 36000,
+                  "audience": "board",
+                  "delta": -4,
+                  "reason": "Missed Strategy and weekly budget"
+                }
+              ]
+            },
+            "agenda": [
+              {
+                "id": "w0-meeting-0",
+                "title": "Strategy and weekly budget",
+                "start": 32400,
+                "end": 36000,
+                "remote": true,
+                "status": "missed",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-1",
+                "title": "Engineering bottleneck",
+                "start": 118800,
+                "end": 122400,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-2",
+                "title": "People and retention",
+                "start": 205200,
+                "end": 208800,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-3",
+                "title": "Public product demonstration",
+                "start": 320400,
+                "end": 324000,
+                "remote": false,
+                "status": "open",
+                "rescheduled": false,
+                "public": true
+              },
+              {
+                "id": "w0-meeting-4",
+                "title": "Board and finance review",
+                "start": 378000,
+                "end": 381600,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              }
+            ],
+            "projects": [],
+            "incidents": [
+              {
+                "id": "w0-incident-0",
+                "start": 61200,
+                "end": 68400,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-1",
+                "start": 140400,
+                "end": 147600,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-3",
+                "start": 316800,
+                "end": 324000,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-5",
+                "start": 475200,
+                "end": 482400,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": false
+              }
+            ],
+            "activity": null,
+            "settled": [
+              "w1-budget",
+              "w0-meeting-0-miss"
+            ],
+            "generatedWeek": 0,
+            "anchor": "company",
+            "upgraded": false,
+            "debugUsed": true,
+            "rate": 0,
+            "label": "Week 1 · Monday 12:00"
+          },
+          "position": [
+            814.3731689453125,
+            482.58453369140625,
+            -94.36676025390625
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "mode": "AIRBORNE",
+          "surface": "0_-1:terrain",
+          "agl": 478.5618835449219,
+          "landing": null,
+          "recoveries": 0,
+          "weapons": {
+            "targets": [],
+            "remaining": 0,
+            "lockId": null,
+            "lockProgress": 0,
+            "hits": 0,
+            "shots": 0,
+            "guidedShots": 0,
+            "projectiles": 0,
+            "message": ""
+          },
+          "incidentCenter": [
+            3480,
+            238.151,
+            24150
+          ],
+          "equipment": "HERO",
+          "progress": 0,
+          "completedCycles": 0,
+          "streaming": {
+            "resident": 23,
+            "pending": 0,
+            "decoded": 0,
+            "loads": 120,
+            "evictions": 97,
+            "rebases": 9,
+            "origin": [
+              2000,
+              0,
+              0
+            ],
+            "holding": false,
+            "status": "",
+            "errors": [],
+            "peakResidents": 24,
+            "maxCommitMs": 59.900000005960464,
+            "holdFrames": 0,
+            "distantStatus": "disabled"
+          },
+          "destinations": [
+            {
+              "id": "foundry",
+              "name": "Foundry Tower",
+              "position": [
+                670.784579432574,
+                170.638,
+                -136.7291010339595
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "sf:201006.0006530:0",
+              "id": "north-beach",
+              "name": "North Beach survey roof",
+              "position": [
+                -623.884,
+                38.107,
+                -978.938
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "sf:201006.0006568:0",
+              "id": "chinatown",
+              "name": "Chinatown survey roof",
+              "position": [
+                -498.355,
+                55.625,
+                -209.981
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+              "id": "soma",
+              "name": "SoMa survey roof",
+              "position": [
+                -308.502,
+                11.41,
+                1530.842
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+              "id": "mission",
+              "name": "Mission survey roof",
+              "position": [
+                -1371.774,
+                28.218,
+                3636.204
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+              "id": "west-oakland",
+              "name": "West Oakland survey roof",
+              "position": [
+                9397.479,
+                12.558,
+                -1494.797
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+              "id": "downtown-oakland",
+              "name": "Downtown Oakland survey roof",
+              "position": [
+                11554.807,
+                86.035,
+                -1458.21
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+              "id": "jack-london-square",
+              "name": "Jack London Square survey roof",
+              "position": [
+                10815.531,
+                13.361,
+                -443.981
+              ]
+            },
+            {
+              "id": "estate",
+              "name": "Hillside estate",
+              "position": [
+                3030,
+                58.150999999999996,
+                24500
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+              "id": "south-san-francisco",
+              "name": "South San Francisco survey roof",
+              "position": [
+                -482.701,
+                13.366,
+                15298.118
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+              "id": "burlingame",
+              "name": "Burlingame survey roof",
+              "position": [
+                5063.134,
+                14.389,
+                23119.572
+              ]
+            }
+          ],
+          "journey": {
+            "phase": "PREPARE",
+            "seconds": 0,
+            "distance": 0,
+            "completed": 0,
+            "message": "Home → company → home · suit up and launch from the estate"
+          },
+          "company": {
+            "office": [
+              645.7069158949217,
+              170.638,
+              -161.1444812581605
+            ],
+            "meal": [
+              643.9629601646217,
+              170.638,
+              -159.35321957689962
+            ],
+            "terrace": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ],
+            "station": [
+              658.604,
+              170.638,
+              -148.588
+            ],
+            "floorY": 169.708
+          },
+          "facility": {
+            "meal": [
+              643.9629601646217,
+              170.638,
+              -159.35321957689962
+            ],
+            "office": [
+              645.7069158949217,
+              170.638,
+              -161.1444812581605
+            ],
+            "station": [
+              658.604,
+              170.638,
+              -148.588
+            ],
+            "terrace": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ],
+            "yaw": -0.7720176206420798,
+            "floorY": 169.708
+          }
+        },
+        "notes": "Frame intervals include scheduling and GPU backpressure. CPU is JS simulation/HUD/render submission, not GPU duration. JS heap excludes full WASM/GPU/browser memory. Regional residency and shifts are reported in finalState.streaming when enabled."
+      }
+    },
+    {
+      "before": {
+        "render": {
+          "drawCalls": 107,
+          "triangles": 700127,
+          "geometries": 260,
+          "textures": 6
+        },
+        "view": {
+          "yaw": -1.5708139474369767,
+          "pitch": 0
+        },
+        "life": {
+          "clock": {
+            "seconds": 43200
+          },
+          "needs": {
+            "fatigue": 29.99999999999993,
+            "hunger": 59.99999999999986
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 250000000,
+            "budget": 2000000,
+            "stake": 7900000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": []
+          },
+          "reputation": {
+            "ego": 65,
+            "ceo": 50,
+            "hero": 50,
+            "board": 56,
+            "history": [
+              {
+                "id": "w0-meeting-0",
+                "time": 36000,
+                "audience": "board",
+                "delta": -4,
+                "reason": "Missed Strategy and weekly budget"
+              }
+            ]
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "missed",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "w0-meeting-0-miss"
+          ],
+          "generatedWeek": 0,
+          "anchor": "company",
+          "upgraded": false,
+          "debugUsed": true,
+          "rate": 0,
+          "label": "Week 1 · Monday 12:00"
+        },
+        "position": [
+          814.3731689453125,
+          482.58453369140625,
+          -94.36676025390625
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "AIRBORNE",
+        "surface": "0_-1:terrain",
+        "agl": 478.5618835449219,
+        "landing": null,
+        "recoveries": 0,
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 23,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 120,
+          "evictions": 97,
+          "rebases": 9,
+          "origin": [
+            2000,
+            0,
+            0
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 24,
+          "maxCommitMs": 59.900000005960464,
+          "holdFrames": 0,
+          "distantStatus": "disabled"
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "PREPARE",
+          "seconds": 0,
+          "distance": 0,
+          "completed": 0,
+          "message": "Home → company → home · suit up and launch from the estate"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      },
+      "profile": {
+        "label": "LOD off / leg 3",
+        "loading": {
+          "worldLoadAndGeometryMs": 501.5,
+          "physicsMs": 93.6000000089407,
+          "readyMs": 947.5
+        },
+        "wallSeconds": 58.35790000000596,
+        "frameIntervals": {
+          "count": 8378,
+          "medianMs": 6.900000000023283,
+          "p95Ms": 7,
+          "p99Ms": 7.100000000005821,
+          "maxMs": 27.79999999998836,
+          "over33ms": 0,
+          "over50ms": 0
+        },
+        "appCpu": {
+          "count": 8378,
+          "medianMs": 1.2999999970197678,
+          "p95Ms": 1.7000000029802322,
+          "p99Ms": 2.0999999940395355,
+          "maxMs": 28,
+          "over33ms": 0,
+          "over50ms": 0
+        },
+        "capped": false,
+        "distanceMeters": 10170.675294365872,
+        "droppedSimulationSeconds": 0,
+        "recoveries": 0,
+        "resources": {
+          "maxDrawCalls": 129,
+          "maxTriangles": 581306,
+          "maxGeometries": 355,
+          "maxTextures": 6,
+          "colliders": 283,
+          "residentRegions": 22
+        },
+        "heap": {
+          "firstBytes": 106241409,
+          "lastBytes": 116128397,
+          "peakBytes": 140341814,
+          "timeline": [
+            {
+              "seconds": 0,
+              "bytes": 106241409
+            },
+            {
+              "seconds": 0.421,
+              "bytes": 105658297
+            },
+            {
+              "seconds": 0.838,
+              "bytes": 112505233
+            },
+            {
+              "seconds": 1.2544000000059605,
+              "bytes": 119286529
+            },
+            {
+              "seconds": 1.6712000000029803,
+              "bytes": 126052717
+            },
+            {
+              "seconds": 2.0876000000089405,
+              "bytes": 105977209
+            },
+            {
+              "seconds": 2.5042000000029803,
+              "bytes": 105935689
+            },
+            {
+              "seconds": 2.921100000008941,
+              "bytes": 112446749
+            },
+            {
+              "seconds": 3.33770000000298,
+              "bytes": 118862625
+            },
+            {
+              "seconds": 3.7542000000029803,
+              "bytes": 125216545
+            },
+            {
+              "seconds": 4.1705,
+              "bytes": 104770529
+            },
+            {
+              "seconds": 4.58720000000298,
+              "bytes": 107231780
+            },
+            {
+              "seconds": 5.004,
+              "bytes": 113635468
+            },
+            {
+              "seconds": 5.420600000008941,
+              "bytes": 120534778
+            },
+            {
+              "seconds": 5.83720000000298,
+              "bytes": 126926190
+            },
+            {
+              "seconds": 6.25440000000596,
+              "bytes": 106663606
+            },
+            {
+              "seconds": 6.670600000008941,
+              "bytes": 107397490
+            },
+            {
+              "seconds": 7.0875,
+              "bytes": 113649606
+            },
+            {
+              "seconds": 7.504300000011921,
+              "bytes": 119839690
+            },
+            {
+              "seconds": 7.920800000011921,
+              "bytes": 125999450
+            },
+            {
+              "seconds": 8.3375,
+              "bytes": 79620925
+            },
+            {
+              "seconds": 8.754300000011922,
+              "bytes": 86774832
+            },
+            {
+              "seconds": 9.17070000000298,
+              "bytes": 92926476
+            },
+            {
+              "seconds": 9.58760000000894,
+              "bytes": 98951040
+            },
+            {
+              "seconds": 10.004,
+              "bytes": 105450758
+            },
+            {
+              "seconds": 10.4205,
+              "bytes": 81923875
+            },
+            {
+              "seconds": 10.83720000000298,
+              "bytes": 53524170
+            },
+            {
+              "seconds": 11.253800000011921,
+              "bytes": 59564690
+            },
+            {
+              "seconds": 11.67070000000298,
+              "bytes": 65588674
+            },
+            {
+              "seconds": 12.08720000000298,
+              "bytes": 71614322
+            },
+            {
+              "seconds": 12.503900000005961,
+              "bytes": 50123470
+            },
+            {
+              "seconds": 12.92070000000298,
+              "bytes": 56134958
+            },
+            {
+              "seconds": 13.33740000000596,
+              "bytes": 62116402
+            },
+            {
+              "seconds": 13.753900000005961,
+              "bytes": 69006676
+            },
+            {
+              "seconds": 14.170900000005961,
+              "bytes": 47828855
+            },
+            {
+              "seconds": 14.5875,
+              "bytes": 53754695
+            },
+            {
+              "seconds": 15.004100000008942,
+              "bytes": 55021028
+            },
+            {
+              "seconds": 15.42070000000298,
+              "bytes": 61494270
+            },
+            {
+              "seconds": 15.83720000000298,
+              "bytes": 68053468
+            },
+            {
+              "seconds": 16.25380000001192,
+              "bytes": 46291955
+            },
+            {
+              "seconds": 16.670400000005962,
+              "bytes": 52387179
+            },
+            {
+              "seconds": 17.08770000000298,
+              "bytes": 58470323
+            },
+            {
+              "seconds": 17.50390000000596,
+              "bytes": 64535623
+            },
+            {
+              "seconds": 17.92060000000894,
+              "bytes": 36250813
+            },
+            {
+              "seconds": 18.337300000011922,
+              "bytes": 42319225
+            },
+            {
+              "seconds": 18.75380000001192,
+              "bytes": 48337701
+            },
+            {
+              "seconds": 19.17080000001192,
+              "bytes": 56654576
+            },
+            {
+              "seconds": 19.5875,
+              "bytes": 35982521
+            },
+            {
+              "seconds": 20.00410000000894,
+              "bytes": 42220700
+            },
+            {
+              "seconds": 20.42080000001192,
+              "bytes": 48458044
+            },
+            {
+              "seconds": 20.84080000001192,
+              "bytes": 56143450
+            },
+            {
+              "seconds": 21.25410000000894,
+              "bytes": 62511342
+            },
+            {
+              "seconds": 21.67080000001192,
+              "bytes": 40981394
+            },
+            {
+              "seconds": 22.08710000000894,
+              "bytes": 47298438
+            },
+            {
+              "seconds": 22.504400000005962,
+              "bytes": 53596606
+            },
+            {
+              "seconds": 22.92030000001192,
+              "bytes": 59900202
+            },
+            {
+              "seconds": 23.33720000000298,
+              "bytes": 35553065
+            },
+            {
+              "seconds": 23.754,
+              "bytes": 41758461
+            },
+            {
+              "seconds": 24.17070000000298,
+              "bytes": 50959144
+            },
+            {
+              "seconds": 24.58720000000298,
+              "bytes": 57349112
+            },
+            {
+              "seconds": 25.004,
+              "bytes": 36464575
+            },
+            {
+              "seconds": 25.4205,
+              "bytes": 44935808
+            },
+            {
+              "seconds": 25.83720000000298,
+              "bytes": 52125918
+            },
+            {
+              "seconds": 26.25410000000894,
+              "bytes": 59496224
+            },
+            {
+              "seconds": 26.67060000000894,
+              "bytes": 38105265
+            },
+            {
+              "seconds": 27.08740000000596,
+              "bytes": 44683557
+            },
+            {
+              "seconds": 27.50390000000596,
+              "bytes": 51231797
+            },
+            {
+              "seconds": 27.92080000001192,
+              "bytes": 57755561
+            },
+            {
+              "seconds": 28.33790000000596,
+              "bytes": 34014409
+            },
+            {
+              "seconds": 28.75410000000894,
+              "bytes": 40557753
+            },
+            {
+              "seconds": 29.17080000001192,
+              "bytes": 52992474
+            },
+            {
+              "seconds": 29.58740000000596,
+              "bytes": 59795722
+            },
+            {
+              "seconds": 30.00410000000894,
+              "bytes": 40089894
+            },
+            {
+              "seconds": 30.42090000000596,
+              "bytes": 46448472
+            },
+            {
+              "seconds": 30.83740000000596,
+              "bytes": 54622070
+            },
+            {
+              "seconds": 31.25430000001192,
+              "bytes": 63611128
+            },
+            {
+              "seconds": 31.67070000000298,
+              "bytes": 44188928
+            },
+            {
+              "seconds": 32.08770000000298,
+              "bytes": 47880631
+            },
+            {
+              "seconds": 32.50410000000894,
+              "bytes": 54839623
+            },
+            {
+              "seconds": 32.92040000000596,
+              "bytes": 61725607
+            },
+            {
+              "seconds": 33.337800000011924,
+              "bytes": 68582871
+            },
+            {
+              "seconds": 33.75420000000298,
+              "bytes": 43569285
+            },
+            {
+              "seconds": 34.17070000000298,
+              "bytes": 50352121
+            },
+            {
+              "seconds": 34.59390000000596,
+              "bytes": 64742156
+            },
+            {
+              "seconds": 35.01090000000596,
+              "bytes": 71685012
+            },
+            {
+              "seconds": 35.44140000000596,
+              "bytes": 55863814
+            },
+            {
+              "seconds": 35.85790000000596,
+              "bytes": 62840718
+            },
+            {
+              "seconds": 36.28160000000894,
+              "bytes": 77069640
+            },
+            {
+              "seconds": 36.69840000000596,
+              "bytes": 87001992
+            },
+            {
+              "seconds": 37.11480000001192,
+              "bytes": 64035973
+            },
+            {
+              "seconds": 37.53160000000894,
+              "bytes": 71282093
+            },
+            {
+              "seconds": 37.948,
+              "bytes": 78431733
+            },
+            {
+              "seconds": 38.36490000000596,
+              "bytes": 85559889
+            },
+            {
+              "seconds": 38.78160000000894,
+              "bytes": 58349057
+            },
+            {
+              "seconds": 39.19880000001192,
+              "bytes": 65370473
+            },
+            {
+              "seconds": 39.622200000002984,
+              "bytes": 82994838
+            },
+            {
+              "seconds": 40.03860000000894,
+              "bytes": 90223774
+            },
+            {
+              "seconds": 40.4555,
+              "bytes": 70896806
+            },
+            {
+              "seconds": 40.88590000000596,
+              "bytes": 76588420
+            },
+            {
+              "seconds": 41.32360000000894,
+              "bytes": 93463128
+            },
+            {
+              "seconds": 41.75470000000298,
+              "bytes": 108138194
+            },
+            {
+              "seconds": 42.171,
+              "bytes": 89281518
+            },
+            {
+              "seconds": 42.5875,
+              "bytes": 89139166
+            },
+            {
+              "seconds": 43.00410000000894,
+              "bytes": 96276246
+            },
+            {
+              "seconds": 43.42060000000894,
+              "bytes": 103544282
+            },
+            {
+              "seconds": 43.83720000000298,
+              "bytes": 81748557
+            },
+            {
+              "seconds": 44.25410000000894,
+              "bytes": 80755221
+            },
+            {
+              "seconds": 44.67780000001192,
+              "bytes": 97347770
+            },
+            {
+              "seconds": 45.09410000000894,
+              "bytes": 104780334
+            },
+            {
+              "seconds": 45.51060000000894,
+              "bytes": 112003658
+            },
+            {
+              "seconds": 45.93440000000596,
+              "bytes": 98766536
+            },
+            {
+              "seconds": 46.37210000000894,
+              "bytes": 101948762
+            },
+            {
+              "seconds": 46.80960000000894,
+              "bytes": 119519248
+            },
+            {
+              "seconds": 47.22620000000298,
+              "bytes": 127070720
+            },
+            {
+              "seconds": 47.642800000011924,
+              "bytes": 108159348
+            },
+            {
+              "seconds": 48.0595,
+              "bytes": 107658551
+            },
+            {
+              "seconds": 48.47610000000894,
+              "bytes": 115067383
+            },
+            {
+              "seconds": 48.892800000011924,
+              "bytes": 122444835
+            },
+            {
+              "seconds": 49.30940000000596,
+              "bytes": 101517425
+            },
+            {
+              "seconds": 49.74320000000298,
+              "bytes": 105556769
+            },
+            {
+              "seconds": 50.15670000000298,
+              "bytes": 113119397
+            },
+            {
+              "seconds": 50.57360000000894,
+              "bytes": 120475217
+            },
+            {
+              "seconds": 50.98990000000596,
+              "bytes": 132411186
+            },
+            {
+              "seconds": 51.42080000001192,
+              "bytes": 120491894
+            },
+            {
+              "seconds": 51.84410000000894,
+              "bytes": 117705062
+            },
+            {
+              "seconds": 52.26090000000596,
+              "bytes": 125303758
+            },
+            {
+              "seconds": 52.67730000001192,
+              "bytes": 132800194
+            },
+            {
+              "seconds": 53.09420000000298,
+              "bytes": 140341814
+            },
+            {
+              "seconds": 53.511,
+              "bytes": 120773719
+            },
+            {
+              "seconds": 53.9275,
+              "bytes": 117270728
+            },
+            {
+              "seconds": 54.344,
+              "bytes": 124345476
+            },
+            {
+              "seconds": 54.761,
+              "bytes": 131354568
+            },
+            {
+              "seconds": 55.1775,
+              "bytes": 138348380
+            },
+            {
+              "seconds": 55.59410000000894,
+              "bytes": 117892717
+            },
+            {
+              "seconds": 56.011,
+              "bytes": 115048041
+            },
+            {
+              "seconds": 56.4275,
+              "bytes": 121914837
+            },
+            {
+              "seconds": 56.84390000000596,
+              "bytes": 128407905
+            },
+            {
+              "seconds": 57.26060000000894,
+              "bytes": 134928753
+            },
+            {
+              "seconds": 57.6775,
+              "bytes": 113958965
+            },
+            {
+              "seconds": 58.09420000000298,
+              "bytes": 112006769
+            },
+            {
+              "seconds": 58.35790000000596,
+              "bytes": 116128397
+            }
+          ]
+        },
+        "environment": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0",
+          "hardwareConcurrency": 24,
+          "viewport": [
+            1440,
+            900
+          ],
+          "drawingBuffer": [
+            1440,
+            900
+          ],
+          "pixelRatio": 1,
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 (0x00002704) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "finalState": {
+          "render": {
+            "drawCalls": 102,
+            "triangles": 412925,
+            "geometries": 333,
+            "textures": 6
+          },
+          "view": {
+            "yaw": -1.5708139474369767,
+            "pitch": 0
+          },
+          "life": {
+            "clock": {
+              "seconds": 43200
+            },
+            "needs": {
+              "fatigue": 29.99999999999993,
+              "hunger": 59.99999999999986
+            },
+            "ledger": {
+              "personal": 20000000,
+              "company": 250000000,
+              "budget": 2000000,
+              "stake": 7900000000,
+              "assets": 100000000,
+              "liabilities": 20000000,
+              "entries": []
+            },
+            "reputation": {
+              "ego": 65,
+              "ceo": 50,
+              "hero": 50,
+              "board": 56,
+              "history": [
+                {
+                  "id": "w0-meeting-0",
+                  "time": 36000,
+                  "audience": "board",
+                  "delta": -4,
+                  "reason": "Missed Strategy and weekly budget"
+                }
+              ]
+            },
+            "agenda": [
+              {
+                "id": "w0-meeting-0",
+                "title": "Strategy and weekly budget",
+                "start": 32400,
+                "end": 36000,
+                "remote": true,
+                "status": "missed",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-1",
+                "title": "Engineering bottleneck",
+                "start": 118800,
+                "end": 122400,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-2",
+                "title": "People and retention",
+                "start": 205200,
+                "end": 208800,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-3",
+                "title": "Public product demonstration",
+                "start": 320400,
+                "end": 324000,
+                "remote": false,
+                "status": "open",
+                "rescheduled": false,
+                "public": true
+              },
+              {
+                "id": "w0-meeting-4",
+                "title": "Board and finance review",
+                "start": 378000,
+                "end": 381600,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              }
+            ],
+            "projects": [],
+            "incidents": [
+              {
+                "id": "w0-incident-0",
+                "start": 61200,
+                "end": 68400,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-1",
+                "start": 140400,
+                "end": 147600,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-3",
+                "start": 316800,
+                "end": 324000,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-5",
+                "start": 475200,
+                "end": 482400,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": false
+              }
+            ],
+            "activity": null,
+            "settled": [
+              "w1-budget",
+              "w0-meeting-0-miss"
+            ],
+            "generatedWeek": 0,
+            "anchor": "company",
+            "upgraded": false,
+            "debugUsed": true,
+            "rate": 0,
+            "label": "Week 1 · Monday 12:00"
+          },
+          "position": [
+            10985.048461914062,
+            482.58453369140625,
+            -94.19831848144531
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "mode": "AIRBORNE",
+          "surface": "10_-1:terrain",
+          "agl": 484.6845336914063,
+          "landing": null,
+          "recoveries": 0,
+          "weapons": {
+            "targets": [],
+            "remaining": 0,
+            "lockId": null,
+            "lockProgress": 0,
+            "hits": 0,
+            "shots": 0,
+            "guidedShots": 0,
+            "projectiles": 0,
+            "message": ""
+          },
+          "incidentCenter": [
+            3480,
+            238.151,
+            24150
+          ],
+          "equipment": "HERO",
+          "progress": 0,
+          "completedCycles": 0,
+          "streaming": {
+            "resident": 22,
+            "pending": 0,
+            "decoded": 0,
+            "loads": 167,
+            "evictions": 145,
+            "rebases": 13,
+            "origin": [
+              10000,
+              0,
+              0
+            ],
+            "holding": false,
+            "status": "",
+            "errors": [],
+            "peakResidents": 24,
+            "maxCommitMs": 59.900000005960464,
+            "holdFrames": 0,
+            "distantStatus": "disabled"
+          },
+          "destinations": [
+            {
+              "id": "foundry",
+              "name": "Foundry Tower",
+              "position": [
+                670.784579432574,
+                170.638,
+                -136.7291010339595
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "sf:201006.0006530:0",
+              "id": "north-beach",
+              "name": "North Beach survey roof",
+              "position": [
+                -623.884,
+                38.107,
+                -978.938
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "sf:201006.0006568:0",
+              "id": "chinatown",
+              "name": "Chinatown survey roof",
+              "position": [
+                -498.355,
+                55.625,
+                -209.981
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+              "id": "soma",
+              "name": "SoMa survey roof",
+              "position": [
+                -308.502,
+                11.41,
+                1530.842
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+              "id": "mission",
+              "name": "Mission survey roof",
+              "position": [
+                -1371.774,
+                28.218,
+                3636.204
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+              "id": "west-oakland",
+              "name": "West Oakland survey roof",
+              "position": [
+                9397.479,
+                12.558,
+                -1494.797
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+              "id": "downtown-oakland",
+              "name": "Downtown Oakland survey roof",
+              "position": [
+                11554.807,
+                86.035,
+                -1458.21
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+              "id": "jack-london-square",
+              "name": "Jack London Square survey roof",
+              "position": [
+                10815.531,
+                13.361,
+                -443.981
+              ]
+            },
+            {
+              "id": "estate",
+              "name": "Hillside estate",
+              "position": [
+                3030,
+                58.150999999999996,
+                24500
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+              "id": "south-san-francisco",
+              "name": "South San Francisco survey roof",
+              "position": [
+                -482.701,
+                13.366,
+                15298.118
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+              "id": "burlingame",
+              "name": "Burlingame survey roof",
+              "position": [
+                5063.134,
+                14.389,
+                23119.572
+              ]
+            }
+          ],
+          "journey": {
+            "phase": "PREPARE",
+            "seconds": 0,
+            "distance": 0,
+            "completed": 0,
+            "message": "Home → company → home · suit up and launch from the estate"
+          },
+          "company": {
+            "office": [
+              645.7069158949217,
+              170.638,
+              -161.1444812581605
+            ],
+            "meal": [
+              643.9629601646217,
+              170.638,
+              -159.35321957689962
+            ],
+            "terrace": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ],
+            "station": [
+              658.604,
+              170.638,
+              -148.588
+            ],
+            "floorY": 169.708
+          },
+          "facility": {
+            "meal": [
+              643.9629601646217,
+              170.638,
+              -159.35321957689962
+            ],
+            "office": [
+              645.7069158949217,
+              170.638,
+              -161.1444812581605
+            ],
+            "station": [
+              658.604,
+              170.638,
+              -148.588
+            ],
+            "terrace": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ],
+            "yaw": -0.7720176206420798,
+            "floorY": 169.708
+          }
+        },
+        "notes": "Frame intervals include scheduling and GPU backpressure. CPU is JS simulation/HUD/render submission, not GPU duration. JS heap excludes full WASM/GPU/browser memory. Regional residency and shifts are reported in finalState.streaming when enabled."
+      }
+    },
+    {
+      "before": {
+        "render": {
+          "drawCalls": 102,
+          "triangles": 412925,
+          "geometries": 333,
+          "textures": 6
+        },
+        "view": {
+          "yaw": -4.710813947436977,
+          "pitch": 0
+        },
+        "life": {
+          "clock": {
+            "seconds": 43200
+          },
+          "needs": {
+            "fatigue": 29.99999999999993,
+            "hunger": 59.99999999999986
+          },
+          "ledger": {
+            "personal": 20000000,
+            "company": 250000000,
+            "budget": 2000000,
+            "stake": 7900000000,
+            "assets": 100000000,
+            "liabilities": 20000000,
+            "entries": []
+          },
+          "reputation": {
+            "ego": 65,
+            "ceo": 50,
+            "hero": 50,
+            "board": 56,
+            "history": [
+              {
+                "id": "w0-meeting-0",
+                "time": 36000,
+                "audience": "board",
+                "delta": -4,
+                "reason": "Missed Strategy and weekly budget"
+              }
+            ]
+          },
+          "agenda": [
+            {
+              "id": "w0-meeting-0",
+              "title": "Strategy and weekly budget",
+              "start": 32400,
+              "end": 36000,
+              "remote": true,
+              "status": "missed",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-1",
+              "title": "Engineering bottleneck",
+              "start": 118800,
+              "end": 122400,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-2",
+              "title": "People and retention",
+              "start": 205200,
+              "end": 208800,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            },
+            {
+              "id": "w0-meeting-3",
+              "title": "Public product demonstration",
+              "start": 320400,
+              "end": 324000,
+              "remote": false,
+              "status": "open",
+              "rescheduled": false,
+              "public": true
+            },
+            {
+              "id": "w0-meeting-4",
+              "title": "Board and finance review",
+              "start": 378000,
+              "end": 381600,
+              "remote": true,
+              "status": "open",
+              "rescheduled": false,
+              "public": false
+            }
+          ],
+          "projects": [],
+          "incidents": [
+            {
+              "id": "w0-incident-0",
+              "start": 61200,
+              "end": 68400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-1",
+              "start": 140400,
+              "end": 147600,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-3",
+              "start": 316800,
+              "end": 324000,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": true
+            },
+            {
+              "id": "w0-incident-5",
+              "start": 475200,
+              "end": 482400,
+              "status": "upcoming",
+              "seconds": 0,
+              "witnessed": false
+            }
+          ],
+          "activity": null,
+          "settled": [
+            "w1-budget",
+            "w0-meeting-0-miss"
+          ],
+          "generatedWeek": 0,
+          "anchor": "company",
+          "upgraded": false,
+          "debugUsed": true,
+          "rate": 0,
+          "label": "Week 1 · Monday 12:00"
+        },
+        "position": [
+          10985.048461914062,
+          482.58453369140625,
+          -94.19831848144531
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "AIRBORNE",
+        "surface": "10_-1:terrain",
+        "agl": 484.6845336914063,
+        "landing": null,
+        "recoveries": 0,
+        "weapons": {
+          "targets": [],
+          "remaining": 0,
+          "lockId": null,
+          "lockProgress": 0,
+          "hits": 0,
+          "shots": 0,
+          "guidedShots": 0,
+          "projectiles": 0,
+          "message": ""
+        },
+        "incidentCenter": [
+          3480,
+          238.151,
+          24150
+        ],
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "streaming": {
+          "resident": 22,
+          "pending": 0,
+          "decoded": 0,
+          "loads": 167,
+          "evictions": 145,
+          "rebases": 13,
+          "origin": [
+            10000,
+            0,
+            0
+          ],
+          "holding": false,
+          "status": "",
+          "errors": [],
+          "peakResidents": 24,
+          "maxCommitMs": 59.900000005960464,
+          "holdFrames": 0,
+          "distantStatus": "disabled"
+        },
+        "destinations": [
+          {
+            "id": "foundry",
+            "name": "Foundry Tower",
+            "position": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006530:0",
+            "id": "north-beach",
+            "name": "North Beach survey roof",
+            "position": [
+              -623.884,
+              38.107,
+              -978.938
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "sf:201006.0006568:0",
+            "id": "chinatown",
+            "name": "Chinatown survey roof",
+            "position": [
+              -498.355,
+              55.625,
+              -209.981
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+            "id": "soma",
+            "name": "SoMa survey roof",
+            "position": [
+              -308.502,
+              11.41,
+              1530.842
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+            "id": "mission",
+            "name": "Mission survey roof",
+            "position": [
+              -1371.774,
+              28.218,
+              3636.204
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+            "id": "west-oakland",
+            "name": "West Oakland survey roof",
+            "position": [
+              9397.479,
+              12.558,
+              -1494.797
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+            "id": "downtown-oakland",
+            "name": "Downtown Oakland survey roof",
+            "position": [
+              11554.807,
+              86.035,
+              -1458.21
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+            "id": "jack-london-square",
+            "name": "Jack London Square survey roof",
+            "position": [
+              10815.531,
+              13.361,
+              -443.981
+            ]
+          },
+          {
+            "id": "estate",
+            "name": "Hillside estate",
+            "position": [
+              3030,
+              58.150999999999996,
+              24500
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+            "id": "south-san-francisco",
+            "name": "South San Francisco survey roof",
+            "position": [
+              -482.701,
+              13.366,
+              15298.118
+            ]
+          },
+          {
+            "authored": true,
+            "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+            "id": "burlingame",
+            "name": "Burlingame survey roof",
+            "position": [
+              5063.134,
+              14.389,
+              23119.572
+            ]
+          }
+        ],
+        "journey": {
+          "phase": "PREPARE",
+          "seconds": 0,
+          "distance": 0,
+          "completed": 0,
+          "message": "Home → company → home · suit up and launch from the estate"
+        },
+        "company": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "floorY": 169.708
+        },
+        "facility": {
+          "meal": [
+            643.9629601646217,
+            170.638,
+            -159.35321957689962
+          ],
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      },
+      "profile": {
+        "label": "LOD off / leg 4",
+        "loading": {
+          "worldLoadAndGeometryMs": 501.5,
+          "physicsMs": 93.6000000089407,
+          "readyMs": 947.5
+        },
+        "wallSeconds": 58.364699999988076,
+        "frameIntervals": {
+          "count": 8370,
+          "medianMs": 6.900000000023283,
+          "p95Ms": 7,
+          "p99Ms": 7.100000000005821,
+          "maxMs": 62.60000000000582,
+          "over33ms": 4,
+          "over50ms": 2
+        },
+        "appCpu": {
+          "count": 8370,
+          "medianMs": 1.300000011920929,
+          "p95Ms": 1.800000011920929,
+          "p99Ms": 2.2000000029802322,
+          "maxMs": 66.09999999403954,
+          "over33ms": 3,
+          "over50ms": 2
+        },
+        "capped": false,
+        "distanceMeters": 10170.672160381248,
+        "droppedSimulationSeconds": 0,
+        "recoveries": 0,
+        "resources": {
+          "maxDrawCalls": 189,
+          "maxTriangles": 777224,
+          "maxGeometries": 353,
+          "maxTextures": 6,
+          "colliders": 211,
+          "residentRegions": 22
+        },
+        "heap": {
+          "firstBytes": 117983101,
+          "lastBytes": 103568561,
+          "peakBytes": 137830313,
+          "timeline": [
+            {
+              "seconds": 0,
+              "bytes": 117983101
+            },
+            {
+              "seconds": 0.42019999998807905,
+              "bytes": 126102638
+            },
+            {
+              "seconds": 0.837199999988079,
+              "bytes": 134057506
+            },
+            {
+              "seconds": 1.2543999999910593,
+              "bytes": 115139390
+            },
+            {
+              "seconds": 1.6705,
+              "bytes": 122951342
+            },
+            {
+              "seconds": 2.0872999999970197,
+              "bytes": 114854589
+            },
+            {
+              "seconds": 2.5038999999910594,
+              "bytes": 122586697
+            },
+            {
+              "seconds": 2.9205,
+              "bytes": 130223861
+            },
+            {
+              "seconds": 3.337199999988079,
+              "bytes": 137830313
+            },
+            {
+              "seconds": 3.753699999988079,
+              "bytes": 118580637
+            },
+            {
+              "seconds": 4.1703999999910595,
+              "bytes": 114079796
+            },
+            {
+              "seconds": 4.587,
+              "bytes": 121814840
+            },
+            {
+              "seconds": 5.00379999999702,
+              "bytes": 129354232
+            },
+            {
+              "seconds": 5.4203999999910595,
+              "bytes": 136919104
+            },
+            {
+              "seconds": 5.8367999999970195,
+              "bytes": 117763293
+            },
+            {
+              "seconds": 6.25359999999404,
+              "bytes": 125119797
+            },
+            {
+              "seconds": 6.6705,
+              "bytes": 119153789
+            },
+            {
+              "seconds": 7.087,
+              "bytes": 126515117
+            },
+            {
+              "seconds": 7.504,
+              "bytes": 134537448
+            },
+            {
+              "seconds": 7.920199999988079,
+              "bytes": 117732000
+            },
+            {
+              "seconds": 8.33689999999106,
+              "bytes": 125029844
+            },
+            {
+              "seconds": 8.75369999998808,
+              "bytes": 114222212
+            },
+            {
+              "seconds": 9.17389999999106,
+              "bytes": 122228810
+            },
+            {
+              "seconds": 9.590599999994039,
+              "bytes": 132876906
+            },
+            {
+              "seconds": 10.003599999994039,
+              "bytes": 113756154
+            },
+            {
+              "seconds": 10.420599999994039,
+              "bytes": 121085702
+            },
+            {
+              "seconds": 10.837,
+              "bytes": 116760328
+            },
+            {
+              "seconds": 11.25389999999106,
+              "bytes": 123985312
+            },
+            {
+              "seconds": 11.67029999999702,
+              "bytes": 131122556
+            },
+            {
+              "seconds": 12.08679999999702,
+              "bytes": 100254149
+            },
+            {
+              "seconds": 12.503599999994039,
+              "bytes": 107198645
+            },
+            {
+              "seconds": 12.92009999999404,
+              "bytes": 100243800
+            },
+            {
+              "seconds": 13.33679999999702,
+              "bytes": 107320216
+            },
+            {
+              "seconds": 13.753599999994039,
+              "bytes": 114291776
+            },
+            {
+              "seconds": 14.170399999991059,
+              "bytes": 123528812
+            },
+            {
+              "seconds": 14.58659999999404,
+              "bytes": 104921998
+            },
+            {
+              "seconds": 15.0035,
+              "bytes": 85601242
+            },
+            {
+              "seconds": 15.42029999999702,
+              "bytes": 92602062
+            },
+            {
+              "seconds": 15.83689999999106,
+              "bytes": 99528678
+            },
+            {
+              "seconds": 16.25339999999106,
+              "bytes": 106444022
+            },
+            {
+              "seconds": 16.67039999999106,
+              "bytes": 86526238
+            },
+            {
+              "seconds": 17.08659999999404,
+              "bytes": 85687824
+            },
+            {
+              "seconds": 17.50339999999106,
+              "bytes": 92453380
+            },
+            {
+              "seconds": 17.91989999999106,
+              "bytes": 100170392
+            },
+            {
+              "seconds": 18.337,
+              "bytes": 106849320
+            },
+            {
+              "seconds": 18.7535,
+              "bytes": 86727652
+            },
+            {
+              "seconds": 19.17039999999106,
+              "bytes": 70701340
+            },
+            {
+              "seconds": 19.58679999999702,
+              "bytes": 77791366
+            },
+            {
+              "seconds": 20.00339999999106,
+              "bytes": 85238572
+            },
+            {
+              "seconds": 20.42019999998808,
+              "bytes": 91883128
+            },
+            {
+              "seconds": 20.83679999999702,
+              "bytes": 66179529
+            },
+            {
+              "seconds": 21.25339999999106,
+              "bytes": 72670045
+            },
+            {
+              "seconds": 21.67009999999404,
+              "bytes": 79145737
+            },
+            {
+              "seconds": 22.086699999988078,
+              "bytes": 85571785
+            },
+            {
+              "seconds": 22.5035,
+              "bytes": 57965013
+            },
+            {
+              "seconds": 22.92059999999404,
+              "bytes": 60597553
+            },
+            {
+              "seconds": 23.336899999991058,
+              "bytes": 67927208
+            },
+            {
+              "seconds": 23.75339999999106,
+              "bytes": 74175068
+            },
+            {
+              "seconds": 24.17039999999106,
+              "bytes": 80881130
+            },
+            {
+              "seconds": 24.5895,
+              "bytes": 60930056
+            },
+            {
+              "seconds": 25.00329999999702,
+              "bytes": 63465635
+            },
+            {
+              "seconds": 25.41969999998808,
+              "bytes": 52108044
+            },
+            {
+              "seconds": 25.83659999999404,
+              "bytes": 58312760
+            },
+            {
+              "seconds": 26.2535,
+              "bytes": 64453488
+            },
+            {
+              "seconds": 26.67,
+              "bytes": 42443829
+            },
+            {
+              "seconds": 27.08679999999702,
+              "bytes": 48486385
+            },
+            {
+              "seconds": 27.50329999999702,
+              "bytes": 54479545
+            },
+            {
+              "seconds": 27.91969999998808,
+              "bytes": 60512453
+            },
+            {
+              "seconds": 28.33679999999702,
+              "bytes": 67561152
+            },
+            {
+              "seconds": 28.7535,
+              "bytes": 45968535
+            },
+            {
+              "seconds": 29.16989999999106,
+              "bytes": 51918339
+            },
+            {
+              "seconds": 29.58659999999404,
+              "bytes": 56254644
+            },
+            {
+              "seconds": 30.00319999998808,
+              "bytes": 62795478
+            },
+            {
+              "seconds": 30.41989999999106,
+              "bytes": 41586087
+            },
+            {
+              "seconds": 30.836899999991058,
+              "bytes": 47831011
+            },
+            {
+              "seconds": 31.25389999999106,
+              "bytes": 53925991
+            },
+            {
+              "seconds": 31.67019999998808,
+              "bytes": 60037823
+            },
+            {
+              "seconds": 32.08689999999106,
+              "bytes": 66105139
+            },
+            {
+              "seconds": 32.50379999999702,
+              "bytes": 39928633
+            },
+            {
+              "seconds": 32.92019999998808,
+              "bytes": 46977109
+            },
+            {
+              "seconds": 33.3365,
+              "bytes": 55141250
+            },
+            {
+              "seconds": 33.75379999999702,
+              "bytes": 35476198
+            },
+            {
+              "seconds": 34.17019999998808,
+              "bytes": 38747402
+            },
+            {
+              "seconds": 34.58669999998808,
+              "bytes": 44239668
+            },
+            {
+              "seconds": 35.00319999998808,
+              "bytes": 51803642
+            },
+            {
+              "seconds": 35.42059999999404,
+              "bytes": 60701416
+            },
+            {
+              "seconds": 35.83679999999702,
+              "bytes": 36605785
+            },
+            {
+              "seconds": 36.25339999999106,
+              "bytes": 43758105
+            },
+            {
+              "seconds": 36.67039999999106,
+              "bytes": 50818041
+            },
+            {
+              "seconds": 37.0865,
+              "bytes": 57820861
+            },
+            {
+              "seconds": 37.5035,
+              "bytes": 32287525
+            },
+            {
+              "seconds": 37.92,
+              "bytes": 39243497
+            },
+            {
+              "seconds": 38.33689999999106,
+              "bytes": 46224397
+            },
+            {
+              "seconds": 38.753899999991056,
+              "bytes": 56780794
+            },
+            {
+              "seconds": 39.17019999998808,
+              "bytes": 37297266
+            },
+            {
+              "seconds": 39.58709999999404,
+              "bytes": 38957954
+            },
+            {
+              "seconds": 40.01,
+              "bytes": 48559552
+            },
+            {
+              "seconds": 40.42009999999404,
+              "bytes": 55857872
+            },
+            {
+              "seconds": 40.83709999999404,
+              "bytes": 38262804
+            },
+            {
+              "seconds": 41.25339999999106,
+              "bytes": 41299265
+            },
+            {
+              "seconds": 41.67019999998808,
+              "bytes": 48580025
+            },
+            {
+              "seconds": 42.08659999999404,
+              "bytes": 55855605
+            },
+            {
+              "seconds": 42.5035,
+              "bytes": 34564141
+            },
+            {
+              "seconds": 42.91989999999106,
+              "bytes": 37403385
+            },
+            {
+              "seconds": 43.33659999999404,
+              "bytes": 44680813
+            },
+            {
+              "seconds": 43.7675,
+              "bytes": 62109978
+            },
+            {
+              "seconds": 44.18379999999702,
+              "bytes": 43280454
+            },
+            {
+              "seconds": 44.60069999998808,
+              "bytes": 46245890
+            },
+            {
+              "seconds": 45.01719999998808,
+              "bytes": 53541642
+            },
+            {
+              "seconds": 45.44089999999106,
+              "bytes": 68809916
+            },
+            {
+              "seconds": 45.85769999998808,
+              "bytes": 50590438
+            },
+            {
+              "seconds": 46.27459999999404,
+              "bytes": 52908112
+            },
+            {
+              "seconds": 46.691399999991056,
+              "bytes": 60851760
+            },
+            {
+              "seconds": 47.10819999998808,
+              "bytes": 68645496
+            },
+            {
+              "seconds": 47.52509999999404,
+              "bytes": 48051853
+            },
+            {
+              "seconds": 47.94089999999106,
+              "bytes": 48438333
+            },
+            {
+              "seconds": 48.35789999999106,
+              "bytes": 56153201
+            },
+            {
+              "seconds": 48.83919999998808,
+              "bytes": 83318144
+            },
+            {
+              "seconds": 49.27539999999106,
+              "bytes": 67858173
+            },
+            {
+              "seconds": 49.69129999999702,
+              "bytes": 75801125
+            },
+            {
+              "seconds": 50.1355,
+              "bytes": 93056912
+            },
+            {
+              "seconds": 50.57309999999404,
+              "bytes": 85465306
+            },
+            {
+              "seconds": 50.98979999999702,
+              "bytes": 85694988
+            },
+            {
+              "seconds": 51.40669999998808,
+              "bytes": 93999296
+            },
+            {
+              "seconds": 51.82309999999404,
+              "bytes": 102203840
+            },
+            {
+              "seconds": 52.2405,
+              "bytes": 83631384
+            },
+            {
+              "seconds": 52.657,
+              "bytes": 81353041
+            },
+            {
+              "seconds": 53.07339999999106,
+              "bytes": 89469245
+            },
+            {
+              "seconds": 53.49019999998808,
+              "bytes": 97263682
+            },
+            {
+              "seconds": 53.90629999999702,
+              "bytes": 83924617
+            },
+            {
+              "seconds": 54.4065,
+              "bytes": 109371721
+            },
+            {
+              "seconds": 54.82329999999702,
+              "bytes": 116254969
+            },
+            {
+              "seconds": 55.239699999988076,
+              "bytes": 123101921
+            },
+            {
+              "seconds": 55.65609999999404,
+              "bytes": 129878877
+            },
+            {
+              "seconds": 56.07309999999404,
+              "bytes": 102022081
+            },
+            {
+              "seconds": 56.48959999999404,
+              "bytes": 108670017
+            },
+            {
+              "seconds": 56.90619999998808,
+              "bytes": 115050925
+            },
+            {
+              "seconds": 57.323,
+              "bytes": 121457305
+            },
+            {
+              "seconds": 57.73989999999106,
+              "bytes": 127813945
+            },
+            {
+              "seconds": 58.15829999999702,
+              "bytes": 100350301
+            },
+            {
+              "seconds": 58.364699999988076,
+              "bytes": 103568561
+            }
+          ]
+        },
+        "environment": {
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0",
+          "hardwareConcurrency": 24,
+          "viewport": [
+            1440,
+            900
+          ],
+          "drawingBuffer": [
+            1440,
+            900
+          ],
+          "pixelRatio": 1,
+          "gpu": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4080 (0x00002704) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+        },
+        "finalState": {
+          "render": {
+            "drawCalls": 107,
+            "triangles": 700127,
+            "geometries": 254,
+            "textures": 6
+          },
+          "view": {
+            "yaw": -4.710813947436977,
+            "pitch": 0
+          },
+          "life": {
+            "clock": {
+              "seconds": 43200
+            },
+            "needs": {
+              "fatigue": 29.99999999999993,
+              "hunger": 59.99999999999986
+            },
+            "ledger": {
+              "personal": 20000000,
+              "company": 250000000,
+              "budget": 2000000,
+              "stake": 7900000000,
+              "assets": 100000000,
+              "liabilities": 20000000,
+              "entries": []
+            },
+            "reputation": {
+              "ego": 65,
+              "ceo": 50,
+              "hero": 50,
+              "board": 56,
+              "history": [
+                {
+                  "id": "w0-meeting-0",
+                  "time": 36000,
+                  "audience": "board",
+                  "delta": -4,
+                  "reason": "Missed Strategy and weekly budget"
+                }
+              ]
+            },
+            "agenda": [
+              {
+                "id": "w0-meeting-0",
+                "title": "Strategy and weekly budget",
+                "start": 32400,
+                "end": 36000,
+                "remote": true,
+                "status": "missed",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-1",
+                "title": "Engineering bottleneck",
+                "start": 118800,
+                "end": 122400,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-2",
+                "title": "People and retention",
+                "start": 205200,
+                "end": 208800,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              },
+              {
+                "id": "w0-meeting-3",
+                "title": "Public product demonstration",
+                "start": 320400,
+                "end": 324000,
+                "remote": false,
+                "status": "open",
+                "rescheduled": false,
+                "public": true
+              },
+              {
+                "id": "w0-meeting-4",
+                "title": "Board and finance review",
+                "start": 378000,
+                "end": 381600,
+                "remote": true,
+                "status": "open",
+                "rescheduled": false,
+                "public": false
+              }
+            ],
+            "projects": [],
+            "incidents": [
+              {
+                "id": "w0-incident-0",
+                "start": 61200,
+                "end": 68400,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-1",
+                "start": 140400,
+                "end": 147600,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-3",
+                "start": 316800,
+                "end": 324000,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": true
+              },
+              {
+                "id": "w0-incident-5",
+                "start": 475200,
+                "end": 482400,
+                "status": "upcoming",
+                "seconds": 0,
+                "witnessed": false
+              }
+            ],
+            "activity": null,
+            "settled": [
+              "w1-budget",
+              "w0-meeting-0-miss"
+            ],
+            "generatedWeek": 0,
+            "anchor": "company",
+            "upgraded": false,
+            "debugUsed": true,
+            "rate": 0,
+            "label": "Week 1 · Monday 12:00"
+          },
+          "position": [
+            814.388916015625,
+            482.58453369140625,
+            -78.17972564697266
+          ],
+          "velocity": [
+            0,
+            0,
+            0
+          ],
+          "mode": "AIRBORNE",
+          "surface": "0_-1:buildings-2",
+          "agl": 452.234521484375,
+          "landing": null,
+          "recoveries": 0,
+          "weapons": {
+            "targets": [],
+            "remaining": 0,
+            "lockId": null,
+            "lockProgress": 0,
+            "hits": 0,
+            "shots": 0,
+            "guidedShots": 0,
+            "projectiles": 0,
+            "message": ""
+          },
+          "incidentCenter": [
+            3480,
+            238.151,
+            24150
+          ],
+          "equipment": "HERO",
+          "progress": 0,
+          "completedCycles": 0,
+          "streaming": {
+            "resident": 22,
+            "pending": 0,
+            "decoded": 0,
+            "loads": 215,
+            "evictions": 193,
+            "rebases": 17,
+            "origin": [
+              2000,
+              0,
+              0
+            ],
+            "holding": false,
+            "status": "",
+            "errors": [],
+            "peakResidents": 24,
+            "maxCommitMs": 59.900000005960464,
+            "holdFrames": 0,
+            "distantStatus": "disabled"
+          },
+          "destinations": [
+            {
+              "id": "foundry",
+              "name": "Foundry Tower",
+              "position": [
+                670.784579432574,
+                170.638,
+                -136.7291010339595
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "sf:201006.0006530:0",
+              "id": "north-beach",
+              "name": "North Beach survey roof",
+              "position": [
+                -623.884,
+                38.107,
+                -978.938
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "sf:201006.0006568:0",
+              "id": "chinatown",
+              "name": "Chinatown survey roof",
+              "position": [
+                -498.355,
+                55.625,
+                -209.981
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+              "id": "soma",
+              "name": "SoMa survey roof",
+              "position": [
+                -308.502,
+                11.41,
+                1530.842
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+              "id": "mission",
+              "name": "Mission survey roof",
+              "position": [
+                -1371.774,
+                28.218,
+                3636.204
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+              "id": "west-oakland",
+              "name": "West Oakland survey roof",
+              "position": [
+                9397.479,
+                12.558,
+                -1494.797
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+              "id": "downtown-oakland",
+              "name": "Downtown Oakland survey roof",
+              "position": [
+                11554.807,
+                86.035,
+                -1458.21
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+              "id": "jack-london-square",
+              "name": "Jack London Square survey roof",
+              "position": [
+                10815.531,
+                13.361,
+                -443.981
+              ]
+            },
+            {
+              "id": "estate",
+              "name": "Hillside estate",
+              "position": [
+                3030,
+                58.150999999999996,
+                24500
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+              "id": "south-san-francisco",
+              "name": "South San Francisco survey roof",
+              "position": [
+                -482.701,
+                13.366,
+                15298.118
+              ]
+            },
+            {
+              "authored": true,
+              "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+              "id": "burlingame",
+              "name": "Burlingame survey roof",
+              "position": [
+                5063.134,
+                14.389,
+                23119.572
+              ]
+            }
+          ],
+          "journey": {
+            "phase": "PREPARE",
+            "seconds": 0,
+            "distance": 0,
+            "completed": 0,
+            "message": "Home → company → home · suit up and launch from the estate"
+          },
+          "company": {
+            "office": [
+              645.7069158949217,
+              170.638,
+              -161.1444812581605
+            ],
+            "meal": [
+              643.9629601646217,
+              170.638,
+              -159.35321957689962
+            ],
+            "terrace": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ],
+            "station": [
+              658.604,
+              170.638,
+              -148.588
+            ],
+            "floorY": 169.708
+          },
+          "facility": {
+            "meal": [
+              643.9629601646217,
+              170.638,
+              -159.35321957689962
+            ],
+            "office": [
+              645.7069158949217,
+              170.638,
+              -161.1444812581605
+            ],
+            "station": [
+              658.604,
+              170.638,
+              -148.588
+            ],
+            "terrace": [
+              670.784579432574,
+              170.638,
+              -136.7291010339595
+            ],
+            "yaw": -0.7720176206420798,
+            "floorY": 169.708
+          }
+        },
+        "notes": "Frame intervals include scheduling and GPU backpressure. CPU is JS simulation/HUD/render submission, not GPU duration. JS heap excludes full WASM/GPU/browser memory. Regional residency and shifts are reported in finalState.streaming when enabled."
+      }
+    }
+  ],
+  "maxSpeed": 700,
+  "final": {
+    "render": {
+      "drawCalls": 107,
+      "triangles": 700127,
+      "geometries": 254,
+      "textures": 6
+    },
+    "view": {
+      "yaw": -4.710813947436977,
+      "pitch": 0
+    },
+    "life": {
+      "clock": {
+        "seconds": 43200
+      },
+      "needs": {
+        "fatigue": 29.99999999999993,
+        "hunger": 59.99999999999986
+      },
+      "ledger": {
+        "personal": 20000000,
+        "company": 250000000,
+        "budget": 2000000,
+        "stake": 7900000000,
+        "assets": 100000000,
+        "liabilities": 20000000,
+        "entries": []
+      },
+      "reputation": {
+        "ego": 65,
+        "ceo": 50,
+        "hero": 50,
+        "board": 56,
+        "history": [
+          {
+            "id": "w0-meeting-0",
+            "time": 36000,
+            "audience": "board",
+            "delta": -4,
+            "reason": "Missed Strategy and weekly budget"
+          }
+        ]
+      },
+      "agenda": [
+        {
+          "id": "w0-meeting-0",
+          "title": "Strategy and weekly budget",
+          "start": 32400,
+          "end": 36000,
+          "remote": true,
+          "status": "missed",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-1",
+          "title": "Engineering bottleneck",
+          "start": 118800,
+          "end": 122400,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-2",
+          "title": "People and retention",
+          "start": 205200,
+          "end": 208800,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        },
+        {
+          "id": "w0-meeting-3",
+          "title": "Public product demonstration",
+          "start": 320400,
+          "end": 324000,
+          "remote": false,
+          "status": "open",
+          "rescheduled": false,
+          "public": true
+        },
+        {
+          "id": "w0-meeting-4",
+          "title": "Board and finance review",
+          "start": 378000,
+          "end": 381600,
+          "remote": true,
+          "status": "open",
+          "rescheduled": false,
+          "public": false
+        }
+      ],
+      "projects": [],
+      "incidents": [
+        {
+          "id": "w0-incident-0",
+          "start": 61200,
+          "end": 68400,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-1",
+          "start": 140400,
+          "end": 147600,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-3",
+          "start": 316800,
+          "end": 324000,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": true
+        },
+        {
+          "id": "w0-incident-5",
+          "start": 475200,
+          "end": 482400,
+          "status": "upcoming",
+          "seconds": 0,
+          "witnessed": false
+        }
+      ],
+      "activity": null,
+      "settled": [
+        "w1-budget",
+        "w0-meeting-0-miss"
+      ],
+      "generatedWeek": 0,
+      "anchor": "company",
+      "upgraded": false,
+      "debugUsed": true,
+      "rate": 0,
+      "label": "Week 1 · Monday 12:00"
+    },
+    "position": [
+      814.388916015625,
+      482.58453369140625,
+      -78.17972564697266
+    ],
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "mode": "AIRBORNE",
+    "surface": "0_-1:buildings-2",
+    "agl": 452.234521484375,
+    "landing": null,
+    "recoveries": 0,
+    "weapons": {
+      "targets": [],
+      "remaining": 0,
+      "lockId": null,
+      "lockProgress": 0,
+      "hits": 0,
+      "shots": 0,
+      "guidedShots": 0,
+      "projectiles": 0,
+      "message": ""
+    },
+    "incidentCenter": [
+      3480,
+      238.151,
+      24150
+    ],
+    "equipment": "HERO",
+    "progress": 0,
+    "completedCycles": 0,
+    "streaming": {
+      "resident": 22,
+      "pending": 0,
+      "decoded": 0,
+      "loads": 215,
+      "evictions": 193,
+      "rebases": 17,
+      "origin": [
+        2000,
+        0,
+        0
+      ],
+      "holding": false,
+      "status": "",
+      "errors": [],
+      "peakResidents": 24,
+      "maxCommitMs": 59.900000005960464,
+      "holdFrames": 0,
+      "distantStatus": "disabled"
+    },
+    "destinations": [
+      {
+        "id": "foundry",
+        "name": "Foundry Tower",
+        "position": [
+          670.784579432574,
+          170.638,
+          -136.7291010339595
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006530:0",
+        "id": "north-beach",
+        "name": "North Beach survey roof",
+        "position": [
+          -623.884,
+          38.107,
+          -978.938
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "sf:201006.0006568:0",
+        "id": "chinatown",
+        "name": "Chinatown survey roof",
+        "position": [
+          -498.355,
+          55.625,
+          -209.981
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "cd84c265-92b6-4cdb-9b85-dfec1ffe831a:0",
+        "id": "soma",
+        "name": "SoMa survey roof",
+        "position": [
+          -308.502,
+          11.41,
+          1530.842
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "fab77d5a-3984-4bd5-bc6d-6123b70618f8:0",
+        "id": "mission",
+        "name": "Mission survey roof",
+        "position": [
+          -1371.774,
+          28.218,
+          3636.204
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e97e3bf4-e4e2-4d92-9305-e746e5d4ba23:0",
+        "id": "west-oakland",
+        "name": "West Oakland survey roof",
+        "position": [
+          9397.479,
+          12.558,
+          -1494.797
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e66e173b-5f38-4d71-8cc6-229a3abb8315:0",
+        "id": "downtown-oakland",
+        "name": "Downtown Oakland survey roof",
+        "position": [
+          11554.807,
+          86.035,
+          -1458.21
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "e13c1a2c-e451-4e2f-9c36-94a23f9e064c:0",
+        "id": "jack-london-square",
+        "name": "Jack London Square survey roof",
+        "position": [
+          10815.531,
+          13.361,
+          -443.981
+        ]
+      },
+      {
+        "id": "estate",
+        "name": "Hillside estate",
+        "position": [
+          3030,
+          58.150999999999996,
+          24500
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "4e90fe69-6f5f-4dc3-9101-61f987d16e4e:0",
+        "id": "south-san-francisco",
+        "name": "South San Francisco survey roof",
+        "position": [
+          -482.701,
+          13.366,
+          15298.118
+        ]
+      },
+      {
+        "authored": true,
+        "buildingId": "63bda360-4721-4acf-b55e-7dd6ba2ba1a2:0",
+        "id": "burlingame",
+        "name": "Burlingame survey roof",
+        "position": [
+          5063.134,
+          14.389,
+          23119.572
+        ]
+      }
+    ],
+    "journey": {
+      "phase": "PREPARE",
+      "seconds": 0,
+      "distance": 0,
+      "completed": 0,
+      "message": "Home → company → home · suit up and launch from the estate"
+    },
+    "company": {
+      "office": [
+        645.7069158949217,
+        170.638,
+        -161.1444812581605
+      ],
+      "meal": [
+        643.9629601646217,
+        170.638,
+        -159.35321957689962
+      ],
+      "terrace": [
+        670.784579432574,
+        170.638,
+        -136.7291010339595
+      ],
+      "station": [
+        658.604,
+        170.638,
+        -148.588
+      ],
+      "floorY": 169.708
+    },
+    "facility": {
+      "meal": [
+        643.9629601646217,
+        170.638,
+        -159.35321957689962
+      ],
+      "office": [
+        645.7069158949217,
+        170.638,
+        -161.1444812581605
+      ],
+      "station": [
+        658.604,
+        170.638,
+        -148.588
+      ],
+      "terrace": [
+        670.784579432574,
+        170.638,
+        -136.7291010339595
+      ],
+      "yaw": -0.7720176206420798,
+      "floorY": 169.708
+    }
+  },
+  "errors": []
+}

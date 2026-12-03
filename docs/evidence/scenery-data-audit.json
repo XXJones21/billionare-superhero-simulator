@@ -1,0 +1,17 @@
+{
+  "recordedUtc": "2026-10-02T02:14:04.740529+00:00",
+  "passed": true,
+  "cells": 484,
+  "terrainSamples": 139876,
+  "sharedEdgesChecked": 916,
+  "buildings": 16345,
+  "bytes": 1537049,
+  "sha256": "4223c0e955ce60d10bde94263930fb8c6f6ef87b645c5ea1b5cf0bf68b47fb82",
+  "checks": [
+    "Manifest source checksum matches",
+    "Each coarse sample equals its rounded source sample at stride 4",
+    "All adjacent coarse edges match",
+    "Source chunks verified by generator"
+  ],
+  "limits": "Coarse source-derived visual geometry; no additional coverage or collision."
+}

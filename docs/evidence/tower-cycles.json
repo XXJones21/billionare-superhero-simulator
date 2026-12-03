@@ -1,0 +1,1729 @@
+{
+  "recordedUtc": "2026-10-01T15:09:58.478Z",
+  "base": "http://127.0.0.1:5180",
+  "browser": "154.0.4258.37",
+  "pass": true,
+  "cycles": 5,
+  "checkpoints": [
+    {
+      "label": "walk to station 0",
+      "state": {
+        "position": [
+          658.5253295898438,
+          170.62789916992188,
+          -148.6639862060547
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.019906616210937478,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 0,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "walk to terrace 0",
+      "state": {
+        "position": [
+          670.7099609375,
+          170.62806701660156,
+          -136.80111694335938
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.020074522495269753,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "launch 0",
+      "state": {
+        "position": [
+          670.782470703125,
+          204.1098175048828,
+          -136.73080444335938
+        ],
+        "velocity": [
+          0.016492434241719492,
+          0.9800771645413757,
+          0.013219204971625365
+        ],
+        "mode": "AIRBORNE",
+        "surface": "foundry-floor",
+        "agl": 33.501824951171876,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "waterfront circuit 0",
+      "state": {
+        "position": [
+          710.3883666992188,
+          204.70948791503906,
+          -98.1764144897461
+        ],
+        "velocity": [
+          0.668995229537108,
+          -0.011058188735308446,
+          0.660453712561772
+        ],
+        "mode": "AIRBORNE",
+        "surface": "sf-terrain",
+        "agl": 200.42737731933593,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return approach 0",
+      "state": {
+        "position": [
+          670.9523315429688,
+          204.70831298828125,
+          -136.56773376464844
+        ],
+        "velocity": [
+          -0.6740557686267254,
+          0.00013333054095558593,
+          -0.6560541833714066
+        ],
+        "mode": "AIRBORNE",
+        "surface": "foundry-floor",
+        "agl": 34.100320434570314,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "terrace touchdown 0",
+      "state": {
+        "position": [
+          670.7864990234375,
+          170.66879272460938,
+          -136.72750854492188
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.06080017089843748,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return station 0",
+      "state": {
+        "position": [
+          658.697021484375,
+          170.62802124023438,
+          -148.4950714111328
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.020028746128082253,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 0,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return office 0",
+      "state": {
+        "position": [
+          645.7787475585938,
+          170.62069702148438,
+          -161.07498168945312
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.012704467773437478,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 1,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "walk to station 1",
+      "state": {
+        "position": [
+          658.541015625,
+          170.6242218017578,
+          -148.65101623535156
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.016229248046874978,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 1,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "walk to terrace 1",
+      "state": {
+        "position": [
+          670.6785888671875,
+          170.62322998046875,
+          -136.83306884765625
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.015237486362457253,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 1,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "launch 1",
+      "state": {
+        "position": [
+          670.7809448242188,
+          204.02020263671875,
+          -136.73284912109375
+        ],
+        "velocity": [
+          0.0165569884431214,
+          1.1331978197460404,
+          0.015000883783865805
+        ],
+        "mode": "AIRBORNE",
+        "surface": "foundry-floor",
+        "agl": 33.412210083007814,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 1,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "waterfront circuit 1",
+      "state": {
+        "position": [
+          710.3743896484375,
+          204.7046356201172,
+          -98.1797866821289
+        ],
+        "velocity": [
+          0.6741298850902792,
+          -0.0011919879576769796,
+          0.6476777132426622
+        ],
+        "mode": "AIRBORNE",
+        "surface": "sf-terrain",
+        "agl": 200.42244873046874,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 1,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return approach 1",
+      "state": {
+        "position": [
+          670.9327392578125,
+          204.70713806152344,
+          -136.5875244140625
+        ],
+        "velocity": [
+          -0.6805506753315997,
+          -0.00034416045220593083,
+          -0.6565018396374274
+        ],
+        "mode": "AIRBORNE",
+        "surface": "foundry-floor",
+        "agl": 34.0991455078125,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 1,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "terrace touchdown 1",
+      "state": {
+        "position": [
+          670.793701171875,
+          170.66665649414062,
+          -136.73599243164062
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.05866394042968748,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 1,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return station 1",
+      "state": {
+        "position": [
+          658.6898803710938,
+          170.62803649902344,
+          -148.49977111816406
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.020044004917144753,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 1,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return office 1",
+      "state": {
+        "position": [
+          645.7967529296875,
+          170.624267578125,
+          -161.05674743652344
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.016275024414062478,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 2,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "walk to station 2",
+      "state": {
+        "position": [
+          658.5010986328125,
+          170.62789916992188,
+          -148.6934051513672
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.019906616210937478,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 2,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "walk to terrace 2",
+      "state": {
+        "position": [
+          670.6865234375,
+          170.62806701660156,
+          -136.82351684570312
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.020074522495269753,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 2,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "launch 2",
+      "state": {
+        "position": [
+          670.78125,
+          204.02182006835938,
+          -136.7324676513672
+        ],
+        "velocity": [
+          0.015385835020243111,
+          1.1352019206036708,
+          0.016093211491832096
+        ],
+        "mode": "AIRBORNE",
+        "surface": "foundry-floor",
+        "agl": 33.41382751464844,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 2,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "waterfront circuit 2",
+      "state": {
+        "position": [
+          710.3790283203125,
+          204.70504760742188,
+          -98.18473052978516
+        ],
+        "velocity": [
+          0.6665557082224958,
+          -0.0023237580504917427,
+          0.6551504802988531
+        ],
+        "mode": "AIRBORNE",
+        "surface": "sf-terrain",
+        "agl": 200.42286071777343,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 2,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return approach 2",
+      "state": {
+        "position": [
+          670.9330444335938,
+          204.7061309814453,
+          -136.5888214111328
+        ],
+        "velocity": [
+          -0.6813008913947607,
+          0.0009438922732387188,
+          -0.6560100657596323
+        ],
+        "mode": "AIRBORNE",
+        "surface": "foundry-floor",
+        "agl": 34.098138427734376,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 2,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "terrace touchdown 2",
+      "state": {
+        "position": [
+          670.7943725585938,
+          170.6691131591797,
+          -136.7378692626953
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.06112060546874998,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 2,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return station 2",
+      "state": {
+        "position": [
+          658.681396484375,
+          170.6253662109375,
+          -148.5072021484375
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.017373716831207253,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 2,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return office 2",
+      "state": {
+        "position": [
+          645.8014526367188,
+          170.62571716308594,
+          -161.0519561767578
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.017724609374999978,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 3,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "walk to station 3",
+      "state": {
+        "position": [
+          658.509521484375,
+          170.62782287597656,
+          -148.68063354492188
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.019830322265624978,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 3,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "walk to terrace 3",
+      "state": {
+        "position": [
+          670.6837768554688,
+          170.6279754638672,
+          -136.82681274414062
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.019982969760894753,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 3,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "launch 3",
+      "state": {
+        "position": [
+          670.779541015625,
+          204.021728515625,
+          -136.73379516601562
+        ],
+        "velocity": [
+          0.014992251060079053,
+          1.1352019206036805,
+          0.014107085046635144
+        ],
+        "mode": "AIRBORNE",
+        "surface": "foundry-floor",
+        "agl": 33.413735961914064,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 3,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "waterfront circuit 3",
+      "state": {
+        "position": [
+          710.3713989257812,
+          204.7049102783203,
+          -98.18704986572266
+        ],
+        "velocity": [
+          0.6705812048666534,
+          -0.0015237681837945575,
+          0.6487994183547291
+        ],
+        "mode": "AIRBORNE",
+        "surface": "sf-terrain",
+        "agl": 200.42269287109374,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 3,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return approach 3",
+      "state": {
+        "position": [
+          670.9239501953125,
+          204.70606994628906,
+          -136.59597778320312
+        ],
+        "velocity": [
+          -0.6792386146214661,
+          0.0009438832468998155,
+          -0.6601944110722656
+        ],
+        "mode": "AIRBORNE",
+        "surface": "foundry-floor",
+        "agl": 34.098077392578126,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 3,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "terrace touchdown 3",
+      "state": {
+        "position": [
+          670.7935791015625,
+          170.67649841308594,
+          -136.73634338378906
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.06850585937499998,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 3,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return station 3",
+      "state": {
+        "position": [
+          658.6660766601562,
+          170.62745666503906,
+          -148.5272979736328
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.019464170932769753,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 3,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return office 3",
+      "state": {
+        "position": [
+          645.7879638671875,
+          170.62594604492188,
+          -161.06529235839844
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.017953491210937478,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 4,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "walk to station 4",
+      "state": {
+        "position": [
+          658.5213012695312,
+          170.62808227539062,
+          -148.66903686523438
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.020089721679687478,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 4,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "walk to terrace 4",
+      "state": {
+        "position": [
+          670.6876831054688,
+          170.62539672851562,
+          -136.8226776123047
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.017404234409332253,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 4,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "launch 4",
+      "state": {
+        "position": [
+          670.77734375,
+          204.02236938476562,
+          -136.73507690429688
+        ],
+        "velocity": [
+          0.014915937321641535,
+          1.1331978197460093,
+          0.01242664288517485
+        ],
+        "mode": "AIRBORNE",
+        "surface": "foundry-floor",
+        "agl": 33.41437683105469,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 4,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "waterfront circuit 4",
+      "state": {
+        "position": [
+          710.36962890625,
+          204.7048797607422,
+          -98.19332885742188
+        ],
+        "velocity": [
+          0.665943541008666,
+          -0.0011507775531191828,
+          0.6521131979010587
+        ],
+        "mode": "AIRBORNE",
+        "surface": "sf-terrain",
+        "agl": 200.42260131835937,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 4,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return approach 4",
+      "state": {
+        "position": [
+          670.9156494140625,
+          204.7075958251953,
+          -136.60012817382812
+        ],
+        "velocity": [
+          -0.6767701017209828,
+          0.00039898160408620876,
+          -0.6640877586566035
+        ],
+        "mode": "AIRBORNE",
+        "surface": "foundry-floor",
+        "agl": 34.099603271484376,
+        "landing": null,
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 4,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "terrace touchdown 4",
+      "state": {
+        "position": [
+          670.7959594726562,
+          170.67794799804688,
+          -136.73155212402344
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.06995544433593748,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 4,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return station 4",
+      "state": {
+        "position": [
+          658.7918701171875,
+          170.6280517578125,
+          -148.4067840576172
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.020059263706207253,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "HERO",
+        "progress": 0,
+        "completedCycles": 4,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    },
+    {
+      "label": "return office 4",
+      "state": {
+        "position": [
+          645.7991333007812,
+          170.6274871826172,
+          -161.0540008544922
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ],
+        "mode": "GROUNDED",
+        "surface": "foundry-floor",
+        "agl": 0.019494628906249978,
+        "landing": "safe",
+        "recoveries": 0,
+        "equipment": "CEO",
+        "progress": 0,
+        "completedCycles": 5,
+        "facility": {
+          "office": [
+            645.7069158949217,
+            170.638,
+            -161.1444812581605
+          ],
+          "station": [
+            658.604,
+            170.638,
+            -148.588
+          ],
+          "terrace": [
+            670.784579432574,
+            170.638,
+            -136.7291010339595
+          ],
+          "yaw": -0.7720176206420798,
+          "floorY": 169.708
+        }
+      }
+    }
+  ],
+  "final": {
+    "position": [
+      645.7991333007812,
+      170.6274871826172,
+      -161.0540008544922
+    ],
+    "velocity": [
+      0,
+      0,
+      0
+    ],
+    "mode": "GROUNDED",
+    "surface": "foundry-floor",
+    "agl": 0.019494628906249978,
+    "landing": "safe",
+    "recoveries": 0,
+    "equipment": "CEO",
+    "progress": 0,
+    "completedCycles": 5,
+    "facility": {
+      "office": [
+        645.7069158949217,
+        170.638,
+        -161.1444812581605
+      ],
+      "station": [
+        658.604,
+        170.638,
+        -148.588
+      ],
+      "terrace": [
+        670.784579432574,
+        170.638,
+        -136.7291010339595
+      ],
+      "yaw": -0.7720176206420798,
+      "floorY": 169.708
+    }
+  },
+  "pageErrors": []
+}

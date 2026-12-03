@@ -1,0 +1,46 @@
+{
+  "id": "sf-sample",
+  "title": "Downtown San Francisco",
+  "origin": [
+    -122.402,
+    37.792
+  ],
+  "crs": "EPSG:32610",
+  "extentMeters": 2000,
+  "gridSize": 129,
+  "maxDownloadBytes": 40000000,
+  "maxFeatures": 10000,
+  "sources": {
+    "buildings": {
+      "dataset": "ynuv-fyni",
+      "geometry": "shape",
+      "id": "sf16_bldgid",
+      "select": "sf16_bldgid,shape,hgt_median_m,gnd_min_m,peak_1st_m,data_as_of",
+      "license": "PDDL"
+    },
+    "roads": {
+      "dataset": "3psu-pn9h",
+      "geometry": "line",
+      "id": "cnn",
+      "select": "cnn,line,streetname,active,layer",
+      "filter": "active = true",
+      "license": "PDDL"
+    },
+    "land": {
+      "dataset": "txuc-3kzm",
+      "geometry": "the_geom",
+      "id": "objectid",
+      "select": "objectid,the_geom,innerwater",
+      "license": "PDDL"
+    }
+  },
+  "terrain": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+    "license": "USGS-Public-Domain",
+    "verticalDatum": "NAVD88 meters; verify local alignment before route expansion"
+  },
+  "notes": [
+    "Historical city building footprints based on 2010 masses, refined 2017; heights are LiDAR median roof heights, not exact roof models.",
+    "Full sample is preloaded. Streaming, rebasing and the peninsula route are later increments."
+  ]
+}
